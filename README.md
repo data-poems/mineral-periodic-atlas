@@ -103,7 +103,7 @@ Bare `pnpm audit` is the package manager's dependency-security check.
 
 ## Code and image licenses
 
-Code and original documentation are by Luke Steuber and released under the
+Code and original documentation are released under the
 [MIT License](LICENSE). The six specimen photographs retain their own licenses
 or public-domain status. Their creators, sources, terms, and display changes
 are listed in [Third-party notices](THIRD_PARTY_NOTICES.md) and in the atlas's
