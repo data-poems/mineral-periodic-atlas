@@ -225,10 +225,10 @@ test("element labels count variable listings as well as required ones", async ({
   );
   await expect(elementCell(page, "Iron", "Fe")).toHaveAttribute(
     "aria-label",
-    "Iron, Fe, atomic number 26, 13 matching minerals, a variable occupant in 4 more",
+    "Iron, Fe, atomic number 26, 15 matching minerals, a variable occupant in 5 more",
   );
   await elementCell(page, "Iron", "Fe").click();
-  await expect(page.locator(".detail-heading b")).toHaveText("17");
+  await expect(page.locator(".detail-heading b")).toHaveText("20");
 });
 
 test("focusing a mineral card previews it without marking it selected or losing focus", async ({ page }) => {
@@ -257,9 +257,9 @@ test("comparison names the active slot, the hidden shared records, and the filte
   await expect(slots.nth(1)).toHaveAttribute("aria-pressed", "false");
 
   const shared = page.locator(".shared-minerals");
-  await expect(page.locator(".compare-junction span")).toHaveText("23");
+  await expect(page.locator(".compare-junction span")).toHaveText("25");
   await expect(shared.locator("button")).toHaveCount(5);
-  await expect(shared).toContainText("first 5 of 23");
+  await expect(shared).toContainText("first 5 of 25");
 
   await page.getByRole("button", { name: "Filters" }).click();
   await page.getByLabel("Crystal system").selectOption("triclinic");
@@ -269,7 +269,7 @@ test("comparison names the active slot, the hidden shared records, and the filte
 
 test("a link to a mineral the element does not list opens without that mineral", async ({ page }) => {
   await page.goto("/periodic/?element=Fe&mineral=quartz");
-  await expect(page.locator(".detail-heading b")).toHaveText("17");
+  await expect(page.locator(".detail-heading b")).toHaveText("20");
   await expect.poll(() => queryValue(page, "mineral")).toBeNull();
   await expect(page.locator(".locality-row.active")).toHaveCount(0);
 
@@ -344,7 +344,7 @@ test("opens with no element selected and no connection lines", async ({ page }) 
 
   await elementCell(page, "Silicon", "Si").click();
   await expect.poll(() => queryValue(page, "element")).toBe("Si");
-  await expect(page.locator(".detail-heading b")).toHaveText("23");
+  await expect(page.locator(".detail-heading b")).toHaveText("25");
   await expect(page.locator(".connection-path").first()).toBeAttached();
 
   await elementCell(page, "Silicon", "Si").click();

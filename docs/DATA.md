@@ -30,6 +30,8 @@ not establish that it never occurs in that mineral.
 | Allanite-(Ce) | A named Ce-dominant species and ideal formula, rather than a claim covering the entire group | [Allanite-(Ce)](https://handbookofmineralogy.org/pdfs/allanite-Ce.pdf) |
 | Rubicline | Rb-dominant species; K can substitute | [Original description](https://pubs.geoscienceworld.org/msa/ammin/article/83/11-12_Part_1/1335/43446/Rubicline-a-new-feldspar-from-San-Piero-in-Campo) |
 | Pentlandite | Fe and Ni retained in the represented species formula; parentheses describe variable proportions | [Pentlandite](https://handbookofmineralogy.org/pdfs/pentlandite.pdf) |
+| Tetrahedrite series | Cu, Sb and S shared; Fe, Zn and Ag vary. The IMA now names separate species such as tetrahedrite-(Fe) | [Tetrahedrite](https://www.handbookofmineralogy.org/pdfs/tetrahedrite.pdf) |
+| Pyrochlore group | Nb and O shared; Ca, Na, OH and F vary. The IMA now names separate species such as fluorcalciopyrochlore | [Pyrochlore](https://www.handbookofmineralogy.org/pdfs/pyrochlore.pdf) |
 
 ## Navigation families
 
@@ -48,6 +50,10 @@ other oxysalts, such as carbonates and sulfates, retain their own filter chips.
 See [scheelite](https://www.handbookofmineralogy.org/pdfs/scheelite.pdf),
 [powellite](https://www.handbookofmineralogy.org/pdfs/powellite.pdf), and the
 [IMA–CNMNC classification](https://doi.org/10.1180/mgm.2022.105).
+
+Small classes share a chip with a larger one: chromates with sulfates, vanadates
+with phosphates, hydroxides with oxides, and selenides, arsenides, antimonides
+and tellurides with sulfides.
 
 Tourmaline's general-formula V and W are site labels. They must not be parsed as
 vanadium and tungsten. This does not claim that vanadium never occurs in
@@ -82,7 +88,9 @@ Monazite-(Sm) and xenotime-(Yb) show an unknown hardness because I found no
 published value. Rubicline and rheniite do too: the Handbook of Mineralogy
 lists their hardness as not determined
 ([rubicline](https://www.handbookofmineralogy.org/pdfs/rubicline.pdf),
-[rheniite](https://www.handbookofmineralogy.org/pdfs/rheniite.pdf)). A mineral with unknown hardness appears under no hardness
+[rheniite](https://www.handbookofmineralogy.org/pdfs/rheniite.pdf)). Otavite, indite, irarsite, erlichmanite
+and stibiopalladinite are also unknown: the Handbook gives no measured Mohs
+value for them. A mineral with unknown hardness appears under no hardness
 filter. Gadolinium stays a variable occupant only: I found no color or hardness
 for monazite-(Gd).
 
