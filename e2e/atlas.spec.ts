@@ -407,3 +407,45 @@ test("element cells keep their text inside at phone and desktop widths", async (
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
 });
+
+test("the whole table and the families fit a laptop window, under one header row", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("?");
+  await expect(page.getByRole("heading", { level: 1, name: "Mineral Periodic Atlas" })).toBeVisible();
+  const box = async (selector: string) => (await page.locator(selector).first().boundingBox())!;
+  const grid = await box(".periodic-grid");
+  expect(grid.y).toBeLessThan(80);
+  expect(grid.y + grid.height).toBeLessThan(900);
+  expect(Math.abs((await box(".topbar h1")).x - grid.x)).toBeLessThan(5);
+});
+
+for (const width of [900, 1024, 1181, 1440, 1920]) {
+  test(`family buttons sit in the table's gap and cover no element at ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("?");
+    await expect(page.locator(".filter-chip")).toHaveCount(11);
+    const covered = await page.evaluate(() => {
+      const cells = Array.from(document.querySelectorAll(".element-cell"));
+      return Array.from(document.querySelectorAll(".filter-chip")).filter((chip) => {
+        const a = chip.getBoundingClientRect();
+        return cells.some((cell) => {
+          const b = cell.getBoundingClientRect();
+          return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+        });
+      }).map((chip) => chip.textContent);
+    });
+    expect(covered).toEqual([]);
+    await page.getByRole("button", { name: "Sulfides" }).click();
+    await expect.poll(() => new URL(page.url()).searchParams.get("family")).toBe("sulfide");
+  });
+}
+
+test("the phone header keeps its buttons on the title row", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("?");
+  const tops = await page.locator(".topbar h1, .compare-toggle, .advanced-toggle, .icon-button").evaluateAll((nodes) => nodes.map((node) => {
+    const box = node.getBoundingClientRect();
+    return Math.round(box.top + box.height / 2);
+  }));
+  expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(4);
+});
