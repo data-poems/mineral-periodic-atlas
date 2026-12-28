@@ -201,3 +201,18 @@ test.describe("phone interaction", () => {
     await expect.poll(() => new URL(page.url()).search).toBe("");
   });
 });
+
+test("hardness filter lists a mineral under each band its Mohs range reaches", async ({ page }) => {
+  await page.goto("/periodic/?element=Pb&filters=1");
+  const card = (name: string) => page.locator(".mineral-card .mineral-topline strong", { hasText: new RegExp(`^${name}$`) });
+
+  await page.getByLabel("Mohs hardness").selectOption("moderate");
+  await expect(card("Cerussite")).toHaveCount(1);
+  await expect(card("Galena")).toHaveCount(0);
+  await expect(card("Anglesite")).toHaveCount(1);
+
+  await page.getByLabel("Mohs hardness").selectOption("soft");
+  await expect(card("Galena")).toHaveCount(1);
+  await expect(card("Anglesite")).toHaveCount(1);
+  await expect(card("Cerussite")).toHaveCount(0);
+});

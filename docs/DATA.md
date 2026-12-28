@@ -60,14 +60,18 @@ Each broader group can include chemistry beyond this collection's formula.
 ## Properties, places, and images
 
 Hardness ranges, crystal systems, and typical colors support browsing. They do
-not describe every specimen. Rhombohedral minerals are listed as trigonal:
-millerite's space group is R3m
-([Handbook of Mineralogy](https://www.handbookofmineralogy.org/pdfs/millerite.pdf),
-which files it, like calcite and quartz, under its broader "hexagonal" heading).
-A mineral with more than one polytype is listed under one of them; talc, for
-example, is triclinic or monoclinic and appears here as monoclinic. Map coordinates mark selected classic or type
+not describe every specimen. Map coordinates mark selected classic or type
 localities, sometimes a district or regional approximation. They are not
 sampling locations or distribution boundaries.
+
+The hardness filter lists a mineral under every band its Mohs range reaches,
+so gold (2.5–3) appears under both Soft and Moderate.
+
+Rhombohedral minerals are listed as trigonal. Millerite's space group is R3m;
+the [Handbook of Mineralogy](https://www.handbookofmineralogy.org/pdfs/millerite.pdf)
+files it, like calcite and quartz, under its broader “hexagonal” heading. A
+mineral with more than one polytype is listed under one of them: talc is
+triclinic or monoclinic and appears here as monoclinic.
 
 A photograph illustrates the mineral. Its specimen origin can differ from the
 mapped locality. Photo credits identify that distinction where the source

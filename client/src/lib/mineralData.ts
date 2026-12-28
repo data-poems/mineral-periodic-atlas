@@ -171,12 +171,25 @@ const baseMinerals: MineralBase[] = [
   { id: "xenotime", name: "Xenotime-(Y)", formula: "YPO₄", family: "phosphate", elements: ["Y", "P", "O"], note: "A yttrium phosphate common as an accessory mineral in igneous rocks.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Xenotime-(Y).shtml" },
 ];
 
-const band = (minimum: number, maximum: number): HardnessBand => {
-  if (maximum <= 2.5) return "soft";
-  if (maximum <= 5) return "moderate";
-  if (maximum < 7.5) return "hard";
-  return "very-hard";
-};
+// Each band runs from its lower bound up to the next band's lower bound, so a
+// value between two labels (galena's 2.75, for example) still falls in one band.
+const hardnessBandFloors: Array<[HardnessBand, number]> = [
+  ["soft", 1],
+  ["moderate", 3],
+  ["hard", 5.5],
+  ["very-hard", 7.5],
+];
+
+const band = (hardness: number): HardnessBand =>
+  hardnessBandFloors.reduce<HardnessBand>((current, [id, floor]) => hardness >= floor ? id : current, "soft");
+
+/** True when any part of a Mohs range falls inside the band. */
+export function matchesHardnessBand([minimum, maximum]: [number, number], filter: HardnessBand): boolean {
+  const index = hardnessBandFloors.findIndex(([id]) => id === filter);
+  const floor = hardnessBandFloors[index][1];
+  const ceiling = hardnessBandFloors[index + 1]?.[1] ?? Infinity;
+  return minimum < ceiling && maximum >= floor;
+}
 
 type TraitData = {
   hardness: [number, number];
@@ -285,7 +298,7 @@ export const minerals: MineralData[] = baseMinerals.map((mineral) => {
   return {
     ...mineral,
     ...traits,
-    hardnessBand: band(...traits.hardness),
+    hardnessBand: band(traits.hardness[1]),
   };
 });
 

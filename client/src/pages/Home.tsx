@@ -17,6 +17,7 @@ import { parseAtlasQuery, serializeAtlasQuery, type AtlasQuery } from "@/lib/atl
 import {
   elements,
   familyMeta,
+  matchesHardnessBand,
   minerals,
   type ColorGroup,
   type CrystalSystem,
@@ -141,7 +142,7 @@ export default function Home() {
   const filteredMinerals = useMemo(
     () => minerals.filter((mineral) =>
       (family === "all" || mineral.family === family) &&
-      (hardnessFilter === "all" || mineral.hardnessBand === hardnessFilter) &&
+      (hardnessFilter === "all" || matchesHardnessBand(mineral.hardness, hardnessFilter)) &&
       (crystalFilter === "all" || mineral.crystalSystem === crystalFilter) &&
       (colorFilter === "all" || mineral.colorGroup === colorFilter),
     ),
