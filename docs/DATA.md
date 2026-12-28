@@ -78,6 +78,14 @@ mapped locality. Photo credits identify that distinction where the source
 provides an origin. Thumbnail display crops the image; open the original photo
 to inspect its full composition. Screen color is not a diagnostic mineral test.
 
+Monazite-(Sm) and xenotime-(Yb) show an unknown hardness because I found no
+published value. Rubicline and rheniite do too: the Handbook of Mineralogy
+lists their hardness as not determined
+([rubicline](https://www.handbookofmineralogy.org/pdfs/rubicline.pdf),
+[rheniite](https://www.handbookofmineralogy.org/pdfs/rheniite.pdf)). A mineral with unknown hardness appears under no hardness
+filter. Gadolinium stays a variable occupant only: I found no color or hardness
+for monazite-(Gd).
+
 ## Validation limits
 
 The data validator checks element symbols, duplicate records, property ranges,

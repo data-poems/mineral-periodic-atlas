@@ -64,7 +64,11 @@ const hardnessOptions: Array<{ id: "all" | HardnessBand; label: string; detail: 
 const crystalOptions: Array<"all" | CrystalSystem> = ["all", "cubic", "tetragonal", "orthorhombic", "hexagonal", "trigonal", "monoclinic", "triclinic"];
 const colorOptions: Array<"all" | ColorGroup> = ["all", "light", "green", "blue", "warm", "dark", "metallic", "multicolor"];
 const titleCase = (value: string) => value === "all" ? "Any" : value.replace("-", " ").replace(/^./, (letter) => letter.toUpperCase());
-const hardnessLabel = ([minimum, maximum]: [number, number]) => minimum === maximum ? `${minimum}` : `${minimum}–${maximum}`;
+const hardnessLabel = (hardness: MineralData["hardness"]) => {
+  if (!hardness) return "unknown";
+  const [minimum, maximum] = hardness;
+  return minimum === maximum ? `${minimum}` : `${minimum}–${maximum}`;
+};
 const atlasValidity = {
   elements: new Set(elements.map((element) => element.symbol)),
   minerals: new Set(minerals.map((mineral) => mineral.id)),

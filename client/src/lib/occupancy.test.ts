@@ -126,11 +126,11 @@ describe("periodic-table count labels", () => {
     expect(mineralCountLabel(0, 1)).toBe("a variable occupant in 1 mineral");
   });
 
-  it("does not report zero for lanthanum, which two records list as variable", () => {
-    const listings = minerals.map((mineral) => listsMineralForElement(mineral, "La"));
+  it("does not report zero for gadolinium, which one record lists as variable", () => {
+    const listings = minerals.map((mineral) => listsMineralForElement(mineral, "Gd"));
     const required = listings.filter((listing) => listing === "required").length;
     const variable = listings.filter((listing) => listing === "substitute").length;
-    expect([required, variable]).toEqual([0, 2]);
+    expect([required, variable]).toEqual([0, 1]);
     expect(mineralCountLabel(required, variable)).not.toContain("0 matching");
   });
 });

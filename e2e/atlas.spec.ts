@@ -219,9 +219,9 @@ test("hardness filter lists a mineral under each band its Mohs range reaches", a
 
 test("element labels count variable listings as well as required ones", async ({ page }) => {
   await page.goto("/periodic/");
-  await expect(elementCell(page, "Lanthanum", "La")).toHaveAttribute(
+  await expect(elementCell(page, "Gadolinium", "Gd")).toHaveAttribute(
     "aria-label",
-    "Lanthanum, La, atomic number 57, a variable occupant in 2 minerals",
+    "Gadolinium, Gd, atomic number 64, a variable occupant in 1 mineral",
   );
   await expect(elementCell(page, "Iron", "Fe")).toHaveAttribute(
     "aria-label",
@@ -376,4 +376,12 @@ test("elements without minerals are dimmed and say why", async ({ page }) => {
   await page.goto("/periodic/?element=Fe&family=halide");
   await expect(page.locator(".empty-state")).toContainText("No mineral in the current filter combination contains Iron.");
   await expect(page.getByRole("button", { name: "Clear all filters" })).toBeVisible();
+});
+
+test("a mineral with no published hardness says so and leaves hardness filters", async ({ page }) => {
+  await page.goto("/periodic/?element=Yb");
+  await expect(page.locator(".mineral-card")).toContainText("Xenotime-(Yb)");
+  await expect(page.locator(".mineral-card")).toContainText("H unknown");
+  await page.goto("/periodic/?element=Yb&hardness=moderate");
+  await expect(page.locator(".mineral-card")).toHaveCount(0);
 });

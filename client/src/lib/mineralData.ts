@@ -47,8 +47,9 @@ export type MineralData = {
   imageLicenseUrl?: string;
   imageOrigin?: string;
   occupancyNote?: string;
-  hardness: [number, number];
-  hardnessBand: HardnessBand;
+  /** Mohs range, or null when no published value was found. */
+  hardness: [number, number] | null;
+  hardnessBand: HardnessBand | null;
   crystalSystem: CrystalSystem;
   colorGroup: ColorGroup;
   coordinates?: { lat: number; lng: number };
@@ -169,6 +170,12 @@ const baseMinerals: MineralBase[] = [
   { id: "lorandite", name: "Lorandite", formula: "TlAsS₂", family: "sulfide", elements: ["Tl", "As", "S"], note: "A rare thallium–arsenic sulfosalt from low-temperature deposits.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-2434.html" },
   { id: "calaverite", name: "Calaverite", formula: "AuTe₂", family: "sulfide", elements: ["Au", "Te"], note: "A metallic gold telluride and economically important gold mineral.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-852.html" },
   { id: "xenotime", name: "Xenotime-(Y)", formula: "YPO₄", family: "phosphate", elements: ["Y", "P", "O"], note: "A yttrium phosphate common as an accessory mineral in igneous rocks.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Xenotime-(Y).shtml" },
+  { id: "vanadinite", name: "Vanadinite", formula: "Pb₅(VO₄)₃Cl", family: "phosphate", elements: ["Pb", "V", "O", "Cl"], note: "A lead vanadate that forms where lead deposits weather. Vanadates are grouped here with phosphates.", sourceName: "Handbook of Mineralogy", sourceUrl: "https://www.handbookofmineralogy.org/pdfs/vanadinite.pdf" },
+  { id: "hollingworthite", name: "Hollingworthite", formula: "RhAsS", family: "sulfide", elements: ["Rh", "As", "S"], note: "A rhodium arsenic sulfide found as microscopic grains in platinum deposits.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Hollingworthite.shtml" },
+  { id: "monazite-la", name: "Monazite-(La)", formula: "LaPO₄", family: "phosphate", elements: ["La", "P", "O"], note: "The monazite in which lanthanum is the main rare earth.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Monazite-(La).shtml" },
+  { id: "monazite-nd", name: "Monazite-(Nd)", formula: "NdPO₄", family: "phosphate", elements: ["Nd", "P", "O"], note: "The monazite in which neodymium is the main rare earth.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Monazite-(Nd).shtml" },
+  { id: "monazite-sm", name: "Monazite-(Sm)", formula: "SmPO₄", family: "phosphate", elements: ["Sm", "P", "O"], note: "The monazite in which samarium is the main rare earth, first described from a pegmatite in Manitoba.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Monazite-(Sm).shtml" },
+  { id: "xenotime-yb", name: "Xenotime-(Yb)", formula: "YbPO₄", family: "phosphate", elements: ["Yb", "P", "O"], note: "The ytterbium counterpart of xenotime-(Y), found in pegmatites in Manitoba.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Xenotime-(Yb).shtml" },
 ];
 
 // Each band runs from its lower bound up to the next band's lower bound, so a
@@ -183,8 +190,10 @@ const hardnessBandFloors: Array<[HardnessBand, number]> = [
 const band = (hardness: number): HardnessBand =>
   hardnessBandFloors.reduce<HardnessBand>((current, [id, floor]) => hardness >= floor ? id : current, "soft");
 
-/** True when any part of a Mohs range falls inside the band. */
-export function matchesHardnessBand([minimum, maximum]: [number, number], filter: HardnessBand): boolean {
+/** True when any part of a Mohs range falls inside the band. An unknown hardness matches no band. */
+export function matchesHardnessBand(hardness: [number, number] | null, filter: HardnessBand): boolean {
+  if (!hardness) return false;
+  const [minimum, maximum] = hardness;
   const index = hardnessBandFloors.findIndex(([id]) => id === filter);
   const floor = hardnessBandFloors[index][1];
   const ceiling = hardnessBandFloors[index + 1]?.[1] ?? Infinity;
@@ -192,7 +201,7 @@ export function matchesHardnessBand([minimum, maximum]: [number, number], filter
 }
 
 type TraitData = {
-  hardness: [number, number];
+  hardness: [number, number] | null;
   crystalSystem: CrystalSystem;
   colorGroup: ColorGroup;
   coordinates?: { lat: number; lng: number };
@@ -280,16 +289,22 @@ const mineralTraits: Record<string, TraitData> = {
   germanite: { hardness: [4, 4], crystalSystem: "cubic", colorGroup: "warm" },
   clausthalite: { hardness: [2.5, 3], crystalSystem: "cubic", colorGroup: "metallic" },
   bromargyrite: { hardness: [2.5, 2.5], crystalSystem: "cubic", colorGroup: "green" },
-  rubicline: { hardness: [6, 6], crystalSystem: "triclinic", colorGroup: "light" },
+  rubicline: { hardness: null, crystalSystem: "triclinic", colorGroup: "light" },
   rutheniridosmine: { hardness: [6, 7], crystalSystem: "hexagonal", colorGroup: "metallic" },
   greenockite: { hardness: [3, 3.5], crystalSystem: "hexagonal", colorGroup: "warm" },
   roquesite: { hardness: [3.5, 4], crystalSystem: "tetragonal", colorGroup: "dark" },
   iodargyrite: { hardness: [1.5, 2], crystalSystem: "hexagonal", colorGroup: "light" },
   tantalite: { hardness: [6, 6.5], crystalSystem: "orthorhombic", colorGroup: "dark" },
-  rheniite: { hardness: [1.5, 1.5], crystalSystem: "triclinic", colorGroup: "metallic" },
+  rheniite: { hardness: null, crystalSystem: "triclinic", colorGroup: "metallic" },
   lorandite: { hardness: [2, 2.5], crystalSystem: "monoclinic", colorGroup: "warm" },
   calaverite: { hardness: [2.5, 3], crystalSystem: "monoclinic", colorGroup: "metallic" },
   xenotime: { hardness: [4, 5], crystalSystem: "tetragonal", colorGroup: "warm" },
+  vanadinite: { hardness: [2.5, 3], crystalSystem: "hexagonal", colorGroup: "warm" },
+  hollingworthite: { hardness: [6, 6.5], crystalSystem: "cubic", colorGroup: "metallic" },
+  "monazite-la": { hardness: [5, 5.5], crystalSystem: "monoclinic", colorGroup: "warm" },
+  "monazite-nd": { hardness: [5, 5.5], crystalSystem: "monoclinic", colorGroup: "warm" },
+  "monazite-sm": { hardness: null, crystalSystem: "monoclinic", colorGroup: "warm" },
+  "xenotime-yb": { hardness: null, crystalSystem: "tetragonal", colorGroup: "light" },
 };
 
 export const minerals: MineralData[] = baseMinerals.map((mineral) => {
@@ -298,7 +313,7 @@ export const minerals: MineralData[] = baseMinerals.map((mineral) => {
   return {
     ...mineral,
     ...traits,
-    hardnessBand: band(traits.hardness[1]),
+    hardnessBand: traits.hardness && band(traits.hardness[1]),
   };
 });
 

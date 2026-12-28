@@ -93,6 +93,7 @@ describe("hardness bands", () => {
 
   it("places every record in at least one band, including its own", () => {
     for (const mineral of minerals) {
+      if (!mineral.hardness || !mineral.hardnessBand) continue;
       expect(matchesHardnessBand(mineral.hardness, mineral.hardnessBand), mineral.id).toBe(true);
       expect(bands.filter((band) => matchesHardnessBand(mineral.hardness, band)).length, mineral.id).toBeGreaterThan(0);
     }
@@ -104,5 +105,22 @@ describe("hardness bands", () => {
     expect(matching("moderate")).not.toContain("galena");
     expect(matching("hard")).toEqual(expect.arrayContaining(["ilmenite", "garnet", "tourmaline"]));
     expect(matching("very-hard")).toEqual(expect.arrayContaining(["garnet", "tourmaline", "diamond"]));
+  });
+});
+
+describe("records that fill element gaps", () => {
+  it.each([["V", "vanadinite"], ["Rh", "hollingworthite"], ["Yb", "xenotime-yb"], ["La", "monazite-la"], ["Nd", "monazite-nd"], ["Sm", "monazite-sm"]])(
+    "%s is a required element of %s", (symbol, id) => {
+      expect(minerals.find((mineral) => mineral.id === id)?.elements).toContain(symbol);
+    },
+  );
+
+  it("leaves an unpublished hardness unknown and out of every band", () => {
+    const unknown = minerals.filter((mineral) => mineral.hardness === null);
+    expect(unknown.map((mineral) => mineral.id).sort()).toEqual(["monazite-sm", "rheniite", "rubicline", "xenotime-yb"]);
+    for (const { hardness, hardnessBand } of unknown) {
+      expect(hardnessBand).toBeNull();
+      expect((["soft", "moderate", "hard", "very-hard"] as const).some((band) => matchesHardnessBand(hardness, band))).toBe(false);
+    }
   });
 });
