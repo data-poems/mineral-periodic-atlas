@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { familyMeta, minerals } from "./mineralData";
+import { familyMeta, matchesHardnessBand, minerals, type HardnessBand } from "./mineralData";
 
 describe("mineral family taxonomy", () => {
   it("keeps the reviewed oxysalt navigation records and their sources", () => {
@@ -24,5 +24,74 @@ describe("mineral family taxonomy", () => {
       recordKind: "series",
       substitutes: ["Fe", "Mn"],
     });
+  });
+});
+
+describe("reviewed property and source corrections", () => {
+  const byId = (id: string) => {
+    const mineral = minerals.find((item) => item.id === id);
+    if (!mineral) throw new Error(`Missing mineral ${id}`);
+    return mineral;
+  };
+
+  it("lists millerite (space group R3m) as trigonal, like the other rhombohedral records", () => {
+    expect(byId("millerite").crystalSystem).toBe("trigonal");
+    expect(byId("calcite").crystalSystem).toBe("trigonal");
+  });
+
+  it("links scheelite and powellite to their Handbook of Mineralogy sheets", () => {
+    expect(byId("scheelite")).toMatchObject({
+      sourceName: "Handbook of Mineralogy",
+      sourceUrl: "https://www.handbookofmineralogy.org/pdfs/scheelite.pdf",
+    });
+    expect(byId("powellite")).toMatchObject({
+      sourceName: "Handbook of Mineralogy",
+      sourceUrl: "https://www.handbookofmineralogy.org/pdfs/powellite.pdf",
+    });
+  });
+
+  it("has no source link to the retired RRUFF specimen addresses", () => {
+    expect(minerals.filter((mineral) => mineral.sourceUrl?.includes("rruff.info")).map((mineral) => mineral.id)).toEqual([]);
+  });
+});
+
+describe("hardness bands", () => {
+  const bands: HardnessBand[] = ["soft", "moderate", "hard", "very-hard"];
+  const matching = (band: HardnessBand) =>
+    minerals.filter((mineral) => matchesHardnessBand(mineral.hardness, band)).map((mineral) => mineral.id);
+
+  it("keeps galena (Mohs 2.5–2.75) soft and out of the 3–5 band", () => {
+    const galena = minerals.find((mineral) => mineral.id === "galena")!;
+    expect(galena.hardness).toEqual([2.5, 2.75]);
+    expect(galena.hardnessBand).toBe("soft");
+    expect(matchesHardnessBand(galena.hardness, "soft")).toBe(true);
+    expect(matchesHardnessBand(galena.hardness, "moderate")).toBe(false);
+  });
+
+  it("matches a range against every band it reaches", () => {
+    expect(matchesHardnessBand([2.5, 3], "soft")).toBe(true);
+    expect(matchesHardnessBand([2.5, 3], "moderate")).toBe(true);
+    expect(matchesHardnessBand([2.5, 3], "hard")).toBe(false);
+    expect(matchesHardnessBand([5, 6], "moderate")).toBe(true);
+    expect(matchesHardnessBand([5, 6], "hard")).toBe(true);
+    expect(matchesHardnessBand([6.5, 7.5], "hard")).toBe(true);
+    expect(matchesHardnessBand([6.5, 7.5], "very-hard")).toBe(true);
+    expect(matchesHardnessBand([3, 3], "soft")).toBe(false);
+    expect(matchesHardnessBand([10, 10], "very-hard")).toBe(true);
+  });
+
+  it("places every record in at least one band, including its own", () => {
+    for (const mineral of minerals) {
+      expect(matchesHardnessBand(mineral.hardness, mineral.hardnessBand), mineral.id).toBe(true);
+      expect(bands.filter((band) => matchesHardnessBand(mineral.hardness, band)).length, mineral.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("returns the range-spanning records under both neighbouring bands", () => {
+    expect(matching("soft")).toEqual(expect.arrayContaining(["galena", "gold", "copper", "silver", "chrysotile", "cryolite", "anglesite", "lepidolite", "clausthalite", "calaverite"]));
+    expect(matching("moderate")).toEqual(expect.arrayContaining(["gold", "ilmenite", "turquoise", "uraninite", "monazite"]));
+    expect(matching("moderate")).not.toContain("galena");
+    expect(matching("hard")).toEqual(expect.arrayContaining(["ilmenite", "garnet", "tourmaline"]));
+    expect(matching("very-hard")).toEqual(expect.arrayContaining(["garnet", "tourmaline", "diamond"]));
   });
 });

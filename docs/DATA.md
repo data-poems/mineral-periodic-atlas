@@ -45,8 +45,8 @@ Columbite-(Fe) and Tantalite-(Fe)) and the wolframite group (including ferberite
 and hübnerite) inside the structurally defined columbite supergroup of oxides.
 The atlas uses a separate editorial chemistry category for these filter controls;
 other oxysalts, such as carbonates and sulfates, retain their own filter chips.
-See [scheelite](https://rruff.info/scheelite/display%3Ddefault/R150130),
-[powellite](https://rruff.info/----/R050355), and the
+See [scheelite](https://www.handbookofmineralogy.org/pdfs/scheelite.pdf),
+[powellite](https://www.handbookofmineralogy.org/pdfs/powellite.pdf), and the
 [IMA–CNMNC classification](https://doi.org/10.1180/mgm.2022.105).
 
 Tourmaline's general-formula V and W are site labels. They must not be parsed as
@@ -63,6 +63,15 @@ Hardness ranges, crystal systems, and typical colors support browsing. They do
 not describe every specimen. Map coordinates mark selected classic or type
 localities, sometimes a district or regional approximation. They are not
 sampling locations or distribution boundaries.
+
+The hardness filter lists a mineral under every band its Mohs range reaches,
+so gold (2.5–3) appears under both Soft and Moderate.
+
+Rhombohedral minerals are listed as trigonal. Millerite's space group is R3m;
+the [Handbook of Mineralogy](https://www.handbookofmineralogy.org/pdfs/millerite.pdf)
+files it, like calcite and quartz, under its broader “hexagonal” heading. A
+mineral with more than one polytype is listed under one of them: talc is
+triclinic or monoclinic and appears here as monoclinic.
 
 A photograph illustrates the mineral. Its specimen origin can differ from the
 mapped locality. Photo credits identify that distinction where the source

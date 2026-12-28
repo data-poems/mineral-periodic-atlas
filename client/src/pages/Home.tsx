@@ -17,6 +17,7 @@ import { parseAtlasQuery, serializeAtlasQuery, type AtlasQuery } from "@/lib/atl
 import {
   elements,
   familyMeta,
+  matchesHardnessBand,
   minerals,
   type ColorGroup,
   type CrystalSystem,
@@ -24,7 +25,7 @@ import {
   type MineralData,
   type MineralFamily,
 } from "@/lib/mineralData";
-import { connectionSymbols, distinctiveElement, listsMineralForElement } from "@/lib/occupancy";
+import { connectionSymbols, distinctiveElement, listsMineralForElement, mineralCountLabel } from "@/lib/occupancy";
 import { searchElements } from "@/lib/elementSearch";
 import { publicUrl } from "@/lib/publicUrl";
 
@@ -141,7 +142,7 @@ export default function Home() {
   const filteredMinerals = useMemo(
     () => minerals.filter((mineral) =>
       (family === "all" || mineral.family === family) &&
-      (hardnessFilter === "all" || mineral.hardnessBand === hardnessFilter) &&
+      (hardnessFilter === "all" || matchesHardnessBand(mineral.hardness, hardnessFilter)) &&
       (crystalFilter === "all" || mineral.crystalSystem === crystalFilter) &&
       (colorFilter === "all" || mineral.colorGroup === colorFilter),
     ),
@@ -163,14 +164,18 @@ export default function Home() {
     [activeSymbol, filteredMinerals],
   );
 
-  const mineralCounts = useMemo(() => {
-    const counts = new Map<string, number>();
+  const { mineralCounts, variableCounts } = useMemo(() => {
+    const required = new Map<string, number>();
+    const variable = new Map<string, number>();
     for (const mineral of filteredMinerals) {
       for (const symbol of mineral.elements) {
-        counts.set(symbol, (counts.get(symbol) ?? 0) + 1);
+        required.set(symbol, (required.get(symbol) ?? 0) + 1);
+      }
+      for (const symbol of mineral.substitutes ?? []) {
+        variable.set(symbol, (variable.get(symbol) ?? 0) + 1);
       }
     }
-    return counts;
+    return { mineralCounts: required, variableCounts: variable };
   }, [filteredMinerals]);
 
   const comparison = useMemo(() => {
@@ -498,19 +503,19 @@ export default function Home() {
               <button onClick={() => setCompareMode(false)} aria-label="Close comparison"><X size={15} /></button>
             </div>
             <div className="compare-elements">
-              <button className={compareSlot === 0 ? "compare-element active" : "compare-element"} onClick={() => setCompareSlot(0)}>
+              <button className={compareSlot === 0 ? "compare-element active" : "compare-element"} aria-pressed={compareSlot === 0} onClick={() => setCompareSlot(0)}>
                 <span>A</span><strong>{compareA.symbol}</strong><div><b>{compareA.name}</b><small>{comparison.left.length} minerals</small></div>
               </button>
               <div className="compare-junction"><GitCompareArrows size={16} /><span>{comparison.shared.length}</span><small>shared</small></div>
-              <button className={compareSlot === 1 ? "compare-element active" : "compare-element"} onClick={() => setCompareSlot(1)}>
+              <button className={compareSlot === 1 ? "compare-element active" : "compare-element"} aria-pressed={compareSlot === 1} onClick={() => setCompareSlot(1)}>
                 <span>B</span><strong>{compareB.symbol}</strong><div><b>{compareB.name}</b><small>{comparison.right.length} minerals</small></div>
               </button>
             </div>
             <div className="compare-results">
               <div><span>Only {compareA.symbol}</span><b>{comparison.leftOnly.length}</b></div>
               <div className="shared-minerals">
-                <span>Shared minerals</span>
-                <div>{comparison.shared.length ? comparison.shared.slice(0, 5).map((mineral) => <button key={mineral.id} onClick={() => { setPinnedSymbol(compareA.symbol); setPinnedMineral(mineral.id); }}>{mineral.name}</button>) : <em>No shared mineral in this family filter</em>}</div>
+                <span>Shared minerals{comparison.shared.length > 5 ? ` · first 5 of ${comparison.shared.length}` : ""}</span>
+                <div>{comparison.shared.length ? comparison.shared.slice(0, 5).map((mineral) => <button key={mineral.id} onClick={() => { setPinnedSymbol(compareA.symbol); setPinnedMineral(mineral.id); }}>{mineral.name}</button>) : <em>No shared mineral in the current filters</em>}</div>
               </div>
               <div><span>Only {compareB.symbol}</span><b>{comparison.rightOnly.length}</b></div>
             </div>
@@ -571,7 +576,7 @@ export default function Home() {
                       onFocus={() => setHoveredSymbol(item.symbol)}
                       onBlur={() => setHoveredSymbol(null)}
                       onClick={() => chooseElement(item.symbol)}
-                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCount} matching minerals`}
+                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCountLabel(mineralCount, variableCounts.get(item.symbol) ?? 0)}`}
                       aria-pressed={pinnedSymbol === item.symbol}
                     >
                       <span className="atomic-number">{item.number}</span>
@@ -619,6 +624,7 @@ export default function Home() {
                   mineral={mineral}
                   occupancy={listsMineralForElement(mineral, activeSymbol) ?? "required"}
                   active={activeMineralId === mineral.id}
+                  pinned={pinnedMineral === mineral.id}
                   onEnter={() => setHoveredMineral(mineral.id)}
                   onLeave={() => setHoveredMineral(null)}
                   onClick={() => setPinnedMineral((current) => current === mineral.id ? null : mineral.id)}
@@ -673,6 +679,7 @@ function MineralCard({
   mineral,
   occupancy,
   active,
+  pinned,
   onEnter,
   onLeave,
   onClick,
@@ -680,6 +687,7 @@ function MineralCard({
   mineral: MineralData;
   occupancy: "required" | "substitute";
   active: boolean;
+  pinned: boolean;
   onEnter: () => void;
   onLeave: () => void;
   onClick: () => void;
@@ -692,13 +700,16 @@ function MineralCard({
       onMouseEnter={onEnter}
       onMouseLeave={onLeave}
       onFocus={onEnter}
-      onBlur={onLeave}
+      onBlur={(event) => {
+        // Focus moving to a link inside the card must not close the details that hold it.
+        if (!event.currentTarget.contains(event.relatedTarget)) onLeave();
+      }}
     >
       <button
         className="mineral-select"
         aria-label={`Select ${mineral.name}`}
         aria-describedby={`mineral-summary-${mineral.id}`}
-        aria-pressed={active}
+        aria-pressed={pinned}
         onClick={onClick}
       />
       {mineral.image ? (

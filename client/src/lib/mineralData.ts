@@ -112,7 +112,7 @@ const baseMinerals: MineralBase[] = [
   { id: "gypsum", name: "Gypsum", formula: "CaSO₄·2H₂O", family: "sulfate", elements: ["Ca", "S", "O", "H"], note: "A hydrated calcium sulfate used in plaster." },
   { id: "barite", name: "Barite", formula: "BaSO₄", family: "sulfate", elements: ["Ba", "S", "O"], note: "A dense barium sulfate mineral." },
   { id: "apatite", name: "Apatite group", formula: "Ca₅(PO₄)₃(F,Cl,OH)", family: "phosphate", recordKind: "group", elements: ["Ca", "P", "O"], substitutes: ["F", "Cl", "H"], note: "A phosphate group whose channel anion may be F, Cl, or OH." },
-  { id: "scheelite", name: "Scheelite", formula: "CaWO₄", family: "oxysalt", elements: ["Ca", "W", "O"], note: "A calcium tungstate in the scheelite group and an important tungsten mineral.", sourceName: "RRUFF / IMA specimen record", sourceUrl: "https://rruff.info/scheelite/display%3Ddefault/R150130" },
+  { id: "scheelite", name: "Scheelite", formula: "CaWO₄", family: "oxysalt", elements: ["Ca", "W", "O"], note: "A calcium tungstate in the scheelite group and an important tungsten mineral.", sourceName: "Handbook of Mineralogy", sourceUrl: "https://www.handbookofmineralogy.org/pdfs/scheelite.pdf" },
   { id: "gold", name: "Native gold", formula: "Au", family: "native", elements: ["Au"], note: "Gold occurring as a native elemental mineral." },
   { id: "copper", name: "Native copper", formula: "Cu", family: "native", elements: ["Cu"], note: "Copper occurring naturally in elemental form." },
   { id: "graphite", name: "Graphite", formula: "C", family: "native", elements: ["C"], note: "A crystalline allotrope of elemental carbon." },
@@ -147,7 +147,7 @@ const baseMinerals: MineralBase[] = [
   { id: "michenerite", name: "Michenerite", formula: "PdBiTe", family: "sulfide", elements: ["Pd", "Bi", "Te"], note: "A rare palladium–bismuth telluride mineral.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-2703.html" },
   { id: "skutterudite", name: "Skutterudite", formula: "CoAs₃", family: "sulfide", elements: ["Co", "As"], note: "A metallic cobalt arsenide of the skutterudite group.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-3682.html" },
   { id: "millerite", name: "Millerite", formula: "NiS", family: "sulfide", elements: ["Ni", "S"], note: "A nickel sulfide often forming radiating acicular crystals.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-2711.html" },
-  { id: "powellite", name: "Powellite", formula: "CaMoO₄", family: "oxysalt", elements: ["Ca", "Mo", "O"], note: "A calcium molybdate in the scheelite group.", sourceName: "RRUFF / IMA specimen record", sourceUrl: "https://rruff.info/----/R050355" },
+  { id: "powellite", name: "Powellite", formula: "CaMoO₄", family: "oxysalt", elements: ["Ca", "Mo", "O"], note: "A calcium molybdate in the scheelite group.", sourceName: "Handbook of Mineralogy", sourceUrl: "https://www.handbookofmineralogy.org/pdfs/powellite.pdf" },
   { id: "wolframite", name: "Wolframite series", formula: "(Fe,Mn)WO₄", family: "oxysalt", recordKind: "series", elements: ["W", "O"], substitutes: ["Fe", "Mn"], occupancyNote: "Fe and Mn share the metal site between the ferberite and hübnerite endmembers.", note: "The ferberite–hübnerite tungsten series and an important tungsten ore.", sourceName: "IMA–CNMNC columbite-supergroup classification", sourceUrl: "https://doi.org/10.1180/mgm.2022.105" },
   { id: "lepidolite", name: "Lepidolite", formula: "K(Li,Al)₃(Si,Al)₄O₁₀(F,OH)₂", family: "silicate", recordKind: "group", elements: ["K", "Li", "Al", "Si", "O"], substitutes: ["F", "H"], note: "A lithium-rich mica common in rare-element pegmatites.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Lepidolite.shtml" },
   { id: "pollucite", name: "Pollucite", formula: "CsAlSi₂O₆·nH₂O", family: "silicate", elements: ["Cs", "Al", "Si", "O"], substitutes: ["Na", "H"], occupancyNote: "Cs defines this species. Na can substitute, and the water content varies.", note: "A caesium-rich zeolite found in rare-element pegmatites.", sourceName: "Mindat", sourceUrl: "https://www.mindat.org/min-3255.html" },
@@ -171,12 +171,25 @@ const baseMinerals: MineralBase[] = [
   { id: "xenotime", name: "Xenotime-(Y)", formula: "YPO₄", family: "phosphate", elements: ["Y", "P", "O"], note: "A yttrium phosphate common as an accessory mineral in igneous rocks.", sourceName: "Webmineral", sourceUrl: "https://webmineral.com/data/Xenotime-(Y).shtml" },
 ];
 
-const band = (minimum: number, maximum: number): HardnessBand => {
-  if (maximum <= 2.5) return "soft";
-  if (maximum <= 5) return "moderate";
-  if (maximum < 7.5) return "hard";
-  return "very-hard";
-};
+// Each band runs from its lower bound up to the next band's lower bound, so a
+// value between two labels (galena's 2.75, for example) still falls in one band.
+const hardnessBandFloors: Array<[HardnessBand, number]> = [
+  ["soft", 1],
+  ["moderate", 3],
+  ["hard", 5.5],
+  ["very-hard", 7.5],
+];
+
+const band = (hardness: number): HardnessBand =>
+  hardnessBandFloors.reduce<HardnessBand>((current, [id, floor]) => hardness >= floor ? id : current, "soft");
+
+/** True when any part of a Mohs range falls inside the band. */
+export function matchesHardnessBand([minimum, maximum]: [number, number], filter: HardnessBand): boolean {
+  const index = hardnessBandFloors.findIndex(([id]) => id === filter);
+  const floor = hardnessBandFloors[index][1];
+  const ceiling = hardnessBandFloors[index + 1]?.[1] ?? Infinity;
+  return minimum < ceiling && maximum >= floor;
+}
 
 type TraitData = {
   hardness: [number, number];
@@ -254,7 +267,7 @@ const mineralTraits: Record<string, TraitData> = {
   sperrylite: { hardness: [6, 7], crystalSystem: "cubic", colorGroup: "metallic" },
   michenerite: { hardness: [2.5, 2.5], crystalSystem: "cubic", colorGroup: "metallic" },
   skutterudite: { hardness: [5.5, 6], crystalSystem: "cubic", colorGroup: "metallic" },
-  millerite: { hardness: [3, 3.5], crystalSystem: "hexagonal", colorGroup: "metallic" },
+  millerite: { hardness: [3, 3.5], crystalSystem: "trigonal", colorGroup: "metallic" },
   powellite: { hardness: [3.5, 4], crystalSystem: "tetragonal", colorGroup: "warm" },
   wolframite: { hardness: [4, 4.5], crystalSystem: "monoclinic", colorGroup: "dark" },
   lepidolite: { hardness: [2.5, 3], crystalSystem: "monoclinic", colorGroup: "warm" },
@@ -285,7 +298,7 @@ export const minerals: MineralData[] = baseMinerals.map((mineral) => {
   return {
     ...mineral,
     ...traits,
-    hardnessBand: band(...traits.hardness),
+    hardnessBand: band(traits.hardness[1]),
   };
 });
 

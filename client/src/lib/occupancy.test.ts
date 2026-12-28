@@ -5,6 +5,7 @@ import {
   distinctiveElement,
   formulaTreatsVWAsSites,
   listsMineralForElement,
+  mineralCountLabel,
   occupancySymbols,
 } from "./occupancy";
 
@@ -109,5 +110,27 @@ describe("distinctiveElement", () => {
 
   it("skips oxygen when choosing a default camera element", () => {
     expect(distinctiveElement(byId("kaolinite"))).toBe("Al");
+  });
+});
+
+describe("periodic-table count labels", () => {
+  it("names required listings alone when nothing is variable", () => {
+    expect(mineralCountLabel(0, 0)).toBe("0 matching minerals");
+    expect(mineralCountLabel(1, 0)).toBe("1 matching mineral");
+    expect(mineralCountLabel(23, 0)).toBe("23 matching minerals");
+  });
+
+  it("adds variable listings so the label agrees with the detail panel", () => {
+    expect(mineralCountLabel(13, 4)).toBe("13 matching minerals, a variable occupant in 4 more");
+    expect(mineralCountLabel(0, 2)).toBe("a variable occupant in 2 minerals");
+    expect(mineralCountLabel(0, 1)).toBe("a variable occupant in 1 mineral");
+  });
+
+  it("does not report zero for lanthanum, which two records list as variable", () => {
+    const listings = minerals.map((mineral) => listsMineralForElement(mineral, "La"));
+    const required = listings.filter((listing) => listing === "required").length;
+    const variable = listings.filter((listing) => listing === "substitute").length;
+    expect([required, variable]).toEqual([0, 2]);
+    expect(mineralCountLabel(required, variable)).not.toContain("0 matching");
   });
 });
