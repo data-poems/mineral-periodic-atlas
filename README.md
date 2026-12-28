@@ -1,7 +1,7 @@
 # Mineral Periodic Atlas
 
 Explore the elements listed together in simplified mineral formulas. Select an element,
-focus a mineral, or compare two elements across a curated set of 91 mineral
+focus a mineral, or compare two elements across a curated set of 97 mineral
 records. The table includes all 118 elements; an empty result means there is
 no match in this collection.
 

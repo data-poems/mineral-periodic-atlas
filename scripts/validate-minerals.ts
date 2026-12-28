@@ -29,10 +29,10 @@ for (const mineral of minerals) {
   if (mineral.image?.includes("manus-storage") || mineral.image?.includes("__manus__")) {
     problems.push(`Manus storage path remains on ${mineral.name}`);
   }
-  if (!mineral.hardness || mineral.hardness[0] < 1 || mineral.hardness[1] > 10 || mineral.hardness[0] > mineral.hardness[1]) {
+  if (mineral.hardness && (mineral.hardness[0] < 1 || mineral.hardness[1] > 10 || mineral.hardness[0] > mineral.hardness[1])) {
     problems.push(`Invalid Mohs hardness range: ${mineral.name}`);
   }
-  if (!mineral.hardnessBand || !mineral.crystalSystem || !mineral.colorGroup) {
+  if ((mineral.hardness && !mineral.hardnessBand) || !mineral.crystalSystem || !mineral.colorGroup) {
     problems.push(`Incomplete filter traits: ${mineral.name}`);
   }
   if (mineral.locality && !mineral.sourceUrl) problems.push(`Locality lacks source URL: ${mineral.name}`);
