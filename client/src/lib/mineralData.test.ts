@@ -11,6 +11,7 @@ describe("mineral family taxonomy", () => {
       "powellite",
       "wolframite",
       "tantalite",
+      "pyrochlore",
     ]);
     expect(familyMeta.oxysalt.label).toBe("Oxysalts");
     expect(oxysalts.every((mineral) => mineral.sourceUrl)).toBe(true);
@@ -117,10 +118,17 @@ describe("records that fill element gaps", () => {
 
   it("leaves an unpublished hardness unknown and out of every band", () => {
     const unknown = minerals.filter((mineral) => mineral.hardness === null);
-    expect(unknown.map((mineral) => mineral.id).sort()).toEqual(["monazite-sm", "rheniite", "rubicline", "xenotime-yb"]);
+    expect(unknown.map((mineral) => mineral.id).sort()).toEqual(["erlichmanite", "indite", "irarsite", "monazite-sm", "otavite", "rheniite", "rubicline", "stibiopalladinite", "xenotime-yb"]);
     for (const { hardness, hardnessBand } of unknown) {
       expect(hardnessBand).toBeNull();
       expect((["soft", "moderate", "hard", "very-hard"] as const).some((band) => matchesHardnessBand(hardness, band))).toBe(false);
     }
   });
+});
+
+it("lists the elements that still have a single mineral", () => {
+  const counts = new Map<string, number>();
+  for (const mineral of minerals) for (const symbol of mineral.elements) counts.set(symbol, (counts.get(symbol) ?? 0) + 1);
+  const single = Array.from(counts).filter(([, count]) => count === 1).map(([symbol]) => symbol).sort();
+  expect(single).toEqual(["Br", "Ce", "Cs", "Hf", "La", "Nd", "Rb", "Re", "Rh", "Sm", "Ta", "Y", "Yb"]);
 });
