@@ -81,6 +81,8 @@ const normalizeAtlasQuery = (query: AtlasQuery): AtlasQuery => {
   // A link can name a mineral the chosen element or filters do not list; drop it so
   // the cards, the map, and the address agree.
   const selected = minerals.find((mineral) => mineral.id === next.mineral);
+  // A link with a mineral and no element opens on an element of that mineral.
+  if (selected && !next.element) next.element = distinctiveElement(selected, "Si");
   return mineralIsReachable(selected, next.element, next) ? next : { ...next, mineral: null };
 };
 const readAtlasQuery = () => normalizeAtlasQuery(parseAtlasQuery(window.location.search, atlasValidity));
@@ -143,7 +145,7 @@ export default function Home() {
   }, [pinnedSymbol]);
 
   const activeSymbol = hoveredSymbol ?? pinnedSymbol;
-  const activeElement = elements.find((item) => item.symbol === activeSymbol) ?? elements[13];
+  const activeElement = elements.find((item) => item.symbol === activeSymbol) ?? null;
   const activeMineralId = hoveredMineral ?? pinnedMineral;
   const compareA = elements.find((item) => item.symbol === compareSymbols[0]) ?? elements[13];
   const compareB = elements.find((item) => item.symbol === compareSymbols[1]) ?? elements[7];
@@ -229,7 +231,8 @@ export default function Home() {
       });
       setCompareSlot((current) => current === 0 ? 1 : 0);
     }
-    setPinnedSymbol(symbol);
+    // Outside comparison, choosing the selected element again clears the selection.
+    setPinnedSymbol(!compareMode && symbol === pinnedSymbol ? "" : symbol);
     setHoveredSymbol(null);
     setPinnedMineral(null);
     setHoveredMineral(null);
@@ -239,7 +242,7 @@ export default function Home() {
 
   const toggleCompareMode = () => {
     if (!compareMode) {
-      setCompareSymbols([pinnedSymbol, pinnedSymbol === "O" ? "Si" : "O"]);
+      setCompareSymbols([pinnedSymbol || "Si", pinnedSymbol === "O" ? "Si" : "O"]);
       setCompareSlot(1);
     }
     setCompareMode(!compareMode);
@@ -286,7 +289,11 @@ export default function Home() {
     const updateLines = () => {
       const grid = gridRef.current;
       const source = elementRefs.current[activeSymbol];
-      if (!grid || !source) return;
+      if (!grid || !source) {
+        // Nothing selected: clear any lines left from the last element.
+        setLineGeometry((current) => current.length ? [] : current);
+        return;
+      }
       const gridBox = grid.getBoundingClientRect();
       const sourceBox = source.getBoundingClientRect();
       const x1 = sourceBox.left - gridBox.left + sourceBox.width / 2;
@@ -548,7 +555,7 @@ export default function Home() {
             <div className="panel-caption">
               <div><span className="caption-index">01</span><span>ELEMENT FIELD</span></div>
               <div className="live-summary" aria-live="polite">
-                {hasRelationships ? `${connections.size} linked element${connections.size === 1 ? "" : "s"}` : "No linked elements in this view"}
+                {hasRelationships ? `${connections.size} linked element${connections.size === 1 ? "" : "s"}` : activeElement ? "No linked elements in this view" : ""}
               </div>
             </div>
 
@@ -620,25 +627,33 @@ export default function Home() {
             </div>
           </section>
 
-          <aside className="detail-panel" aria-label={`Minerals containing ${activeElement.name}`}>
-            <div className={`element-portrait kind-${activeElement.kind}`}>
-              <span className="portrait-number">{activeElement.number.toString().padStart(3, "0")}</span>
-              <strong>{activeElement.symbol}</strong>
-              <div>
-                <h2>{activeElement.name}</h2>
-                <p>{kindLabels[activeElement.kind]}</p>
+          <aside className="detail-panel" aria-label={activeElement ? `Minerals containing ${activeElement.name}` : "Minerals"}>
+            {activeElement ? (
+              <div className={`element-portrait kind-${activeElement.kind}`}>
+                <span className="portrait-number">{activeElement.number.toString().padStart(3, "0")}</span>
+                <strong>{activeElement.symbol}</strong>
+                <div>
+                  <h2>{activeElement.name}</h2>
+                  <p>{kindLabels[activeElement.kind]}</p>
+                </div>
               </div>
-            </div>
-
-            <div className="detail-heading">
-              <div>
-                <span className="caption-index">02</span>
-                <span>MINERAL OCCURRENCES</span>
+            ) : (
+              <div className="element-portrait is-empty">
+                <h2>Pick an element</h2>
               </div>
-              <b>{elementMinerals.length.toString().padStart(2, "0")}</b>
-            </div>
+            )}
 
-            <div className="mineral-list">
+            {activeElement && (
+              <div className="detail-heading">
+                <div>
+                  <span className="caption-index">02</span>
+                  <span>MINERAL OCCURRENCES</span>
+                </div>
+                <b>{elementMinerals.length.toString().padStart(2, "0")}</b>
+              </div>
+            )}
+
+            <div className={activeElement ? "mineral-list" : "mineral-list is-empty"}>
               {elementMinerals.length ? elementMinerals.map((mineral) => (
                 <MineralCard
                   key={mineral.id}
@@ -650,7 +665,7 @@ export default function Home() {
                   onLeave={() => setHoveredMineral(null)}
                   onClick={() => setPinnedMineral((current) => current === mineral.id ? null : mineral.id)}
                 />
-              )) : (
+              )) : activeElement && (
                 <div className="empty-state">
                   <span className="empty-orbit" />
                   <h3>No reference match</h3>
@@ -661,7 +676,7 @@ export default function Home() {
             </div>
 
             <button className="reset-button" onClick={() => {
-              setPinnedSymbol("Si");
+              setPinnedSymbol("");
               setQuery("");
               setUiError(null);
               setHoveredSymbol(null);
