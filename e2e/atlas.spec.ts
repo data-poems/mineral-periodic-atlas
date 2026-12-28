@@ -48,7 +48,7 @@ test("search, comparison, filters, and reset update the complete exploration sta
   await expect(page.getByLabel("Crystal system")).toHaveValue("cubic");
 
   await page.getByRole("button", { name: "Reset exploration" }).click();
-  await expect(elementCell(page, "Silicon", "Si")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('.element-cell[aria-pressed="true"]')).toHaveCount(0);
   await expect(page.getByRole("region", { name: /Compare/ })).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Filters" })).toHaveAttribute("aria-expanded", "false");
   await expect(search).toHaveValue("");
@@ -96,7 +96,7 @@ test("Back and Forward restore URL-backed atlas state", async ({ page }) => {
   await expect.poll(() => queryValue(page, "family")).toBeNull();
 
   await page.goBack();
-  await expect(elementCell(page, "Silicon", "Si")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('.element-cell[aria-pressed="true"]')).toHaveCount(0);
   await expect.poll(() => new URL(page.url()).search).toBe("");
 
   await page.goForward();
@@ -108,7 +108,7 @@ test("normalizes an invalid shared link without adding a history entry", async (
   await page.goto("/periodic/?element=Pt");
   await page.goto("/periodic/?element=Xx&family=unlisted");
 
-  await expect(elementCell(page, "Silicon", "Si")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('.element-cell[aria-pressed="true"]')).toHaveCount(0);
   await expect.poll(() => new URL(page.url()).search).toBe("");
   await page.goBack();
   await expect(elementCell(page, "Platinum", "Pt")).toHaveAttribute("aria-pressed", "true");
@@ -331,6 +331,51 @@ test("closing the comparison returns focus to the Compare button", async ({ page
   await page.getByRole("button", { name: "Close comparison" }).click();
   await expect(page.getByRole("button", { name: "Compare" })).toBeFocused();
   await expect(page.getByRole("group", { name: "Filter by mineral family" })).toBeVisible();
+});
+
+test("opens with no element selected and no connection lines", async ({ page }) => {
+  await page.goto("/periodic/");
+  await expect(page.locator('.element-cell[aria-pressed="true"]')).toHaveCount(0);
+  await expect(page.locator(".connection-path")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Pick an element" })).toBeVisible();
+  await expect(page.locator(".mineral-card")).toHaveCount(0);
+  expect(new URL(page.url()).search).toBe("");
+  expect(await page.locator(".table-scroll, [class*=table-scroll]").first().evaluate((node) => node.scrollLeft)).toBe(0);
+
+  await elementCell(page, "Silicon", "Si").click();
+  await expect.poll(() => queryValue(page, "element")).toBe("Si");
+  await expect(page.locator(".detail-heading b")).toHaveText("23");
+  await expect(page.locator(".connection-path").first()).toBeAttached();
+
+  await elementCell(page, "Silicon", "Si").click();
+  await expect.poll(() => queryValue(page, "element")).toBeNull();
+  await page.mouse.move(0, 0);
+  await expect(page.locator(".connection-path")).toHaveCount(0);
+});
+
+test("a link with only a mineral opens on one of its elements", async ({ page }) => {
+  await page.goto("/periodic/?mineral=quartz");
+  await expect(page.locator(".mineral-card.active")).toContainText("Quartz");
+  await expect.poll(() => queryValue(page, "element")).toBe("Si");
+
+  await page.goto("/periodic/?mineral=galena");
+  await expect(page.locator(".mineral-card.active")).toContainText("Galena");
+  await expect.poll(() => queryValue(page, "element")).toBe("Pb");
+});
+
+test("elements without minerals are dimmed and say why", async ({ page }) => {
+  await page.goto("/periodic/");
+  await expect(elementCell(page, "Neon", "Ne")).toHaveClass(/is-dimmed/);
+  await expect(elementCell(page, "Iron", "Fe")).not.toHaveClass(/is-dimmed/);
+
+  await page.goto("/periodic/?element=Ne");
+  await expect(page.locator(".empty-state")).toHaveText("Noble gas. Forms no minerals.");
+  await expect(page.getByRole("button", { name: "Clear all filters" })).toHaveCount(0);
+
+  // An element that has minerals, hidden by a filter, still offers to clear the filter.
+  await page.goto("/periodic/?element=Fe&family=halide");
+  await expect(page.locator(".empty-state")).toContainText("No mineral in the current filter combination contains Iron.");
+  await expect(page.getByRole("button", { name: "Clear all filters" })).toBeVisible();
 });
 
 test("a mineral with no published hardness says so and leaves hardness filters", async ({ page }) => {

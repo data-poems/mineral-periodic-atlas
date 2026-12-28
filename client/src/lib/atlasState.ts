@@ -1,4 +1,5 @@
 export type AtlasQuery = {
+  /** Selected element symbol, or "" when nothing is selected. */
   element: string;
   mineral: string | null;
   compare: [string, string] | null;
@@ -10,7 +11,7 @@ export type AtlasQuery = {
 };
 
 export const defaultAtlasQuery: AtlasQuery = {
-  element: "Si",
+  element: "",
   mineral: null,
   compare: null,
   family: "all",
@@ -60,7 +61,7 @@ export function parseAtlasQuery(search: string, valid: AtlasValidity): AtlasQuer
 
 export function serializeAtlasQuery(state: AtlasQuery): string {
   const params = new URLSearchParams();
-  if (state.element !== defaultAtlasQuery.element) params.set("element", state.element);
+  if (state.element) params.set("element", state.element);
   if (state.mineral) params.set("mineral", state.mineral);
   if (state.compare) params.set("compare", `${state.compare[0]}-${state.compare[1]}`);
   if (state.family !== defaultAtlasQuery.family) params.set("family", state.family);
