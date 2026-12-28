@@ -166,10 +166,6 @@ export default function Home() {
   );
 
   const activeAdvancedFilters = [hardnessFilter, crystalFilter, colorFilter].filter((value) => value !== "all").length;
-  const elementCoverage = useMemo(
-    () => elements.filter((element) => minerals.some((mineral) => mineral.elements.includes(element.symbol))).length,
-    [],
-  );
   const filteredLocalities = useMemo(
     () => filteredMinerals.filter((mineral) => mineral.coordinates && mineral.locality),
     [filteredMinerals],
@@ -399,23 +395,8 @@ export default function Home() {
   return (
     <main className="atlas-app" ref={appRef}>
       <header className="topbar">
-        <div className="app-identity">
-          <h1>Mineral connections</h1>
-          <span>Hover element · click to pin</span>
-        </div>
-        <div className="topbar-meta" aria-label="Dataset summary">
-          <span><b>{elements.length}</b> elements</span>
-          <span><b>{elementCoverage}</b> represented</span>
-          <span><b>{minerals.length}</b> minerals</span>
-        </div>
-        <button className="icon-button" onClick={toggleFullscreen} aria-label={isFullscreen ? "Exit full screen" : "View full screen"}>
-          {isFullscreen ? <Minimize2 size={17} /> : <Maximize2 size={17} />}
-          <span>{isFullscreen ? "Exit" : "Full screen"}</span>
-        </button>
-      </header>
-
-      <section className="explorer" aria-label="Mineral relationship explorer">
-        <div className="controls-row">
+        <h1>Mineral Periodic Atlas</h1>
+        <div className="atlas-tools">
           <div
             className="search-wrap"
             onFocus={() => setSearchOpen(true)}
@@ -461,7 +442,7 @@ export default function Home() {
             onClick={toggleCompareMode}
             aria-pressed={compareMode}
           >
-            <GitCompareArrows size={14} /> Compare
+            <GitCompareArrows size={15} aria-hidden="true" /> <span>Compare</span>
           </button>
 
           <button
@@ -470,29 +451,17 @@ export default function Home() {
             aria-expanded={advancedOpen}
             aria-controls="advanced-filters"
           >
-            <SlidersHorizontal size={14} /> Filters
+            <SlidersHorizontal size={15} aria-hidden="true" /> <span>Filters</span>
             {activeAdvancedFilters > 0 && <b>{activeAdvancedFilters}</b>}
           </button>
 
-          <div className="filter-scroll" ref={familyStripRef} role="group" aria-label="Filter by mineral family">
-            {filters.map((item) => (
-              <button
-                key={item.id}
-                className={family === item.id ? "filter-chip active" : "filter-chip"}
-                onClick={() => {
-                  setFamily(item.id);
-                  setPinnedMineral(null);
-                  setHoveredMineral(null);
-                }}
-                aria-pressed={family === item.id}
-              >
-                {item.id !== "all" && <span style={{ background: familyColor(item.id) }} />}
-                {item.label}
-              </button>
-            ))}
-          </div>
+        <button className="icon-button" onClick={toggleFullscreen} aria-label={isFullscreen ? "Exit full screen" : "View full screen"}>
+          {isFullscreen ? <Minimize2 size={17} /> : <Maximize2 size={17} />}
+        </button>
         </div>
+      </header>
 
+      <section className="explorer" aria-label="Mineral relationship explorer">
         {advancedOpen && (
           <section className="advanced-filters" id="advanced-filters" aria-label="Advanced mineral filters">
             <div className="filter-intro">
@@ -557,12 +526,28 @@ export default function Home() {
 
         <div className="viz-layout">
           <section className="table-panel" aria-label="Interactive periodic table">
-            <div className="panel-caption">
-              <div><span className="caption-index">01</span><span>ELEMENT FIELD</span></div>
-              <div className="live-summary" aria-live="polite">
-                {hasRelationships ? `${connections.size} linked element${connections.size === 1 ? "" : "s"}` : activeElement ? "No linked elements in this view" : ""}
-              </div>
+            <div className="sr-only" aria-live="polite">
+              {hasRelationships ? `${connections.size} linked element${connections.size === 1 ? "" : "s"}` : activeElement ? "No linked elements in this view" : ""}
             </div>
+
+            <div className="table-stage">
+          <div className="filter-scroll" ref={familyStripRef} role="group" aria-label="Filter by mineral family">
+            {filters.map((item) => (
+              <button
+                key={item.id}
+                className={family === item.id ? "filter-chip active" : "filter-chip"}
+                onClick={() => {
+                  setFamily(item.id);
+                  setPinnedMineral(null);
+                  setHoveredMineral(null);
+                }}
+                aria-pressed={family === item.id}
+              >
+                {item.id !== "all" && <span style={{ background: familyColor(item.id) }} />}
+                {item.label}
+              </button>
+            ))}
+          </div>
 
             <div className="table-scroll" ref={tableScrollRef}>
               <div className="periodic-grid" ref={gridRef}>
@@ -624,6 +609,8 @@ export default function Home() {
               </div>
             </div>
 
+            </div>
+
             <div className="table-legend">
               {Object.entries(kindLabels).map(([kind, label]) => (
                 <span key={kind}><i className={`legend-swatch kind-${kind}`} />{label}</span>
@@ -650,11 +637,8 @@ export default function Home() {
 
             {activeElement && (
               <div className="detail-heading">
-                <div>
-                  <span className="caption-index">02</span>
-                  <span>MINERAL OCCURRENCES</span>
-                </div>
-                <b>{elementMinerals.length.toString().padStart(2, "0")}</b>
+                <span>Minerals</span>
+                <b>{elementMinerals.length}</b>
               </div>
             )}
 
