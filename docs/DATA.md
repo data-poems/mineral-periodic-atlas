@@ -22,10 +22,10 @@ not establish that it never occurs in that mineral.
 | Record | Representation | Sources |
 |---|---|---|
 | Olivine series | Si and O are shared; Mg and Fe vary between endmembers | [Forsterite](https://handbookofmineralogy.org/pdfs/forsterite.pdf), [fayalite](https://handbookofmineralogy.org/pdfs/fayalite.pdf) |
-| Topaz | Al, Si, O framework; F/OH site occupancy varies | [F/OH site study](https://ejm.copernicus.org/articles/34/507/2022/) |
+| Topaz | Al, Si, and O are shared; F and OH vary at the anion site. The IMA ideal formula is Al₂SiO₄F₂ | [F/OH site study](https://ejm.copernicus.org/articles/34/507/2022/) |
 | Monazite rare-earth phosphate records | P and O shared; rare-earth occupancy varies; Ce is not universal | [Monazite-(Nd)](https://handbookofmineralogy.org/pdfs/monazite-Nd.pdf) |
 | Wolframite series | W and O shared; Fe/Mn site varies | [Ferberite and its series](https://handbookofmineralogy.org/pdfs/ferberite.pdf) |
-| Pollucite | Cs-bearing framework; Na substitution and variable water content | [Pollucite reference aggregation](https://pubchem.ncbi.nlm.nih.gov/compound/Pollucite) |
+| Pollucite | Aluminosilicate framework holding Cs in its cavities, with variable Na and water | [Pollucite reference aggregation](https://pubchem.ncbi.nlm.nih.gov/compound/Pollucite) |
 | Tourmaline group | Borosilicate framework; Al is among variable metal-site occupants | [Tourmaline nomenclature](https://repository.lsu.edu/geo_pubs/900/), [Museum Wales formula](https://museum.wales/mineralogy-of-wales/database/?mineral=238&name=Tourmaline) |
 | Allanite-(Ce) | A named Ce-dominant species and ideal formula, rather than a claim covering the entire group | [Allanite-(Ce)](https://handbookofmineralogy.org/pdfs/allanite-Ce.pdf) |
 | Rubicline | Rb-dominant species; K can substitute | [Original description](https://pubs.geoscienceworld.org/msa/ammin/article/83/11-12_Part_1/1335/43446/Rubicline-a-new-feldspar-from-San-Piero-in-Campo) |

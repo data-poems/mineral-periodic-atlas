@@ -18,8 +18,8 @@ no match in this collection.
 ## Read the connections
 
 The default graph uses the elements listed as required by each record's
-simplified formula. “Required” describes that represented formula, not a measurement of a natural specimen. A species record represents an ideal composition; a group
-or series record summarizes a range of compositions. Natural specimens can
+simplified formula. “Required” describes that represented formula, not a measurement of a natural specimen. A species record shows an ideal formula or a simplified one with selected
+substitutions; a group or series record summarizes a range of compositions. Natural specimens can
 contain substitutions and impurities that are not listed here.
 
 Focus a mineral to include its listed variable occupants. For example, olivine's
