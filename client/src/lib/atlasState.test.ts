@@ -26,10 +26,10 @@ describe("atlas query state", () => {
     expect(parseAtlasQuery(search, valid)).toEqual(sample);
   });
 
-  it("omits default silicon with no extras", () => {
+  it("writes nothing when no element is selected and nothing is filtered", () => {
     expect(
       serializeAtlasQuery({
-        element: "Si",
+        element: "",
         mineral: null,
         compare: null,
         family: "all",
@@ -43,9 +43,15 @@ describe("atlas query state", () => {
 
   it("ignores unknown element and mineral ids", () => {
     const parsed = parseAtlasQuery("?element=Xx&mineral=unobtainium&compare=Si,O", valid);
-    expect(parsed.element).toBe("Si");
+    expect(parsed.element).toBe("");
     expect(parsed.mineral).toBeNull();
     expect(parsed.compare).toEqual(["Si", "O"]);
+  });
+
+  it("starts with no element and keeps a chosen one, silicon included", () => {
+    expect(parseAtlasQuery("", valid).element).toBe("");
+    expect(parseAtlasQuery("?element=Si", valid).element).toBe("Si");
+    expect(serializeAtlasQuery({ ...sample, element: "Si", mineral: null, compare: null })).toContain("element=Si");
   });
 
   it("accepts only a pair of two different known elements for comparison", () => {
