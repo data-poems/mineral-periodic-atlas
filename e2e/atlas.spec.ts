@@ -362,3 +362,18 @@ test("a link with only a mineral opens on one of its elements", async ({ page })
   await expect(page.locator(".mineral-card.active")).toContainText("Galena");
   await expect.poll(() => queryValue(page, "element")).toBe("Pb");
 });
+
+test("elements without minerals are dimmed and say why", async ({ page }) => {
+  await page.goto("/periodic/");
+  await expect(elementCell(page, "Neon", "Ne")).toHaveClass(/is-dimmed/);
+  await expect(elementCell(page, "Iron", "Fe")).not.toHaveClass(/is-dimmed/);
+
+  await page.goto("/periodic/?element=Ne");
+  await expect(page.locator(".empty-state")).toHaveText("Noble gas. Forms no minerals.");
+  await expect(page.getByRole("button", { name: "Clear all filters" })).toHaveCount(0);
+
+  // An element that has minerals, hidden by a filter, still offers to clear the filter.
+  await page.goto("/periodic/?element=Fe&family=halide");
+  await expect(page.locator(".empty-state")).toContainText("No mineral in the current filter combination contains Iron.");
+  await expect(page.getByRole("button", { name: "Clear all filters" })).toBeVisible();
+});

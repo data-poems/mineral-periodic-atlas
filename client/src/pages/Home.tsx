@@ -24,6 +24,7 @@ import {
   type MineralData,
   type MineralFamily,
 } from "@/lib/mineralData";
+import { absenceReason } from "@/lib/absence";
 import { matchesMineralFilters, mineralIsReachable } from "@/lib/mineralFilters";
 import { connectionSymbols, distinctiveElement, listsMineralForElement, mineralCountLabel } from "@/lib/occupancy";
 import { searchElements } from "@/lib/elementSearch";
@@ -590,9 +591,10 @@ export default function Home() {
                 {elements.map((item) => {
                   const isActive = item.symbol === activeSymbol;
                   const isConnected = connections.has(item.symbol);
-                  const isDimmed = hasRelationships && !isActive && !isConnected;
                   const compareIndex = compareMode ? compareSymbols.indexOf(item.symbol) : -1;
                   const mineralCount = mineralCounts.get(item.symbol) ?? 0;
+                  const isListed = mineralCount > 0 || variableCounts.has(item.symbol);
+                  const isDimmed = !isActive && !isConnected && (hasRelationships || !isListed);
                   return (
                     <button
                       key={item.symbol}
@@ -665,14 +667,16 @@ export default function Home() {
                   onLeave={() => setHoveredMineral(null)}
                   onClick={() => setPinnedMineral((current) => current === mineral.id ? null : mineral.id)}
                 />
-              )) : activeElement && (
+              )) : activeElement && (absenceReason(activeElement) ? (
+                <div className="empty-state"><p>{absenceReason(activeElement)}</p></div>
+              ) : (
                 <div className="empty-state">
                   <span className="empty-orbit" />
                   <h3>No reference match</h3>
                   <p>No mineral in the current filter combination contains {activeElement.name}.</p>
                   <button onClick={() => { setFamily("all"); clearAdvancedFilters(); }}>Clear all filters <ChevronRight size={14} /></button>
                 </div>
-              )}
+              ))}
             </div>
 
             <button className="reset-button" onClick={() => {
