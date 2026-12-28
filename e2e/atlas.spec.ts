@@ -385,3 +385,25 @@ test("a mineral with no published hardness says so and leaves hardness filters",
   await page.goto("/periodic/?element=Yb&hardness=moderate");
   await expect(page.locator(".mineral-card")).toHaveCount(0);
 });
+
+test("no visible text is smaller than 11 pixels", async ({ page }) => {
+  await page.goto("?element=Fe&mineral=pyrite&compare=Fe-S&filters=1");
+  await expect(page.locator(".mineral-card.active")).toBeVisible();
+  const small = await page.evaluate(() => Array.from(document.querySelectorAll("main *"))
+    .filter((node) => Array.from(node.childNodes).some((child) => child.nodeType === 3 && child.textContent?.trim()))
+    .filter((node) => parseFloat(getComputedStyle(node).fontSize) < 11)
+    .map((node) => `${node.className || node.tagName}: ${node.textContent?.slice(0, 30)}`));
+  expect(small).toEqual([]);
+});
+
+test("element cells keep their text inside at phone and desktop widths", async ({ page }) => {
+  for (const width of [375, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("?element=O");
+    const spilled = await page.locator(".element-cell").evaluateAll((cells) => cells
+      .filter((cell) => cell.scrollWidth > cell.clientWidth + 1 || cell.scrollHeight > cell.clientHeight + 1)
+      .map((cell) => cell.getAttribute("aria-label")));
+    expect(spilled).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+});

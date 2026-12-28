@@ -618,7 +618,6 @@ export default function Home() {
                         ? <span className="link-count" title={`${connections.get(item.symbol)?.count ?? 0} shared minerals`}>×{connections.get(item.symbol)?.count}</span>
                         : mineralCount > 0 && <span className="mineral-count" title={`${mineralCount} matching minerals`}>{mineralCount}</span>}
                       <strong>{item.symbol}</strong>
-                      <small>{item.name}</small>
                     </button>
                   );
                 })}
@@ -773,17 +772,17 @@ function MineralCard({
           <i>{titleCase(mineral.colorGroup)}</i>
         </span>
         {mineral.locality && (
-          <span className="locality"><MapPin size={9} /> {mineral.locality}{mineral.country ? `, ${mineral.country}` : ""}</span>
+          <span className="locality"><MapPin size={12} /> {mineral.locality}{mineral.country ? `, ${mineral.country}` : ""}</span>
         )}
         {active && (mineral.localityContext || mineral.sourceUrl || mineral.imageSourceUrl || mineral.substitutes?.length) && (
           <span className="locality-detail">
             {mineral.substitutes?.length ? <span>Variable occupants: {mineral.substitutes.join(", ")}</span> : null}
             {mineral.occupancyNote && <span>{mineral.occupancyNote}</span>}
             {mineral.localityContext && <span>Example locality: {mineral.localityContext}</span>}
-            {mineral.sourceUrl && <a href={mineral.sourceUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Source <ArrowUpRight size={9} /></a>}
+            {mineral.sourceUrl && <a href={mineral.sourceUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Source <ArrowUpRight size={12} /></a>}
             {mineral.imageSourceUrl && <span className="photo-credit">
               Photo: {mineral.imageCredit} · <a href={mineral.imageLicenseUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>{mineral.imageLicense}</a>
-              <a href={mineral.imageSourceUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Original photo <ArrowUpRight size={9} /></a>
+              <a href={mineral.imageSourceUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Original photo <ArrowUpRight size={12} /></a>
               <span>Specimen origin: {mineral.imageOrigin}. This illustration may differ from the mapped locality. Thumbnail resized and cropped for display.</span>
             </span>}
           </span>
