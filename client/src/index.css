@@ -618,3 +618,39 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .atlas-tools .advanced-toggle b { position: absolute; top: -5px; right: -5px; }
   .periodic-grid { min-width: 820px; height: 526px; }
 }
+
+/* Element facts, partners and mineral details */
+.element-cell.is-shaded { border-color: color-mix(in srgb, #82dbc9 calc(var(--tint) + 15%), #2a2f2a); background: color-mix(in srgb, #82dbc9 calc(var(--tint) * .62), #121612); }
+.element-cell.is-shaded strong, .element-cell.is-shaded .link-count, .element-cell.is-shaded .atomic-number { color: #f4f1e6; text-shadow: none; }
+.detail-scroll { flex: 1; min-height: 0; overflow-y: auto; scrollbar-color: rgba(130,219,201,.25) transparent; scrollbar-width: thin; }
+.detail-scroll .mineral-list { max-height: none; min-height: 0; overflow: visible; }
+.element-facts { padding: 12px 0 10px; }
+.fact-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin: 0; }
+.fact-list.wide { grid-template-columns: 1fr; margin-top: 8px; }
+.fact-list > div { min-width: 0; }
+.fact-list dt { color: #979d94; font-size: 12px; line-height: 1.35; }
+.fact-list dd { margin: 0; color: #e4e0d4; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+.fact-list sup { font-size: 11px; line-height: 0; }
+.fact-sources { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; color: #979d94; font-size: 12px; line-height: 1.5; }
+.fact-sources a { color: #a9d8cd; text-decoration: underline; text-underline-offset: 2px; }
+.partner-list ul { list-style: none; margin: 0; padding: 4px 0 0; }
+.partner-list li { display: grid; grid-template-columns: 36px 1fr 48px; align-items: center; gap: 0 10px; padding: 3px 0; }
+.partner-list li button { min-height: 28px; border: 1px solid rgba(232,228,211,.18); background: transparent; color: #eeeadf; font: 600 13px/1 "IBM Plex Mono", monospace; }
+.partner-list li button:hover { border-color: #82dbc9; }
+.partner-list li > b { color: #dbd7ca; font: 500 12px/1 "IBM Plex Mono", monospace; text-align: right; }
+.partner-list li > small { grid-column: 2 / 4; color: #979d94; font-size: 12px; line-height: 1.35; }
+.partner-bar { height: 4px; background: rgba(232,228,211,.1); }
+.partner-bar i { display: block; height: 100%; background: #82dbc9; }
+.mineral-details { margin-top: 10px; }
+.mineral-details .fact-sources, .mineral-details a { position: relative; z-index: 2; }
+@media (min-width: 1181px) { .detail-panel { max-height: calc(100dvh - 60px); } }
+@media (max-width: 1180px) {
+  .detail-panel { display: flex; }
+  .detail-scroll { overflow: visible; }
+  .fact-list:not(.wide) { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+}
+@media (pointer: coarse) { .partner-list li button { min-height: 44px; min-width: 44px; } .partner-list li { grid-template-columns: 44px 1fr 48px; } }
+/* Counts can run to four digits, so the atomic number sits in the opposite corner. */
+.element-cell .atomic-number { position: absolute; top: 4px; left: 0; }
+/* Small laptops: let the cells narrow a little so the noble gases stay in view. */
+@media (min-width: 1181px) and (max-width: 1320px) { .periodic-grid { min-width: 0; grid-template-columns: repeat(18, minmax(38px, 1fr)); } .series-label { letter-spacing: 0; } }

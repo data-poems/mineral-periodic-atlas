@@ -17,6 +17,44 @@ That union is a set of possibilities; it does not encode site proportions,
 charge balance, or whether all alternatives can coexist. A missing element does
 not establish that it never occurs in that mineral.
 
+## Known species and shared elements
+
+`client/src/data/network.json` counts the species in the
+[IMA list of minerals, November 2026](https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-11).pdf)
+whose ideal formula contains each element, and each pair of elements. It covers
+6,156 species: approved, grandfathered, renamed and redefined entries, plus six
+marked "A?" in the list. The 96 entries marked questionable are left out. A pair
+means two elements share a formula, not that they are bonded to each other.
+"REE" in a formula names no single element, so it is not counted.
+
+The table and "Combines with" use these counts. Once a family or trait filter, a
+comparison or a mineral is chosen, the table counts the minerals in this atlas
+instead, because the full list carries none of those traits.
+
+To rebuild it from the text of a newer list:
+
+```bash
+pdftotext -layout IMA_Master_List.pdf ima.txt
+pnpm exec tsx scripts/build-network.ts ima.txt client/src/data/network.json --atlas client/src/lib/mineralData.ts
+```
+
+## Element facts and mineral details
+
+`client/src/data/element-facts.json` and `client/src/data/mineral-details.json`
+list their sources with every record. An empty value means I found no source for
+it; predicted values for the heaviest elements are left out.
+
+- Bulk element values start from PubChem, checked against the Royal Society of
+  Chemistry and handbook tables. Atomic weights are from CIAAW and electron
+  configurations from NIST.
+- Crust abundance is one published table (CRC Handbook, 97th edition), read
+  through Wikipedia's copy of it.
+- Carbon is graphite, arsenic is gray arsenic and phosphorus is white phosphorus.
+- Mineral properties follow the Handbook of Mineralogy where it has them, then
+  Webmineral. `densityBasis` says whether a density was measured or calculated.
+- Densities for groups and series span their common members, not every one.
+- Uses often describe the commodity, such as tin or copper, rather than one mineral.
+
 ## Reviewed formula choices
 
 | Record | Representation | Sources |

@@ -121,7 +121,9 @@ test("keyboard mineral selection keeps source links separate and reachable", asy
   await select.press("Space");
   await expect(select).toHaveAttribute("aria-pressed", "true");
   const source = page.locator(".mineral-card.active").getByRole("link", { name: "Source", exact: true });
-  await page.keyboard.press("Tab");
+  // The links for the opened details come first, then the record's own source.
+  const detailLinks = await page.locator(".mineral-card.active .mineral-details a").count();
+  for (let step = 0; step <= detailLinks; step += 1) await page.keyboard.press("Tab");
   await expect(source).toBeFocused();
   await expect(source).toHaveAttribute("href", "https://doi.org/10.1180/mgm.2022.105");
   await expect(page.locator("button a, [role=button] a")).toHaveCount(0);
@@ -221,14 +223,14 @@ test("element labels count variable listings as well as required ones", async ({
   await page.goto("/periodic/");
   await expect(elementCell(page, "Gadolinium", "Gd")).toHaveAttribute(
     "aria-label",
-    "Gadolinium, Gd, atomic number 64, a variable occupant in 1 mineral",
+    /^Gadolinium, Gd, atomic number 64, a variable occupant in 1 mineral, in \d+ known species$/,
   );
   await expect(elementCell(page, "Iron", "Fe")).toHaveAttribute(
     "aria-label",
-    "Iron, Fe, atomic number 26, 15 matching minerals, a variable occupant in 5 more",
+    /^Iron, Fe, atomic number 26, 15 matching minerals, a variable occupant in 5 more, in \d+ known species$/,
   );
   await elementCell(page, "Iron", "Fe").click();
-  await expect(page.locator(".detail-heading b")).toHaveText("20");
+  await expect(page.locator(".detail-heading b").last()).toHaveText("20");
 });
 
 test("focusing a mineral card previews it without marking it selected or losing focus", async ({ page }) => {
@@ -269,7 +271,7 @@ test("comparison names the active slot, the hidden shared records, and the filte
 
 test("a link to a mineral the element does not list opens without that mineral", async ({ page }) => {
   await page.goto("/periodic/?element=Fe&mineral=quartz");
-  await expect(page.locator(".detail-heading b")).toHaveText("20");
+  await expect(page.locator(".detail-heading b").last()).toHaveText("20");
   await expect.poll(() => queryValue(page, "mineral")).toBeNull();
   await expect(page.locator(".locality-row.active")).toHaveCount(0);
 
@@ -344,8 +346,9 @@ test("opens with no element selected and no connection lines", async ({ page }) 
 
   await elementCell(page, "Silicon", "Si").click();
   await expect.poll(() => queryValue(page, "element")).toBe("Si");
-  await expect(page.locator(".detail-heading b")).toHaveText("25");
-  await expect(page.locator(".connection-path").first()).toBeAttached();
+  await expect(page.locator(".detail-heading b").last()).toHaveText("25");
+  await expect(elementCell(page, "Oxygen", "O")).toHaveClass(/is-shaded/);
+  await expect(page.locator(".connection-path")).toHaveCount(0);
 
   await elementCell(page, "Silicon", "Si").click();
   await expect.poll(() => queryValue(page, "element")).toBeNull();
@@ -448,4 +451,73 @@ test("the phone header keeps its buttons on the title row", async ({ page }) => 
     return Math.round(box.top + box.height / 2);
   }));
   expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(4);
+});
+
+test("an element shows its facts and the elements it combines with", async ({ page }) => {
+  await page.goto("/periodic/?element=Fe");
+  const facts = page.getByRole("region", { name: "Element facts" });
+  await expect(facts.getByText("55.845")).toBeVisible();
+  await expect(facts.getByText("1,538 °C")).toBeVisible();
+  const partners = page.getByRole("region", { name: "Elements it combines with" });
+  await expect(partners.locator("li")).toHaveCount(6);
+  await expect(partners.getByText("Hematite")).toBeVisible();
+  await partners.getByRole("button", { name: /Choose S$/ }).click();
+  await expect.poll(() => queryValue(page, "element")).toBe("S");
+});
+
+test("a chosen mineral opens its details with sources, and draws its own lines", async ({ page }) => {
+  await page.goto("/periodic/?element=Fe&mineral=pyrite");
+  const card = page.locator(".mineral-card", { has: page.getByRole("button", { name: "Select Pyrite" }) });
+  await expect(card.getByText("Density", { exact: true })).toBeVisible();
+  await expect(card.locator(".mineral-details .fact-sources a").first()).toHaveAttribute("href", /^https:/);
+  await expect(card).toBeInViewport();
+  await expect(page.locator(".connection-path").first()).toBeAttached();
+  await expect(page.locator(".element-cell.is-shaded")).toHaveCount(0);
+  await expect(page.locator(".mineral-details")).toHaveCount(1);
+});
+
+test("table numbers switch from known species to atlas minerals when filtered", async ({ page }) => {
+  await page.goto("/periodic/");
+  const oxygen = elementCell(page, "Oxygen", "O").locator(".mineral-count");
+  await expect.poll(async () => Number(await oxygen.textContent())).toBeGreaterThan(1000);
+  await page.getByRole("button", { name: "Sulfates" }).click();
+  await expect.poll(async () => Number(await oxygen.textContent())).toBeLessThan(100);
+});
+
+test("the table still works when the reference data cannot load", async ({ page }) => {
+  await page.route(/network|element-facts|mineral-details/, (route) => route.abort());
+  await page.goto("/periodic/?element=Si");
+  await expect(page.getByText("details did not load")).toBeVisible();
+  await expect(page.locator(".mineral-card")).toHaveCount(25);
+  await expect(page.locator(".connection-path").first()).toBeAttached();
+});
+
+for (const width of [375, 900, 1181, 1440]) {
+  test(`atomic numbers and counts never overlap at ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const query of ["", "?element=S"]) {
+      await page.goto(`/periodic/${query}`);
+      await expect(page.locator(".mineral-count, .link-count").first()).toBeVisible();
+      const overlapping = await page.locator(".element-cell").evaluateAll((cells) => cells.filter((cell) => {
+        const boxes = [...cell.querySelectorAll(".atomic-number, strong, .mineral-count, .link-count")].map((node) => {
+          const range = document.createRange();
+          range.selectNodeContents(node);
+          // Trim the blank space a line box keeps above and below its characters.
+          const box = range.getBoundingClientRect();
+          const trim = box.height * 0.2;
+          return { left: box.left, right: box.right, top: box.top + trim, bottom: box.bottom - trim };
+        });
+        return boxes.some((a, i) => boxes.slice(i + 1).some((b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom));
+      }).map((cell) => cell.getAttribute("aria-label")));
+      expect(overlapping).toEqual([]);
+    }
+  });
+}
+
+test("every column of the table is in view on small laptops", async ({ page }) => {
+  for (const width of [1181, 1280, 1366]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/periodic/");
+    await expect(elementCell(page, "Helium", "He")).toBeInViewport({ ratio: 1 });
+  }
 });

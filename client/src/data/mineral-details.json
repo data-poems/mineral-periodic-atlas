@@ -1,0 +1,4249 @@
+{
+ "quartz": {
+  "density": [
+   2.65,
+   2.65
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy; waxy to dull when massive",
+  "streak": "White",
+  "cleavage": "Poor, rarely seen",
+  "transparency": "Transparent to nearly opaque",
+  "forms": "In granite, pegmatite, sandstone, quartzite and hydrothermal veins. It persists in soils and sediments.",
+  "uses": "High-purity quartz goes into fused crucibles for silicon, fiber optic cable, lamp tubing and specialty glass.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-quartz.pdf",
+  "foundWith": [
+   "Calcite",
+   "Fluorite",
+   "Epidote",
+   "Chlorite",
+   "Feldspar"
+  ],
+  "nameOrigin": "Uncertain. First applied in the Middle Ages to waste rock from mines in Saxony, Germany.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Quartz",
+    "url": "https://www.handbookofmineralogy.org/pdfs/quartz.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Quartz",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-quartz.pdf"
+   }
+  ]
+ },
+ "albite": {
+  "density": [
+   2.6,
+   2.65
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy, pearly on cleavages",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, very good in a second",
+  "transparency": "Transparent to translucent",
+  "forms": "A major part of granite and pegmatite. Also in hydrothermal veins, low-grade metamorphic rocks and some sediments.",
+  "uses": "Feldspars as a group act as a flux in glass, ceramic tile and pottery.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-feldspar.pdf",
+  "foundWith": [
+   "Quartz",
+   "Orthoclase",
+   "Muscovite",
+   "Biotite",
+   "Hornblende"
+  ],
+  "nameOrigin": "From the Latin albus, white, for its usual color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Albite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/albite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Feldspar and nepheline syenite",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-feldspar.pdf"
+   },
+   {
+    "name": "Geology.com: Feldspar",
+    "url": "https://geology.com/minerals/feldspar.shtml"
+   }
+  ]
+ },
+ "orthoclase": {
+  "density": [
+   2.55,
+   2.63
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy, pearly on cleavages",
+  "streak": "White",
+  "cleavage": "Perfect in two directions",
+  "transparency": "Transparent to translucent",
+  "forms": "The common feldspar of granite, pegmatite and syenite. Also in high-grade metamorphic rocks and hydrothermally altered rock.",
+  "uses": "Raw material for glass, ceramic tile and porcelain; also an abrasive in scouring powders.",
+  "usesSource": "https://geology.com/minerals/orthoclase.shtml",
+  "foundWith": [
+   "Albite",
+   "Muscovite",
+   "Biotite",
+   "Hornblende",
+   "Beryl"
+  ],
+  "nameOrigin": "From Greek words for straight and fracture, after the angle between its cleavages.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Orthoclase",
+    "url": "https://www.handbookofmineralogy.org/pdfs/orthoclase.pdf"
+   },
+   {
+    "name": "Geology.com: Orthoclase",
+    "url": "https://geology.com/minerals/orthoclase.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Feldspar and nepheline syenite",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-feldspar.pdf"
+   }
+  ]
+ },
+ "anorthite": {
+  "density": [
+   2.74,
+   2.76
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, less so in a second",
+  "transparency": "Transparent to translucent",
+  "forms": "Rare in mafic igneous rocks. Also in metamorphosed carbonates, some granulites and meteorites.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Olivine",
+   "Pyroxene",
+   "Corundum"
+  ],
+  "nameOrigin": "From the Greek for oblique, because its crystals are triclinic.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Anorthite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/anorthite.pdf"
+   }
+  ]
+ },
+ "olivine": {
+  "density": [
+   3.275,
+   4.392
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy; resinous on fractures in iron-rich members",
+  "streak": "White",
+  "cleavage": "Imperfect in two directions",
+  "transparency": "Transparent to translucent",
+  "forms": "In mafic and ultramafic igneous rocks. The magnesium end also forms in heated impure dolomitic limestone.",
+  "uses": "Slag conditioner in metalworking, refractory brick and casting sand, and the gemstone peridot.",
+  "usesSource": "https://geology.com/minerals/olivine.shtml",
+  "foundWith": [
+   "Plagioclase",
+   "Magnetite",
+   "Augite",
+   "Spinel",
+   "Chromite"
+  ],
+  "nameOrigin": "Named for its usual olive-green color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Forsterite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/forsterite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Fayalite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/fayalite.pdf"
+   },
+   {
+    "name": "Geology.com: Olivine",
+    "url": "https://geology.com/minerals/olivine.shtml"
+   },
+   {
+    "name": "Webmineral: Olivine",
+    "url": "https://webmineral.com/data/Olivine.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Magnesium compounds",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-magnesium-compounds.pdf"
+   }
+  ]
+ },
+ "beryl": {
+  "density": [
+   2.63,
+   2.97
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to resinous",
+  "streak": "White",
+  "cleavage": "Imperfect in one direction",
+  "transparency": "Transparent to translucent",
+  "forms": "In granite and granite pegmatite. Also in mafic metamorphic rocks, hydrothermal veins and cavities in rhyolite.",
+  "uses": "Gemstones, including emerald and aquamarine, and a minor ore of beryllium.",
+  "usesSource": "https://geology.com/minerals/beryl.shtml",
+  "foundWith": [
+   "Quartz",
+   "Feldspar",
+   "Muscovite",
+   "Spodumene",
+   "Tourmaline"
+  ],
+  "nameOrigin": "From the Greek beryllos, whose original meaning is unknown.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Beryl",
+    "url": "https://www.handbookofmineralogy.org/pdfs/beryl.pdf"
+   },
+   {
+    "name": "Geology.com: Beryl",
+    "url": "https://geology.com/minerals/beryl.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Beryllium",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-beryllium.pdf"
+   }
+  ]
+ },
+ "kaolinite": {
+  "density": [
+   2.61,
+   2.68
+  ],
+  "densityBasis": "measured",
+  "luster": "Pearly to dull and earthy",
+  "streak": "White",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Transparent to translucent as single crystals",
+  "forms": "Replaces other aluminosilicate minerals during weathering and hydrothermal alteration. Common in the clay fraction of sediments.",
+  "uses": "Kaolin clay is a filler and coating in paper, paint, plastic and rubber, and a ceramic ingredient.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-clays.pdf",
+  "foundWith": [
+   "Quartz",
+   "Feldspar",
+   "Muscovite"
+  ],
+  "nameOrigin": "From the Chinese Kauling, meaning high ridge, a place where it occurs.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Kaolinite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/kaolinite.pdf"
+   },
+   {
+    "name": "Webmineral: Kaolinite",
+    "url": "https://webmineral.com/data/Kaolinite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Clays",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-clays.pdf"
+   }
+  ]
+ },
+ "muscovite": {
+  "density": [
+   2.77,
+   2.88
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to pearly or silky",
+  "streak": "White",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Transparent to translucent",
+  "forms": "Common in schist, phyllite, gneiss, granite and pegmatite. Also forms when hot fluids alter other minerals.",
+  "uses": "Ground mica goes into joint compound, drilling additives, paint and roofing; sheet mica into electrical parts.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-mica.pdf",
+  "foundWith": [
+   "Quartz",
+   "Plagioclase",
+   "Potassium feldspar",
+   "Biotite",
+   "Tourmaline"
+  ],
+  "nameOrigin": "From Muscovy glass, after the old Russian province of Muscovy.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Muscovite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/muscovite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Mica (natural)",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-mica.pdf"
+   }
+  ]
+ },
+ "talc": {
+  "density": [
+   2.58,
+   2.83
+  ],
+  "densityBasis": "measured",
+  "luster": "Pearly, greasy or dull",
+  "streak": "White",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Translucent",
+  "forms": "Forms as hot fluids alter magnesium-rich igneous rocks, and by low-temperature metamorphism of silica-bearing dolostone.",
+  "uses": "Filler in plastics, ceramics, paint, paper, roofing and rubber.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-talc.pdf",
+  "foundWith": [
+   "Tremolite",
+   "Chlorite",
+   "Serpentine",
+   "Dolomite",
+   "Calcite"
+  ],
+  "nameOrigin": "Probably from the Arabic talq.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Talc",
+    "url": "https://www.handbookofmineralogy.org/pdfs/talc.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Talc and pyrophyllite",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-talc.pdf"
+   }
+  ]
+ },
+ "garnet": {
+  "density": [
+   3.582,
+   4.318
+  ],
+  "densityBasis": "measured",
+  "luster": "Mostly glassy to resinous; andradite can be adamantine",
+  "streak": "White",
+  "cleavage": "None; some members show parting",
+  "transparency": "Mostly transparent to translucent",
+  "forms": "Varies by member: almandine in schist and gneiss, pyrope in ultramafic rocks, spessartine in pegmatite, grossular and andradite in skarn.",
+  "uses": "Abrasive blasting, water filtration, water-jet cutting, abrasive powders and sandpaper.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-garnet.pdf",
+  "foundWith": [
+   "Biotite",
+   "Calcite",
+   "Epidote",
+   "Diopside",
+   "Quartz"
+  ],
+  "nameOrigin": "From Old French for pomegranate red, by way of Middle English.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Almandine",
+    "url": "https://www.handbookofmineralogy.org/pdfs/almandine.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Pyrope",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Pyrope.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Spessartine",
+    "url": "https://www.handbookofmineralogy.org/pdfs/spessartine.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Grossular",
+    "url": "https://www.handbookofmineralogy.org/pdfs/grossular.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Andradite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/andradite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Uvarovite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/uvarovite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Garnet (industrial)",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-garnet.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Gemstones",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-gemstones.pdf"
+   },
+   {
+    "name": "Geology.com: Garnet",
+    "url": "https://geology.com/minerals/garnet.shtml"
+   },
+   {
+    "name": "Wiktionary: garnet",
+    "url": "https://en.wiktionary.org/wiki/garnet"
+   }
+  ]
+ },
+ "calcite": {
+  "density": [
+   2.71,
+   2.71
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy, pearly on cleavages",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (rhombohedral)",
+  "transparency": "Transparent to opaque",
+  "forms": "Makes up limestone, marble and chalk. Also cements sediments, fills hydrothermal veins and builds cave formations.",
+  "uses": "As limestone and marble: building stone, construction aggregate, cement and soil treatment.",
+  "usesSource": "https://geology.com/minerals/calcite.shtml",
+  "foundWith": [
+   "Dolomite",
+   "Fluorite",
+   "Barite",
+   "Pyrite",
+   "Sphalerite"
+  ],
+  "nameOrigin": "From the Latin calx, burnt lime.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Calcite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/calcite.pdf"
+   },
+   {
+    "name": "Geology.com: Calcite",
+    "url": "https://geology.com/minerals/calcite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Stone (crushed)",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf"
+   }
+  ]
+ },
+ "dolomite": {
+  "density": [
+   2.86,
+   2.86
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to pearly",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (rhombohedral)",
+  "transparency": "Transparent to translucent",
+  "forms": "Forms when magnesium-bearing fluids alter limestone. Also in salty sedimentary settings, marble, hydrothermal veins and carbonatites.",
+  "uses": "Source of magnesia, flux in metal processing, and an ingredient in glass, bricks and ceramics.",
+  "usesSource": "https://geology.com/minerals/dolomite.shtml",
+  "foundWith": [
+   "Calcite",
+   "Fluorite",
+   "Barite",
+   "Siderite",
+   "Quartz"
+  ],
+  "nameOrigin": "Honors Déodat de Dolomieu (1750-1801), a French geologist who helped describe it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Dolomite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/dolomite.pdf"
+   },
+   {
+    "name": "Geology.com: Dolomite",
+    "url": "https://geology.com/minerals/dolomite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Stone (crushed)",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf"
+   }
+  ]
+ },
+ "malachite": {
+  "density": [
+   4.05,
+   4.05
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to glassy; silky if fibrous, dull if massive",
+  "streak": "Pale green",
+  "cleavage": "Perfect in one direction, fair in a second",
+  "transparency": "Translucent to opaque",
+  "forms": "A secondary mineral that forms where copper deposits oxidize.",
+  "uses": "Gem and ornamental stone, historic green pigment and a minor ore of copper.",
+  "usesSource": "https://geology.com/minerals/malachite.shtml",
+  "foundWith": [
+   "Azurite",
+   "Cuprite",
+   "Cerussite",
+   "Chrysocolla",
+   "Calcite"
+  ],
+  "nameOrigin": "From the Greek for mallow, for its green color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Malachite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/malachite.pdf"
+   },
+   {
+    "name": "Geology.com: Malachite",
+    "url": "https://geology.com/minerals/malachite.shtml"
+   }
+  ]
+ },
+ "azurite": {
+  "density": [
+   3.773,
+   3.773
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to nearly adamantine",
+  "streak": "Pale blue",
+  "cleavage": "Perfect but interrupted on one set of planes, fair on another",
+  "transparency": "Transparent to translucent",
+  "forms": "Forms in the oxidized zones of copper deposits that lie with carbonate rocks.",
+  "uses": "Minor ore of copper, gem and ornamental stone, and a historic blue pigment.",
+  "usesSource": "https://geology.com/minerals/azurite.shtml",
+  "foundWith": [
+   "Malachite",
+   "Chrysocolla",
+   "Brochantite",
+   "Cuprite",
+   "Cerussite"
+  ],
+  "nameOrigin": "From the Persian lazhward, for its blue color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Azurite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/azurite.pdf"
+   },
+   {
+    "name": "Geology.com: Azurite",
+    "url": "https://geology.com/minerals/azurite.shtml"
+   }
+  ]
+ },
+ "rhodochrosite": {
+  "density": [
+   3.7,
+   3.7
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy, pearly in aggregates",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (rhombohedral)",
+  "transparency": "Transparent to translucent",
+  "forms": "In low- to moderate-temperature hydrothermal veins, metamorphic deposits, carbonatites and some sediments.",
+  "uses": "Gem and ornamental stone, and an occasional ore of manganese.",
+  "usesSource": "https://geology.com/minerals/rhodochrosite.shtml",
+  "foundWith": [
+   "Calcite",
+   "Siderite",
+   "Fluorite",
+   "Quartz",
+   "Pyrite"
+  ],
+  "nameOrigin": "From the Greek rhodon, rose, and chrosis, coloring.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Rhodochrosite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/rhodochrosite.pdf"
+   },
+   {
+    "name": "Geology.com: Rhodochrosite",
+    "url": "https://geology.com/minerals/rhodochrosite.shtml"
+   }
+  ]
+ },
+ "pyrite": {
+  "density": [
+   5.018,
+   5.018
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Greenish black to brownish black",
+  "cleavage": "Indistinct",
+  "transparency": "Opaque",
+  "forms": "Forms in many settings, including hydrothermal veins, igneous and contact metamorphic rocks, and sediments during burial.",
+  "uses": "Mined for the gold some of it holds; formerly an important source of sulfur and sulfuric acid.",
+  "usesSource": "https://geology.com/minerals/pyrite.shtml",
+  "foundWith": [
+   "Pyrrhotite",
+   "Marcasite",
+   "Galena",
+   "Sphalerite",
+   "Chalcopyrite"
+  ],
+  "nameOrigin": "From the Greek for fire, since striking it can make sparks.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Pyrite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/pyrite.pdf"
+   },
+   {
+    "name": "Geology.com: Pyrite",
+    "url": "https://geology.com/minerals/pyrite.shtml"
+   }
+  ]
+ },
+ "chalcopyrite": {
+  "density": [
+   4.1,
+   4.3
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Greenish black",
+  "cleavage": "Poor",
+  "transparency": "Opaque",
+  "forms": "In hydrothermal veins, stockworks and disseminated deposits. Also separates from mafic igneous rocks as they cool.",
+  "uses": "The most important ore of copper.",
+  "usesSource": "https://geology.com/minerals/chalcopyrite.shtml",
+  "foundWith": [
+   "Sphalerite",
+   "Galena",
+   "Tetrahedrite",
+   "Pyrite"
+  ],
+  "nameOrigin": "From the Greek for brass, joined to pyrite.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Chalcopyrite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/chalcopyrite.pdf"
+   },
+   {
+    "name": "Geology.com: Chalcopyrite",
+    "url": "https://geology.com/minerals/chalcopyrite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Copper",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-copper.pdf"
+   }
+  ]
+ },
+ "galena": {
+  "density": [
+   7.58,
+   7.58
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Lead-gray",
+  "cleavage": "Perfect in three directions (cubic)",
+  "transparency": "Opaque",
+  "forms": "Mostly in hydrothermal veins across a wide temperature range, often hosted by limestone and dolostone.",
+  "uses": "Primary ore of lead, used mostly in lead-acid batteries; some is also mined for silver.",
+  "usesSource": "https://geology.com/minerals/galena.shtml",
+  "foundWith": [
+   "Sphalerite",
+   "Marcasite",
+   "Pyrite",
+   "Chalcopyrite",
+   "Barite"
+  ],
+  "nameOrigin": "The Latin galena, a name for lead ore or the dross from melted lead.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Galena",
+    "url": "https://www.handbookofmineralogy.org/pdfs/galena.pdf"
+   },
+   {
+    "name": "Geology.com: Galena",
+    "url": "https://geology.com/minerals/galena.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Lead",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lead.pdf"
+   }
+  ]
+ },
+ "sphalerite": {
+  "density": [
+   3.9,
+   4.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous to adamantine",
+  "streak": "Pale brown to pale yellow or white",
+  "cleavage": "Perfect in six directions",
+  "transparency": "Transparent to translucent; opaque when iron-rich",
+  "forms": "Forms from hydrothermal fluids over a wide temperature range. Also in coal, limestone and other sedimentary deposits.",
+  "uses": "Main ore of zinc; clear stones are cut as collector gems.",
+  "usesSource": "https://geology.com/minerals/sphalerite.shtml",
+  "foundWith": [
+   "Galena",
+   "Chalcopyrite",
+   "Marcasite",
+   "Pyrite",
+   "Fluorite"
+  ],
+  "nameOrigin": "From the Greek for treacherous: it can look like galena but gives no lead.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Sphalerite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/sphalerite.pdf"
+   },
+   {
+    "name": "Geology.com: Sphalerite",
+    "url": "https://geology.com/minerals/sphalerite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Zinc",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-zinc.pdf"
+   }
+  ]
+ },
+ "molybdenite": {
+  "density": [
+   4.62,
+   4.73
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Bluish gray",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Nearly opaque; translucent in thin flakes",
+  "forms": "In high-temperature hydrothermal veins and porphyry deposits. Also in contact metamorphosed limestone, granite and pegmatite.",
+  "uses": "Main ore of molybdenum, a source of rhenium and, finely ground, a solid lubricant.",
+  "usesSource": "https://geology.com/minerals/molybdenite.shtml",
+  "foundWith": [
+   "Chalcopyrite"
+  ],
+  "nameOrigin": "From the Greek molybdos, lead.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Molybdenite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/molybdenite.pdf"
+   },
+   {
+    "name": "Geology.com: Molybdenite",
+    "url": "https://geology.com/minerals/molybdenite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Molybdenum",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-molybdenum.pdf"
+   }
+  ]
+ },
+ "cinnabar": {
+  "density": [
+   8.176,
+   8.176
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine, more metallic when dark; dull if crumbly",
+  "streak": "Scarlet",
+  "cleavage": "Perfect in three directions (prismatic)",
+  "transparency": "Transparent in thin pieces",
+  "forms": "Deposited by low-temperature hydrothermal fluids in veins and in many kinds of host rock.",
+  "uses": "Main ore of mercury; its use as a red pigment has declined because it is toxic.",
+  "usesSource": "https://geology.com/minerals/cinnabar.shtml",
+  "foundWith": [
+   "Mercury",
+   "Realgar",
+   "Pyrite",
+   "Marcasite",
+   "Stibnite"
+  ],
+  "nameOrigin": "From Medieval Latin cinnabaris, traced to a Persian word that apparently meant dragon's blood.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Cinnabar",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cinnabar.pdf"
+   },
+   {
+    "name": "Geology.com: Cinnabar",
+    "url": "https://geology.com/minerals/cinnabar.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Mercury",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-mercury.pdf"
+   }
+  ]
+ },
+ "hematite": {
+  "density": [
+   5.26,
+   5.26
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic or submetallic to dull",
+  "streak": "Cherry-red or reddish brown",
+  "cleavage": "None; some crystals show parting",
+  "transparency": "Opaque; transparent on thin edges",
+  "forms": "In banded iron formations, volcanic deposits, hydrothermal veins and sedimentary cement. Common where iron-bearing minerals weather.",
+  "uses": "Major ore of iron; also pigment, heavy media separation, radiation shielding and ballast.",
+  "usesSource": "https://geology.com/minerals/hematite.shtml",
+  "foundWith": [
+   "Ilmenite",
+   "Rutile",
+   "Magnetite",
+   "Goethite",
+   "Siderite"
+  ],
+  "nameOrigin": "From the Greek for blood, for its red color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Hematite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/hematite.pdf"
+   },
+   {
+    "name": "Geology.com: Hematite",
+    "url": "https://geology.com/minerals/hematite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Iron ore",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf"
+   }
+  ]
+ },
+ "magnetite": {
+  "density": [
+   5.175,
+   5.175
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic to submetallic, may be dull",
+  "streak": "Black",
+  "cleavage": "None; very good parting",
+  "transparency": "Opaque; translucent on very thin edges",
+  "forms": "Common in igneous and metamorphic rocks, banded iron formations and heavy sands. Some is made by living things.",
+  "uses": "Ore of iron; also used in heavy media separation, abrasives, toner and high-density concrete.",
+  "usesSource": "https://geology.com/minerals/magnetite.shtml",
+  "foundWith": [
+   "Chromite",
+   "Ilmenite",
+   "Apatite",
+   "Pyrrhotite",
+   "Hematite"
+  ],
+  "nameOrigin": "An ancient name, possibly from Magnesia in Greece.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Magnetite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/magnetite.pdf"
+   },
+   {
+    "name": "Geology.com: Magnetite",
+    "url": "https://geology.com/minerals/magnetite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Iron ore",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf"
+   }
+  ]
+ },
+ "corundum": {
+  "density": [
+   3.98,
+   4.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to glassy, pearly on partings",
+  "streak": "White",
+  "cleavage": "None; shows parting",
+  "transparency": "Transparent to translucent",
+  "forms": "In aluminum-rich, silica-poor rocks such as syenite and high-grade metamorphic rocks. Also collects in placers.",
+  "uses": "Ruby and sapphire gems, abrasives, bearings and scratch-resistant windows; many uses now rely on synthetic corundum.",
+  "usesSource": "https://geology.com/minerals/corundum.shtml",
+  "foundWith": [
+   "Spinel",
+   "Rutile",
+   "Phlogopite",
+   "Kyanite",
+   "Nepheline"
+  ],
+  "nameOrigin": "Probably from the Sanskrit kurivinda, ruby, through the Tamil kurundam.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Corundum",
+    "url": "https://www.handbookofmineralogy.org/pdfs/corundum.pdf"
+   },
+   {
+    "name": "Geology.com: Corundum",
+    "url": "https://geology.com/minerals/corundum.shtml"
+   }
+  ]
+ },
+ "rutile": {
+  "density": [
+   4.23,
+   4.23
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to submetallic",
+  "streak": "Pale brown to yellowish brown; darker with niobium and tantalum",
+  "cleavage": "Good in two directions (prismatic), moderate in others",
+  "transparency": "Opaque; transparent in thin fragments",
+  "forms": "A high-temperature, high-pressure accessory in igneous and metamorphic rocks. Common as loose grains in sediments.",
+  "uses": "Ore of titanium; source of white pigment and of coatings for welding rods.",
+  "usesSource": "https://geology.com/minerals/rutile.shtml",
+  "foundWith": [
+   "Anatase",
+   "Brookite",
+   "Hematite",
+   "Ilmenite",
+   "Quartz"
+  ],
+  "nameOrigin": "From the Latin rutilus, red.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy: Rutile",
+    "url": "https://www.handbookofmineralogy.org/pdfs/rutile.pdf"
+   },
+   {
+    "name": "Geology.com: Rutile",
+    "url": "https://geology.com/minerals/rutile.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2025: Titanium mineral concentrates",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-titanium-minerals.pdf"
+   }
+  ]
+ },
+ "chromite": {
+  "density": [
+   4.5,
+   4.8
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic to submetallic",
+  "streak": "Brown",
+  "cleavage": "None; may show parting",
+  "transparency": "Translucent to opaque",
+  "forms": "Settles out of magma in layers low in silica; also scattered through peridotite, in meteorites and in loose sediment.",
+  "uses": "Source of chromium for stainless steel, superalloys and chromium chemicals.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+  "foundWith": [
+   "Olivine",
+   "Enstatite",
+   "Plagioclase",
+   "Serpentine",
+   "Magnetite"
+  ],
+  "nameOrigin": "Named for the chromium it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/chromite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Chromite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf"
+   }
+  ]
+ },
+ "cassiterite": {
+  "density": [
+   6.98,
+   7.01
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to metallic adamantine; greasy on fractures",
+  "streak": "White, pale brown or pale gray",
+  "cleavage": "Imperfect to indistinct",
+  "transparency": "Transparent to nearly opaque",
+  "forms": "Grows in hot-water veins, altered granite (greisen) and pegmatite; heavy grains collect in stream gravels.",
+  "uses": "Source of tin for chemicals, tinplate, solder, bronze and other alloys.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf",
+  "foundWith": [
+   "Quartz",
+   "Muscovite",
+   "Wolframite",
+   "Tourmaline",
+   "Topaz"
+  ],
+  "nameOrigin": "From the Greek word for tin.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cassiterite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf"
+   }
+  ]
+ },
+ "ilmenite": {
+  "density": [
+   4.72,
+   4.72
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic to submetallic",
+  "streak": "Black to reddish brown",
+  "cleavage": "None; parting only",
+  "transparency": "Opaque",
+  "forms": "A minor mineral in many igneous and high-grade metamorphic rocks; concentrated in layered intrusions and black beach sands.",
+  "uses": "Mostly made into titanium dioxide pigment; also welding-rod coatings, titanium metal, carbides and chemicals.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium-minerals.pdf",
+  "foundWith": [
+   "Magnetite",
+   "Hematite",
+   "Rutile",
+   "Ulvöspinel",
+   "Pyrrhotite"
+  ],
+  "nameOrigin": "Named for the Ilmen Mountains in Russia, where it was noted early.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/ilmenite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium-minerals.pdf"
+   }
+  ]
+ },
+ "halite": {
+  "density": [
+   2.168,
+   2.168
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (cubic)",
+  "transparency": "Transparent",
+  "forms": "Left behind as salty water evaporates, sometimes in immense beds; also around volcanic vents and in caves.",
+  "uses": "Chlorine and caustic soda production, road deicing, food processing, farming and water treatment.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+  "foundWith": [
+   "Sylvite",
+   "Polyhalite",
+   "Kieserite",
+   "Carnallite",
+   "Gypsum"
+  ],
+  "nameOrigin": "From the Greek word for salt.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/halite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Halite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf"
+   }
+  ]
+ },
+ "fluorite": {
+  "density": [
+   3.175,
+   3.184
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; dull when massive",
+  "streak": "White",
+  "cleavage": "Perfect in four directions (octahedral)",
+  "transparency": "Transparent to translucent",
+  "forms": "Fills hot-water veins and layered deposits; also in granite, pegmatite, carbonatite and around fumaroles, and as sandstone cement.",
+  "uses": "Making hydrofluoric acid and fluorine chemicals; flux in steelmaking; glass, enamel and cement production.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf",
+  "foundWith": [
+   "Quartz",
+   "Calcite",
+   "Dolomite",
+   "Barite",
+   "Celestine"
+  ],
+  "nameOrigin": "From the Latin for flow, because it melts easily.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/fluorite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf"
+   }
+  ]
+ },
+ "sylvite": {
+  "density": [
+   1.993,
+   1.993
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to greasy",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (cubic)",
+  "transparency": "Transparent",
+  "forms": "Crystallizes with halite in thick evaporite beds; also around volcanic fumaroles, in caves and on burning coal.",
+  "uses": "Mined as potash, chiefly for fertilizer; also chemical and industrial products.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+  "foundWith": [
+   "Halite",
+   "Kieserite",
+   "Kainite",
+   "Carnallite",
+   "Polyhalite"
+  ],
+  "nameOrigin": "From an old name, salt of Sylvius, after the Leiden physician François Sylvius de le Boë.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/sylvite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Sylvite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf"
+   }
+  ]
+ },
+ "gypsum": {
+  "density": [
+   2.317,
+   2.317
+  ],
+  "densityBasis": "measured",
+  "luster": "Subvitreous; pearly on cleavage, silky when fibrous",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, distinct in another",
+  "transparency": "Transparent to translucent",
+  "forms": "Deposited by evaporating seawater or by water added to anhydrite; also grows in soils, caves and weathering sulfide deposits.",
+  "uses": "Wallboard, plaster, cement and farm soil treatment.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf",
+  "foundWith": [
+   "Halite",
+   "Celestine",
+   "Calcite",
+   "Aragonite",
+   "Anhydrite"
+  ],
+  "nameOrigin": "From the Greek name for the burnt mineral used as plaster.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf"
+   }
+  ]
+ },
+ "barite": {
+  "density": [
+   4.5,
+   4.5
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to resinous; sometimes pearly",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, less so in others",
+  "transparency": "Transparent to translucent",
+  "forms": "Common in low-temperature veins and in residue from weathered limestone; also builds up at seafloor hot springs.",
+  "uses": "Mainly to weight oil and gas drilling fluid; also paint, rubber, radiation shielding and medical X-ray contrast.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-barite.pdf",
+  "foundWith": [
+   "Fluorite",
+   "Calcite",
+   "Dolomite",
+   "Sphalerite",
+   "Galena"
+  ],
+  "nameOrigin": "From the Greek for weight, because it is unusually heavy.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/baryte.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-barite.pdf"
+   }
+  ]
+ },
+ "apatite": {
+  "density": [
+   3.1,
+   3.25
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to subresinous",
+  "streak": "White",
+  "cleavage": "Poor",
+  "transparency": "Transparent to translucent",
+  "forms": "In common members: a minor mineral in most igneous rocks, also in marble, pegmatite and veins, and the main phosphate in phosphorite.",
+  "uses": "Phosphate rock for fertilizer, animal feed supplements and phosphoric acid; clear crystals are cut as gems.",
+  "usesSource": "https://geology.com/minerals/apatite.shtml",
+  "foundWith": [
+   "Calcite",
+   "Diopside",
+   "Phlogopite",
+   "Forsterite",
+   "Magnetite"
+  ],
+  "nameOrigin": "From the Greek for deceive, because it was often mistaken for other minerals.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/fluorapatite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/chlorapatite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/hydroxylapatite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Apatite.shtml"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/apatite.shtml"
+   }
+  ]
+ },
+ "scheelite": {
+  "density": [
+   6.1,
+   6.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to adamantine",
+  "streak": "White",
+  "cleavage": "Distinct (pyramidal)",
+  "transparency": "Transparent to opaque",
+  "forms": "Forms where granite magma alters limestone, and in high-temperature veins and greisen; also in stream deposits.",
+  "uses": "Source of tungsten for carbide cutting tools, specialty steels, filaments, electrodes and chemicals.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf",
+  "foundWith": [
+   "Cassiterite",
+   "Wolframite",
+   "Topaz",
+   "Fluorite",
+   "Quartz"
+  ],
+  "nameOrigin": "Honors the chemist Karl Wilhelm Scheele, who showed that it contains tungsten.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/scheelite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf"
+   }
+  ]
+ },
+ "gold": {
+  "density": [
+   19.3,
+   19.3
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Yellow",
+  "cleavage": "None",
+  "transparency": "Opaque; thinnest foils pass light",
+  "forms": "Carried by hot water into quartz veins with sulfides and tellurides; weathered grains and nuggets gather in placers.",
+  "uses": "Jewelry, bars and coins, central bank reserves, electronics.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf",
+  "foundWith": [
+   "Quartz",
+   "Pyrite",
+   "Chalcopyrite",
+   "Arsenopyrite",
+   "Calaverite"
+  ],
+  "nameOrigin": "Old English name for the metal; the symbol Au comes from Latin aurum.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/gold.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Gold.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf"
+   }
+  ]
+ },
+ "copper": {
+  "density": [
+   8.95,
+   8.95
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Rose",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Fills porous zones in dark lava flows, less often sandstone and shale; also in the oxidized upper parts of copper deposits.",
+  "uses": "Copper metal goes into buildings, electrical and electronic goods, vehicles and machinery.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+  "foundWith": [
+   "Silver",
+   "Chalcocite",
+   "Bornite",
+   "Cuprite",
+   "Malachite"
+  ],
+  "nameOrigin": "From Latin cuprum, from the Greek for Cyprus, an early source of the metal.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/copper.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Copper.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+   }
+  ]
+ },
+ "graphite": {
+  "density": [
+   2.09,
+   2.23
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic; may be dull or earthy",
+  "streak": "Black to steel gray",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Opaque; thinnest flakes pass light",
+  "forms": "Forms when carbon-rich sediment is metamorphosed or carbon compounds are reduced; also occurs in igneous rocks and meteorites.",
+  "uses": "Batteries, brake linings, lubricants, powdered metals, refractories and steelmaking.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+  "foundWith": [
+   "Calcite",
+   "Quartz",
+   "Muscovite",
+   "Biotite",
+   "Hornblende"
+  ],
+  "nameOrigin": "From the Greek for write, because it was used as a crayon.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/graphite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Graphite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/graphite.aspx"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf"
+   }
+  ]
+ },
+ "sulfur": {
+  "density": [
+   2.07,
+   2.07
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous to greasy",
+  "streak": "White",
+  "cleavage": "Imperfect in several directions",
+  "transparency": "Transparent to translucent",
+  "forms": "Condenses from gas at volcanic fumaroles; also made by microbes in sediments and by breakdown of sulfides.",
+  "uses": "Elemental sulfur is mostly turned into sulfuric acid.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sulfur.pdf",
+  "foundWith": [
+   "Gypsum",
+   "Anhydrite",
+   "Halite",
+   "Aragonite",
+   "Calcite"
+  ],
+  "nameOrigin": "From the Latin sulfur.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/sulphur.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Sulfur.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sulfur.pdf"
+   }
+  ]
+ },
+ "zircon": {
+  "density": [
+   4.6,
+   4.7
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to adamantine; greasy when radiation-damaged",
+  "streak": "White",
+  "cleavage": "Indistinct",
+  "transparency": "Transparent to opaque",
+  "forms": "A minor mineral in igneous and metamorphic rocks; tough grains survive erosion and collect in heavy-mineral sands.",
+  "uses": "Ceramics, foundry sand, refractories and zirconium chemicals.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf",
+  "foundWith": [
+   "Feldspars",
+   "Amphiboles",
+   "Mica",
+   "Quartz"
+  ],
+  "nameOrigin": "Probably from Persian words for gold and color, by way of Arabic zarqun.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/zircon.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf"
+   }
+  ]
+ },
+ "spodumene": {
+  "density": [
+   3.03,
+   3.23
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; pearly on cleavage",
+  "streak": "White",
+  "cleavage": "Good in two directions, near 87 degrees",
+  "transparency": "Transparent to translucent",
+  "forms": "Crystallizes in lithium-rich granite pegmatites, where crystals can be meters long; also in aplite and gneiss.",
+  "uses": "Lithium ore, used largely as feedstock for glass and ceramics; gem varieties include kunzite and hiddenite.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/k/pp1802k.pdf",
+  "foundWith": [
+   "Quartz",
+   "Albite",
+   "Petalite",
+   "Lepidolite",
+   "Beryl"
+  ],
+  "nameOrigin": "From the Greek for ash-colored.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/spodumene.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-K",
+    "url": "https://pubs.usgs.gov/pp/1802/k/pp1802k.pdf"
+   }
+  ]
+ },
+ "topaz": {
+  "density": [
+   3.49,
+   3.57
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous",
+  "streak": "White",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Transparent; opaque with inclusions",
+  "forms": "Grows from hot, fluorine-rich fluids in cavities and veins of granite, pegmatite, rhyolite and greisen; also metamorphic.",
+  "uses": "Cut as a gemstone; crystals are collected.",
+  "usesSource": "https://www.minerals.net/mineral/topaz.aspx",
+  "foundWith": [
+   "Tourmaline",
+   "Beryl",
+   "Microcline",
+   "Albite",
+   "Fluorite"
+  ],
+  "nameOrigin": "From Greek topazion, apparently linked to an island in the Red Sea, now Zabargad.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/topaz.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Topaz.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/topaz.aspx"
+   }
+  ]
+ },
+ "jadeite": {
+  "density": [
+   3.24,
+   3.43
+  ],
+  "densityBasis": "measured",
+  "luster": "Subvitreous; pearly on cleavage",
+  "streak": "White",
+  "cleavage": "Good in two directions, near 87 degrees",
+  "transparency": "Translucent",
+  "forms": "Grows under high pressure in blueschist-type metamorphic rocks; also a component of eclogite.",
+  "uses": "Main gem form of jade: cabochons, beads, bracelets and carvings.",
+  "usesSource": "https://www.minerals.net/mineral/jadeite.aspx",
+  "foundWith": [
+   "Albite",
+   "Quartz",
+   "Muscovite",
+   "Omphacite",
+   "Glaucophane"
+  ],
+  "nameOrigin": "From jade, from Spanish for colic stone, after its supposed healing power.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/jadeite.pdf"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/jadeite.aspx"
+   }
+  ]
+ },
+ "chrysotile": {
+  "density": [
+   2.53,
+   2.53
+  ],
+  "densityBasis": "measured",
+  "luster": "Silky in fibrous masses; may be greasy",
+  "streak": "White",
+  "cleavage": null,
+  "transparency": "Translucent",
+  "forms": "Fibers grow in cracks and veins as serpentine-rich rock is altered by hot water.",
+  "uses": "Asbestos fiber for diaphragms in chlorine production; the United States banned raw fiber imports in 2024.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-asbestos.pdf",
+  "foundWith": [
+   "Lizardite",
+   "Magnetite",
+   "Brucite",
+   "Calcite",
+   "Talc"
+  ],
+  "nameOrigin": "From the Greek for gold and fiber.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/clinochrysotile.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/orthochrysotile.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Chrysotile.shtml"
+   },
+   {
+    "name": "USGS Open-File Report 02-149",
+    "url": "https://pubs.usgs.gov/of/2002/of02-149/of02-149.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-asbestos.pdf"
+   }
+  ]
+ },
+ "tourmaline": {
+  "density": [
+   2.9,
+   3.22
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to resinous",
+  "streak": "White to light brown or light green; can be brown in schorl",
+  "cleavage": "Very poor",
+  "transparency": "Transparent to nearly opaque",
+  "forms": "Common members form in granite, pegmatite and hot veins, or where boron-bearing fluids alter limestone and mafic rock.",
+  "uses": "Cut as a gemstone in many colors; crystals are collected.",
+  "usesSource": "https://www.minerals.net/mineral/tourmaline.aspx",
+  "foundWith": [
+   "Quartz",
+   "Albite",
+   "Microcline",
+   "Muscovite",
+   "Beryl"
+  ],
+  "nameOrigin": "From Sinhalese toramalli, said to mean mixed gems.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/schorl.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/elbaite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/dravite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/uvite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/liddicoatite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Schorl.shtml"
+   },
+   {
+    "name": "GIA",
+    "url": "https://www.gia.edu/tourmaline-history-lore"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/tourmaline.aspx"
+   }
+  ]
+ },
+ "siderite": {
+  "density": [
+   3.96,
+   3.96
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; may be pearly or silky",
+  "streak": "White",
+  "cleavage": "Perfect in three directions (rhombohedral)",
+  "transparency": "Translucent",
+  "forms": "Builds up in layered iron-rich sediment and as concretions; also in hydrothermal metal veins and carbonatites.",
+  "uses": "Iron ore in some deposits.",
+  "usesSource": "https://www.minerals.net/mineral/siderite.aspx",
+  "foundWith": [
+   "Quartz",
+   "Barite",
+   "Fluorite",
+   "Pyrite"
+  ],
+  "nameOrigin": "From the Greek for iron.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/siderite.pdf"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/siderite.aspx"
+   }
+  ]
+ },
+ "smithsonite": {
+  "density": [
+   4.43,
+   4.43
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; may be pearly",
+  "streak": "White",
+  "cleavage": "Nearly perfect in three directions (rhombohedral)",
+  "transparency": "Translucent to transparent",
+  "forms": "Forms where zinc deposits oxidize near the surface, often replacing nearby carbonate rock.",
+  "uses": "Minor zinc ore; also cut for collectors and used as an ornamental stone.",
+  "usesSource": "https://geology.com/minerals/smithsonite.shtml",
+  "foundWith": [
+   "Hemimorphite",
+   "Willemite",
+   "Hydrozincite",
+   "Cerussite",
+   "Malachite"
+  ],
+  "nameOrigin": "Honors James Smithson, the chemist whose bequest founded the Smithsonian Institution.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/smithsonite.pdf"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/smithsonite.shtml"
+   }
+  ]
+ },
+ "bornite": {
+  "density": [
+   5.06,
+   5.08
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Pale grayish black",
+  "cleavage": "Traces only",
+  "transparency": "Opaque",
+  "forms": "Found in hot-water veins, skarns, mafic igneous rocks, pegmatites and copper-bearing shales.",
+  "uses": "An important copper ore.",
+  "usesSource": "https://www.handbookofmineralogy.org/pdfs/bornite.pdf",
+  "foundWith": [
+   "Chalcopyrite",
+   "Pyrite",
+   "Garnet",
+   "Calcite",
+   "Quartz"
+  ],
+  "nameOrigin": "Honors the Austrian mineralogist Ignaz von Born.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/bornite.pdf"
+   }
+  ]
+ },
+ "pentlandite": {
+  "density": [
+   4.6,
+   5.0
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Pale bronze-brown",
+  "cleavage": "None; parting only",
+  "transparency": "Opaque",
+  "forms": "Separates from low-silica magma as sulfide, usually grown together with pyrrhotite; also at seafloor vents and rarely in meteorites.",
+  "uses": "The most important nickel ore.",
+  "usesSource": "https://www.handbookofmineralogy.org/pdfs/pentlandite.pdf",
+  "foundWith": [
+   "Pyrrhotite",
+   "Chalcopyrite",
+   "Cubanite",
+   "Magnetite",
+   "Troilite"
+  ],
+  "nameOrigin": "Honors the Irish scientist Joseph Barclay Pentland, who first noted it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/pentlandite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Pentlandite.shtml"
+   }
+  ]
+ },
+ "cuprite": {
+  "density": [
+   6.14,
+   6.14
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to submetallic; earthy",
+  "streak": "Brownish red, shining",
+  "cleavage": "Imperfect (octahedral)",
+  "transparency": "Transparent to translucent",
+  "forms": "Forms near the surface where copper deposits are oxidized.",
+  "uses": "Minor copper ore; crystals are collected.",
+  "usesSource": "https://www.minerals.net/mineral/cuprite.aspx",
+  "foundWith": [
+   "Copper",
+   "Tenorite",
+   "Malachite",
+   "Azurite",
+   "Calcite"
+  ],
+  "nameOrigin": "From Latin cuprum, for its copper.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cuprite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Cuprite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/cuprite.aspx"
+   }
+  ]
+ },
+ "spinel": {
+  "density": [
+   3.6,
+   4.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous, brilliant to dull",
+  "streak": "White",
+  "cleavage": "None; may part on octahedral planes",
+  "transparency": "Transparent to nearly opaque",
+  "forms": "At high temperature in basalt, peridotite and kimberlite, and in metamorphosed limestone and aluminum-rich schist. Durable grains collect in stream gravels.",
+  "uses": "Cut as a gemstone.",
+  "usesSource": "https://geology.com/minerals/spinel.shtml",
+  "foundWith": [
+   "Forsterite",
+   "Chondrodite",
+   "Phlogopite",
+   "Corundum",
+   "Sillimanite"
+  ],
+  "nameOrigin": "Possibly from Latin for little thorn, after its sharp octahedral crystals; the origin is uncertain.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Spinel.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Spinel.shtml"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/spinel.shtml"
+   }
+  ]
+ },
+ "cryolite": {
+  "density": [
+   2.97,
+   2.97
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to greasy or waxy; pearly on one face",
+  "streak": "White",
+  "cleavage": "None; parts in several directions",
+  "transparency": "Transparent to translucent",
+  "forms": "Late in the cooling of some granite pegmatites, and from vapor in fluorine-rich rhyolite. Rare in shale.",
+  "uses": "Mined in Greenland for fluorine until 1987. Synthetic cryolite is used in aluminum refining.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/g/pp1802g.pdf",
+  "foundWith": [
+   "Fluorite",
+   "Siderite",
+   "Quartz",
+   "Topaz",
+   "Pachnolite"
+  ],
+  "nameOrigin": "From Greek words for ice and stone, for its look.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cryolite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Cryolite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-G: Fluorine",
+    "url": "https://pubs.usgs.gov/pp/1802/g/pp1802g.pdf"
+   }
+  ]
+ },
+ "celestine": {
+  "density": [
+   3.97,
+   3.97
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; pearly on cleavage faces",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, good in two others",
+  "transparency": "Transparent to translucent",
+  "forms": "Fills cracks and cavities in limestone and dolomite where strontium-bearing groundwater or brine passed. Also in evaporite beds and hydrothermal veins.",
+  "uses": "Ground for oil and gas drilling fluids; raw material for strontium carbonate and other strontium chemicals.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-strontium.pdf",
+  "foundWith": [
+   "Gypsum",
+   "Anhydrite",
+   "Sulfur",
+   "Strontianite",
+   "Calcite"
+  ],
+  "nameOrigin": "From Latin for celestial, for its common blue color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/celestine.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Celestine.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Strontium",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-strontium.pdf"
+   }
+  ]
+ },
+ "turquoise": {
+  "density": [
+   2.86,
+   2.86
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous in crystals; dull to waxy when massive",
+  "streak": "White to pale greenish blue",
+  "cleavage": "Perfect in one direction, good in another; seen only in crystals",
+  "transparency": "Transparent in crystals; translucent to opaque when massive",
+  "forms": "A secondary mineral of altered porphyry copper deposits. It also fills veins in volcanic rock and phosphate-rich sediment.",
+  "uses": "Jewelry and ornamental objects.",
+  "usesSource": "https://geology.com/minerals/turquoise.shtml",
+  "foundWith": [
+   "Kaolinite",
+   "Montmorillonite",
+   "Allophane",
+   "Wavellite",
+   "Pyrite"
+  ],
+  "nameOrigin": "From French for Turkey, the route by which Iranian stones reached Europe.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/turquoise.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Turquoise.shtml"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/turquoise.shtml"
+   }
+  ]
+ },
+ "monazite": {
+  "density": [
+   4.98,
+   5.43
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous or waxy to vitreous or adamantine",
+  "streak": "White to grayish white",
+  "cleavage": "Distinct in one direction, poor in a second",
+  "transparency": "Transparent to opaque, depending on member",
+  "forms": "Across the group, mostly an accessory in granite, pegmatite, carbonatite and high-grade metamorphic rock. Resistant grains concentrate in river and beach sands.",
+  "uses": "Mined for rare earths, mainly from heavy-mineral sands. It is also the main source of thorium.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thorium.pdf",
+  "foundWith": [
+   "Zircon",
+   "Xenotime",
+   "Titanite",
+   "Thorite",
+   "Allanite"
+  ],
+  "nameOrigin": "From Greek for solitary, because it first seemed rare.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy (monazite-(Ce))",
+    "url": "https://www.handbookofmineralogy.org/pdfs/monazite-Ce.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy (monazite-(La))",
+    "url": "https://www.handbookofmineralogy.org/pdfs/monazite-La.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy (monazite-(Sm))",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Monazite-Sm.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Monazite-(Ce).shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Thorium",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thorium.pdf"
+   }
+  ]
+ },
+ "silver": {
+  "density": [
+   10.1,
+   11.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Silver-white",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Deposited by hot fluids in veins, and formed again by later weathering in the oxidized upper parts of ore deposits.",
+  "uses": "Electronics, solar cells, coins, bars, jewelry, silverware and solder.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+  "foundWith": [
+   "Acanthite",
+   "Chlorargyrite",
+   "Gold",
+   "Copper"
+  ],
+  "nameOrigin": "From soelfer, an Old English word for the metal. The symbol Ag is from Latin argentum.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/silver.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Silver.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Silver",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf"
+   }
+  ]
+ },
+ "diamond": {
+  "density": [
+   3.511,
+   3.511
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to greasy",
+  "streak": "Colorless; harder than a streak plate",
+  "cleavage": "Perfect in four directions",
+  "transparency": "Transparent to translucent",
+  "forms": "Brought up from great depth in kimberlite and lamproite pipes, then washed into river gravels. Some forms in meteorite impacts.",
+  "uses": "Gemstones; also cutting, grinding, drilling and polishing. Most industrial diamond is now synthetic.",
+  "usesSource": "https://geology.com/minerals/diamond.shtml",
+  "foundWith": [
+   "Forsterite",
+   "Phlogopite",
+   "Pyrope",
+   "Diopside",
+   "Ilmenite"
+  ],
+  "nameOrigin": "From Greek adamas, invincible.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/diamond.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Diamond.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Diamond (Industrial)",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-diamond.pdf"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/diamond.shtml"
+   }
+  ]
+ },
+ "allanite": {
+  "density": [
+   3.5,
+   4.2
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous or resinous to submetallic",
+  "streak": "Gray",
+  "cleavage": "Imperfect in one direction, poor in two others",
+  "transparency": "Translucent to opaque",
+  "forms": "An accessory mineral of granite, syenite and granite pegmatite. Less often in schist, gneiss and contact-altered limestone.",
+  "uses": "Listed by USGS among minerals that have served as rare-earth ores.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf",
+  "foundWith": [
+   "Epidote",
+   "Muscovite",
+   "Fluorite"
+  ],
+  "nameOrigin": "For Thomas Allan (1777–1833), the Scottish mineralogist who discovered it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/allanite-Ce.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-O: Rare-Earth Elements",
+    "url": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf"
+   }
+  ]
+ },
+ "uraninite": {
+  "density": [
+   6.5,
+   10.95
+  ],
+  "densityBasis": "measured",
+  "luster": "Submetallic to greasy or dull",
+  "streak": "Brownish black, gray or olive-green",
+  "cleavage": null,
+  "transparency": "Opaque; the thinnest fragments let light through",
+  "forms": "In granite and syenite pegmatites, hydrothermal veins, and uranium deposits in sandstone and conglomerate. Oxidation lowers its density sharply.",
+  "uses": "The main ore of uranium.",
+  "usesSource": "https://geology.com/minerals/uraninite.shtml",
+  "foundWith": [
+   "Zircon",
+   "Monazite",
+   "Pyrite",
+   "Galena",
+   "Fluorite"
+  ],
+  "nameOrigin": "For the uranium it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/uraninite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Uraninite.shtml"
+   },
+   {
+    "name": "Geology.com",
+    "url": "https://geology.com/minerals/uraninite.shtml"
+   }
+  ]
+ },
+ "columbite": {
+  "density": [
+   5.2,
+   6.65
+  ],
+  "densityBasis": "measured",
+  "luster": "Submetallic to vitreous, often with an iridescent tarnish",
+  "streak": "Black to dark brown",
+  "cleavage": "Distinct in one direction, weaker in a second",
+  "transparency": "Opaque; thin edges are translucent",
+  "forms": "An accessory of granite pegmatite, rarely in carbonatite. Heavy grains collect in placers. Natural samples contain some manganese and tantalum.",
+  "uses": "A niobium and tantalum ore as part of columbite-tantalite. Pyrochlore is now the principal niobium ore.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf",
+  "foundWith": [
+   "Albite",
+   "Microcline",
+   "Beryl",
+   "Lepidolite",
+   "Cassiterite"
+  ],
+  "nameOrigin": "For Columbia, meaning America, where the first specimens came from; (Fe) marks the iron-dominant species.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy (ferrocolumbite, the earlier name)",
+    "url": "https://www.handbookofmineralogy.org/pdfs/ferrocolumbite.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-M: Niobium and Tantalum",
+    "url": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf"
+   }
+  ]
+ },
+ "bismuthinite": {
+  "density": [
+   6.78,
+   6.78
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Lead-gray",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Opaque",
+  "forms": "In hydrothermal veins over a wide temperature range, including some gold veins and tourmaline-bearing copper deposits. Also around volcanic vents.",
+  "uses": "A common bismuth mineral, but most bismuth is recovered as a by-product of lead processing.",
+  "usesSource": "https://mineralseducationcoalition.org/minerals-database/bismuth/",
+  "foundWith": [
+   "Bismuth",
+   "Arsenopyrite",
+   "Chalcopyrite",
+   "Wolframite",
+   "Cassiterite"
+  ],
+  "nameOrigin": "For the bismuth it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/bismuthinite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Bismuthinite.shtml"
+   },
+   {
+    "name": "Minerals Education Coalition: Bismuth",
+    "url": "https://mineralseducationcoalition.org/minerals-database/bismuth/"
+   }
+  ]
+ },
+ "stibnite": {
+  "density": [
+   4.63,
+   4.63
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic; brilliant on cleavage faces",
+  "streak": "Lead-gray",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Opaque",
+  "forms": "In veins deposited by hot fluids across a wide range of temperatures.",
+  "uses": "The major ore of antimony, which goes into flame retardants, lead-acid batteries and ammunition.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/c/pp1802c.pdf",
+  "foundWith": [
+   "Realgar",
+   "Orpiment",
+   "Cinnabar",
+   "Galena",
+   "Calcite"
+  ],
+  "nameOrigin": "From Greek stibi and Latin stibium, old names for the mineral.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/stibnite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Stibnite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Antimony",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-C: Antimony",
+    "url": "https://pubs.usgs.gov/pp/1802/c/pp1802c.pdf"
+   }
+  ]
+ },
+ "realgar": {
+  "density": [
+   3.56,
+   3.56
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous to greasy",
+  "streak": "Red-orange to red",
+  "cleavage": "Good in one direction, weaker in others",
+  "transparency": "Transparent when fresh",
+  "forms": "Mostly in low-temperature veins with other arsenic and antimony minerals. Also at volcanic vents and hot springs. Light turns it to powder.",
+  "uses": "Arsenic has been recovered from it in China, Peru and the Philippines.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf",
+  "foundWith": [
+   "Orpiment",
+   "Arsenolite",
+   "Calcite",
+   "Barite"
+  ],
+  "nameOrigin": "From Arabic rahj al ghar, powder of the mine.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/realgar.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Realgar.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Arsenic",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf"
+   }
+  ]
+ },
+ "anglesite": {
+  "density": [
+   6.38,
+   6.38
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to resinous or vitreous",
+  "streak": "White",
+  "cleavage": "Good in one direction, distinct in two others",
+  "transparency": "Transparent to opaque",
+  "forms": "Common in the oxidized upper parts of lead deposits.",
+  "uses": "A lead ore where it is abundant.",
+  "usesSource": "https://www.handbookofmineralogy.org/pdfs/anglesite.pdf",
+  "foundWith": [
+   "Cerussite",
+   "Galena",
+   "Linarite",
+   "Pyromorphite",
+   "Wulfenite"
+  ],
+  "nameOrigin": "For the island of Anglesey, Wales.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/anglesite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Anglesite.shtml"
+   }
+  ]
+ },
+ "cerussite": {
+  "density": [
+   6.55,
+   6.55
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to vitreous or resinous",
+  "streak": "White",
+  "cleavage": "Good on two sets of planes",
+  "transparency": "Transparent to translucent",
+  "forms": "Common in the oxidized upper parts of lead deposits.",
+  "uses": "A lead ore where it is abundant; once used as a white pigment.",
+  "usesSource": "https://www.minerals.net/mineral/cerussite.aspx",
+  "foundWith": [
+   "Anglesite",
+   "Smithsonite",
+   "Malachite",
+   "Azurite",
+   "Galena"
+  ],
+  "nameOrigin": "From Latin cerussa, white lead.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cerussite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Cerussite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/cerussite.aspx"
+   }
+  ]
+ },
+ "sperrylite": {
+  "density": [
+   10.58,
+   10.58
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Black",
+  "cleavage": "Indistinct, on cube planes",
+  "transparency": "Opaque",
+  "forms": "In every type of platinum deposit, including copper-nickel sulfide ores and placers. It is the most widespread platinum mineral.",
+  "uses": "An ore of platinum.",
+  "usesSource": "https://www.minerals.net/mineral/sperrylite.aspx",
+  "foundWith": [
+   "Pyrrhotite",
+   "Pentlandite",
+   "Chalcopyrite",
+   "Magnetite",
+   "Gold"
+  ],
+  "nameOrigin": "For Francis Lewis Sperry (1861–1906), the Sudbury chemist who first found it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/sperrylite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Sperrylite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/sperrylite.aspx"
+   }
+  ]
+ },
+ "michenerite": {
+  "density": [
+   9.5,
+   9.5
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Black",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "In copper-nickel sulfide deposits, where it is a principal palladium mineral. The measured density is approximate.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Froodite",
+   "Merenskyite",
+   "Sperrylite",
+   "Chalcopyrite",
+   "Pentlandite"
+  ],
+  "nameOrigin": "For Charles Edward Michener, the Canadian nickel geologist who discovered it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/michenerite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Michenerite.shtml"
+   }
+  ]
+ },
+ "skutterudite": {
+  "density": [
+   6.5,
+   6.5
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Black",
+  "cleavage": "Distinct on cube and octahedral planes",
+  "transparency": "Opaque",
+  "forms": "In medium- to high-temperature hydrothermal veins with other nickel and cobalt minerals.",
+  "uses": "One of the arsenide minerals from which cobalt is recovered.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/f/pp1802f.pdf",
+  "foundWith": [
+   "Nickeline",
+   "Cobaltite",
+   "Arsenopyrite",
+   "Silver",
+   "Bismuth"
+  ],
+  "nameOrigin": "For Skutterud, Norway, where it was found.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/skutterudite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Skutterudite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-F: Cobalt",
+    "url": "https://pubs.usgs.gov/pp/1802/f/pp1802f.pdf"
+   }
+  ]
+ },
+ "millerite": {
+  "density": [
+   5.5,
+   5.5
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Greenish black",
+  "cleavage": "Perfect on two sets of planes",
+  "transparency": "Opaque",
+  "forms": "Usually at low temperature, in cavities in limestone and carbonate veins, or by alteration of other nickel minerals.",
+  "uses": "An ore of nickel.",
+  "usesSource": "https://www.minerals.net/mineral/millerite.aspx",
+  "foundWith": [
+   "Pentlandite",
+   "Pyrrhotite",
+   "Chalcopyrite",
+   "Calcite",
+   "Dolomite"
+  ],
+  "nameOrigin": "For William Hallowes Miller (1801–1880), the British mineralogist who first studied its crystals.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/millerite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Millerite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/millerite.aspx"
+   }
+  ]
+ },
+ "powellite": {
+  "density": [
+   4.26,
+   4.26
+  ],
+  "densityBasis": "measured",
+  "luster": "Subadamantine to resinous or pearly",
+  "streak": "Light yellow",
+  "cleavage": "Indistinct in several directions",
+  "transparency": "Transparent to translucent",
+  "forms": "An uncommon secondary mineral in the weathered zone of molybdenum deposits. Rarely in basalt and granite pegmatite.",
+  "uses": "A collector's mineral.",
+  "usesSource": "https://www.minerals.net/mineral/powellite.aspx",
+  "foundWith": [
+   "Molybdenite",
+   "Ferrimolybdite",
+   "Stilbite",
+   "Laumontite",
+   "Apophyllite"
+  ],
+  "nameOrigin": "For John Wesley Powell (1834–1902), explorer and director of the U.S. Geological Survey.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/powellite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Powellite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/powellite.aspx"
+   }
+  ]
+ },
+ "wolframite": {
+  "density": [
+   7.12,
+   7.58
+  ],
+  "densityBasis": "measured",
+  "luster": "Submetallic to adamantine or resinous",
+  "streak": "Yellow-brown or reddish brown to black",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Ferberite is nearly opaque; hübnerite is transparent to translucent",
+  "forms": "Both ends of the series form in high-temperature veins, greisen and granite pegmatite. Grains also collect in placers.",
+  "uses": "An ore of tungsten, used in carbide cutting tools and wear-resistant parts.",
+  "usesSource": "https://mineralseducationcoalition.org/minerals-database/tungsten/",
+  "foundWith": [
+   "Scheelite",
+   "Cassiterite",
+   "Topaz",
+   "Fluorite",
+   "Pyrite"
+  ],
+  "nameOrigin": "From wolfram, the German name for tungsten.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy (ferberite)",
+    "url": "https://www.handbookofmineralogy.org/pdfs/ferberite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy (hübnerite)",
+    "url": "https://www.handbookofmineralogy.org/pdfs/hubnerite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Wolframite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Tungsten",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf"
+   },
+   {
+    "name": "Minerals Education Coalition: Tungsten",
+    "url": "https://mineralseducationcoalition.org/minerals-database/tungsten/"
+   }
+  ]
+ },
+ "lepidolite": {
+  "density": [
+   2.8,
+   2.9
+  ],
+  "densityBasis": "measured",
+  "luster": "Pearly to vitreous",
+  "streak": "White",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Transparent to translucent",
+  "forms": "The group forms in granite pegmatites, where it replaces muscovite or biotite. Also in some high-temperature quartz veins, greisen and granite.",
+  "uses": "A lithium ore, used mostly as feedstock for glass and ceramics.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/k/pp1802k.pdf",
+  "foundWith": [
+   "Spodumene",
+   "Elbaite",
+   "Amblygonite",
+   "Topaz",
+   "Beryl"
+  ],
+  "nameOrigin": "From Greek lepidos, scale, for its flaky structure.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/lepidolite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Lepidolite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-K: Lithium",
+    "url": "https://pubs.usgs.gov/pp/1802/k/pp1802k.pdf"
+   }
+  ]
+ },
+ "pollucite": {
+  "density": [
+   2.68,
+   3.03
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous; greasy to dull on outer surfaces",
+  "streak": "White",
+  "cleavage": "Only in traces",
+  "transparency": "Transparent to translucent",
+  "forms": "In lithium-rich granite pegmatites, sometimes in very large masses.",
+  "uses": "The principal ore of caesium, used in catalysts, drilling fluids and X-ray panels.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cesium.pdf",
+  "foundWith": [
+   "Quartz",
+   "Spodumene",
+   "Petalite",
+   "Lepidolite",
+   "Albite"
+  ],
+  "nameOrigin": "For Pollux, twin of Castor in myth, because it occurs with petalite, once called castorite.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Pollucite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Pollucite.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Cesium",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cesium.pdf"
+   }
+  ]
+ },
+ "bazzite": {
+  "density": [
+   2.77,
+   2.85
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous",
+  "streak": "Pale bluish white",
+  "cleavage": "Indistinct in one direction",
+  "transparency": "Semitransparent",
+  "forms": "In cavities in granite, in alpine veins and in granite pegmatite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Quartz",
+   "Albite",
+   "Muscovite",
+   "Hematite",
+   "Beryl"
+  ],
+  "nameOrigin": "For Alessandro E. Bazzi, who discovered the first material at Baveno, Italy.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/bazzite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Bazzite.shtml"
+   }
+  ]
+ },
+ "hafnon": {
+  "density": [
+   6.97,
+   6.97
+  ],
+  "densityBasis": "calculated",
+  "luster": "Vitreous to adamantine",
+  "streak": "Grayish white",
+  "cleavage": "Indistinct",
+  "transparency": "Transparent to translucent",
+  "forms": "In tantalum-bearing granite pegmatites in Mozambique, and in a weathered pegmatite in Western Australia.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Cookeite",
+   "Albite",
+   "Quartz",
+   "Cassiterite",
+   "Zircon"
+  ],
+  "nameOrigin": "For the hafnium it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/hafnon.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Hafnon.shtml"
+   }
+  ]
+ },
+ "thorite": {
+  "density": [
+   6.63,
+   7.2
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to resinous or greasy",
+  "streak": "Light orange to dark brown",
+  "cleavage": "Distinct in two directions",
+  "transparency": "Nearly opaque, transparent in thin pieces",
+  "forms": "A minor mineral of granite-like igneous rocks and their pegmatites; weathered grains also collect in sediments.",
+  "uses": "Holds thorium, used in catalysts, high-temperature ceramics and welding electrodes; most thorium comes from monazite instead.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thorium.pdf",
+  "foundWith": [
+   "Zircon",
+   "Monazite",
+   "Gadolinite",
+   "Fergusonite",
+   "Uraninite"
+  ],
+  "nameOrigin": "From its thorium, an element named after the Scandinavian god Thor.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/thorite.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026, thorium",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thorium.pdf"
+   }
+  ]
+ },
+ "nitratine": {
+  "density": [
+   2.24,
+   2.29
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy",
+  "streak": "White",
+  "cleavage": "Perfect in three directions",
+  "transparency": "Transparent",
+  "forms": "In layered deposits on dry lake beds, and in caves where seeping water carries nitrate from rocks above.",
+  "uses": "Mined in Chile for fertilizer and for making nitric acid and explosives, mainly in the past.",
+  "usesSource": "https://pubs.usgs.gov/bul/0666z/report.pdf",
+  "foundWith": [
+   "Niter",
+   "Nitrocalcite",
+   "Epsomite",
+   "Mirabilite",
+   "Halite"
+  ],
+  "nameOrigin": "From nitrogen, one of its elements.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/nitratine.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Nitratine.shtml"
+   },
+   {
+    "name": "USGS Bulletin 666-Z, nitrates",
+    "url": "https://pubs.usgs.gov/bul/0666z/report.pdf"
+   }
+  ]
+ },
+ "gallite": {
+  "density": [
+   4.2,
+   4.2
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Gray-black",
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "As tiny grains and thin layers inside other sulfides, in base-metal deposits unusually rich in gallium.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Renierite",
+   "Germanite",
+   "Bornite",
+   "Chalcocite",
+   "Sphalerite"
+  ],
+  "nameOrigin": "From its gallium content.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/gallite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Gallite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-H (gallium)",
+    "url": "https://pubs.usgs.gov/pp/1802/h/pp1802h.pdf"
+   }
+  ]
+ },
+ "germanite": {
+  "density": [
+   4.46,
+   4.59
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic, dull",
+  "streak": "Dark gray to black",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "In primary copper, lead and zinc ores, notably the dolostone-hosted hydrothermal deposit at Tsumeb, Namibia.",
+  "uses": "Formerly recovered as a minor ore of germanium at Tsumeb and Kipushi in Africa.",
+  "usesSource": "https://pubs.usgs.gov/of/2004/1218/2004-1218.pdf",
+  "foundWith": [
+   "Renierite",
+   "Pyrite",
+   "Tennantite",
+   "Enargite",
+   "Galena"
+  ],
+  "nameOrigin": "From its germanium content.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/germanite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Germanite.shtml"
+   },
+   {
+    "name": "USGS Open-File Report 2004-1218, germanium",
+    "url": "https://pubs.usgs.gov/of/2004/1218/2004-1218.pdf"
+   }
+  ]
+ },
+ "clausthalite": {
+  "density": [
+   7.8,
+   8.22
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Grayish black",
+  "cleavage": "Good in three directions",
+  "transparency": "Opaque",
+  "forms": "In low-sulfur hydrothermal veins with other selenides, and in some mercury deposits.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Tiemannite",
+   "Klockmannite",
+   "Berzelianite",
+   "Umangite",
+   "Gold"
+  ],
+  "nameOrigin": "After Clausthal, Germany, where it was found.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/clausthalite.pdf"
+   }
+  ]
+ },
+ "bromargyrite": {
+  "density": [
+   6.474,
+   6.474
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous to adamantine, waxy",
+  "streak": "White to yellowish white",
+  "cleavage": "None",
+  "transparency": "Transparent to translucent",
+  "forms": "A rare secondary mineral where silver deposits oxidize near the surface, mostly in dry regions.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Silver",
+   "Iodargyrite",
+   "Smithsonite",
+   "Iron and manganese oxides"
+  ],
+  "nameOrigin": "From bromine and argyros, the Greek word for silver.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/bromargyrite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Bromargyrite.shtml"
+   }
+  ]
+ },
+ "rubicline": {
+  "density": [
+   2.81,
+   2.81
+  ],
+  "densityBasis": "calculated",
+  "luster": "Glassy",
+  "streak": "White",
+  "cleavage": "Perfect in one direction, good in another (inferred from microcline)",
+  "transparency": "Transparent",
+  "forms": "As grains up to 0.05 mm in rubidium-rich microcline veins cutting pollucite, in the core of a rare-element granitic pegmatite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Rubidian microcline",
+   "Albite",
+   "Muscovite",
+   "Quartz",
+   "Pollucite"
+  ],
+  "nameOrigin": "Marks it as the rubidium counterpart of microcline.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Rubicline.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Rubicline.shtml"
+   }
+  ]
+ },
+ "rutheniridosmine": {
+  "density": [
+   22.16,
+   22.16
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": "Gray",
+  "cleavage": "Perfect (direction not given)",
+  "transparency": "Opaque",
+  "forms": "As grains in placer sands, usually washed out of ultramafic rocks, and as inclusions in platinum-iron alloys.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Other osmium-iridium-ruthenium alloys",
+   "Sperrylite",
+   "Hollingworthite",
+   "Laurite",
+   "Chromite"
+  ],
+  "nameOrigin": "From ruthenium, iridium and osmium, its three main metals.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/rutheniridosmine.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Rutheniridosmine.shtml"
+   }
+  ]
+ },
+ "greenockite": {
+  "density": [
+   4.82,
+   4.82
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine to resinous",
+  "streak": "Yellow-orange to brick-red",
+  "cleavage": "Distinct on pyramid faces, imperfect across the base",
+  "transparency": "Nearly opaque to translucent",
+  "forms": "Mostly as earthy coatings on sphalerite; rarely as crystals in cavities in mafic igneous rocks or high-temperature veins.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Sphalerite",
+   "Smithsonite",
+   "Prehnite",
+   "Cassiterite",
+   "Chalcopyrite"
+  ],
+  "nameOrigin": "After Charles Murray Cathcart (1783 to 1859), Lord Greenock.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/greenockite.pdf"
+   }
+  ]
+ },
+ "roquesite": {
+  "density": [
+   4.78,
+   4.78
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": null,
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "As tiny inclusions in copper sulfides, in high-temperature tin and tungsten veins, skarns and massive chalcopyrite ore.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Chalcopyrite",
+   "Bornite",
+   "Sphalerite",
+   "Cassiterite",
+   "Tetrahedrite"
+  ],
+  "nameOrigin": "After Maurice Roques, a French geologist at Clermont-Ferrand.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/roquesite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Roquesite.shtml"
+   }
+  ]
+ },
+ "iodargyrite": {
+  "density": [
+   5.69,
+   5.69
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous to adamantine, pearly on cleavage",
+  "streak": "Shining yellow",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Transparent",
+  "forms": "A secondary mineral in the oxidized upper parts of silver-bearing deposits.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Silver",
+   "Acanthite",
+   "Chlorargyrite",
+   "Bromargyrite",
+   "Cerussite"
+  ],
+  "nameOrigin": "From iodine and argyros, the Greek word for silver.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/iodargyrite.pdf"
+   }
+  ]
+ },
+ "tantalite": {
+  "density": [
+   6.65,
+   7.95
+  ],
+  "densityBasis": "measured",
+  "luster": "Submetallic to glassy",
+  "streak": "Black",
+  "cleavage": "Distinct in one direction, weaker in a second",
+  "transparency": "Opaque, translucent on thin edges",
+  "forms": "In granite pegmatites, as an accessory or main mineral, often intergrown with tapiolite-(Fe).",
+  "uses": "Tantalite is the main tantalum ore; tantalum goes largely into electronic capacitors.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf",
+  "foundWith": [
+   "Tapiolite-(Fe)"
+  ],
+  "nameOrigin": "After Tantalus of Greek myth, because it was hard to dissolve; Fe marks iron as dominant.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Tantalite-Fe.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-M (niobium and tantalum)",
+    "url": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf"
+   }
+  ]
+ },
+ "rheniite": {
+  "density": [
+   7.598,
+   7.598
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": "Gray-black",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Semitransparent",
+  "forms": "Deposited from gas in high-temperature volcanic fumaroles, and in porphyry-type copper and molybdenum mineralization.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Molybdenite",
+   "Pyrite",
+   "Quartz",
+   "Magnetite",
+   "Wurtzite"
+  ],
+  "nameOrigin": "From its rhenium content.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Rheniite.pdf"
+   }
+  ]
+ },
+ "lorandite": {
+  "density": [
+   5.53,
+   5.53
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic to adamantine",
+  "streak": "Cherry-red",
+  "cleavage": "Excellent in one direction, very good and good in two others",
+  "transparency": "Translucent to transparent",
+  "forms": "In hydrothermal deposits, typically at fairly low temperatures.",
+  "uses": "Studied as a natural detector of solar neutrinos, using the lead-205 that builds up in it.",
+  "usesSource": "https://www.osti.gov/biblio/1483570",
+  "foundWith": [
+   "Stibnite",
+   "Realgar",
+   "Orpiment",
+   "Cinnabar",
+   "Pyrite"
+  ],
+  "nameOrigin": "After Lorand Eötvös (1848 to 1919), a physicist in Budapest.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/lorandite.pdf"
+   },
+   {
+    "name": "OSTI, lorandite as a solar neutrino detector",
+    "url": "https://www.osti.gov/biblio/1483570"
+   }
+  ]
+ },
+ "calaverite": {
+  "density": [
+   9.1,
+   9.4
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Greenish to yellowish gray",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Usually in low-temperature hydrothermal veins, sometimes in medium- and high-temperature deposits.",
+  "uses": "Gold ore: telluride minerals make up economically important gold ores in places such as Cripple Creek, Colorado.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/r/pp1802r.pdf",
+  "foundWith": [
+   "Altaite",
+   "Coloradoite",
+   "Krennerite",
+   "Pyrite",
+   "Tetrahedrite"
+  ],
+  "nameOrigin": "After Calaveras County, California, where it occurs.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/calaverite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Calaverite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-R (tellurium)",
+    "url": "https://pubs.usgs.gov/pp/1802/r/pp1802r.pdf"
+   }
+  ]
+ },
+ "xenotime": {
+  "density": [
+   4.4,
+   5.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Glassy to resinous",
+  "streak": "White",
+  "cleavage": "Good in two directions",
+  "transparency": "Translucent to opaque",
+  "forms": "In granitic to alkalic rocks, especially their pegmatites; also in gneiss and Alpine veins, and in placers.",
+  "uses": "Recovered from Malaysian tin-mine tailings as a source of rare earths.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf",
+  "foundWith": [
+   "Zircon",
+   "Monazite",
+   "Rutile",
+   "Anatase",
+   "Hematite"
+  ],
+  "nameOrigin": "From Greek for vain and honor, because its yttrium was mistaken for a new element.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/xenotime-Y.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Xenotime-(Y).shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-O (rare-earth elements)",
+    "url": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf"
+   }
+  ]
+ },
+ "vanadinite": {
+  "density": [
+   6.88,
+   6.88
+  ],
+  "densityBasis": "measured",
+  "luster": "Nearly resinous to nearly adamantine",
+  "streak": "White to pale red or pale yellow",
+  "cleavage": "None",
+  "transparency": "Partly transparent to opaque",
+  "forms": "Where lead deposits oxidize, using vanadium leached from silicates in the surrounding rock.",
+  "uses": "A main vanadium source in vanadate deposits; most vanadium goes into steel.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/u/pp1802u.pdf",
+  "foundWith": [
+   "Mimetite",
+   "Pyromorphite",
+   "Descloizite",
+   "Wulfenite",
+   "Cerussite"
+  ],
+  "nameOrigin": "From its vanadium content.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/vanadinite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Vanadinite.shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-U (vanadium)",
+    "url": "https://pubs.usgs.gov/pp/1802/u/pp1802u.pdf"
+   }
+  ]
+ },
+ "hollingworthite": {
+  "density": [
+   7.86,
+   7.86
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": null,
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "As grains up to 0.04 mm in platinum deposits in dunite pipes, layered intrusions and chromite rock, and in copper-nickel ores.",
+  "uses": "Regarded as an economically important platinum-group mineral.",
+  "usesSource": "https://www.handbookofmineralogy.org/pdfs/hollingworthite.pdf",
+  "foundWith": [
+   "Sperrylite",
+   "Irarsite",
+   "Chalcopyrite",
+   "Cobaltite",
+   "Pyrrhotite"
+  ],
+  "nameOrigin": "After Sidney Ewart Hollingworth (1899 to 1966), a geologist at University College, London.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/hollingworthite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Hollingworthite.shtml"
+   }
+  ]
+ },
+ "monazite-la": {
+  "density": [
+   5.17,
+   5.27
+  ],
+  "densityBasis": "measured",
+  "luster": "Resinous, waxy, glassy to adamantine",
+  "streak": "Grayish white",
+  "cleavage": "Distinct in one direction, poor in another",
+  "transparency": "Translucent",
+  "forms": "In fissure veins, granite and gneiss.",
+  "uses": "Monazite in general is recovered from heavy-mineral sands as a source of rare earths.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf",
+  "foundWith": [],
+  "nameOrigin": "The monazite group member with lanthanum dominant.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/monazite-La.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Monazite-(La).shtml"
+   },
+   {
+    "name": "USGS Professional Paper 1802-O (rare-earth elements)",
+    "url": "https://pubs.usgs.gov/pp/1802/o/pp1802o.pdf"
+   }
+  ]
+ },
+ "monazite-nd": {
+  "density": [
+   5.43,
+   5.43
+  ],
+  "densityBasis": "calculated",
+  "luster": "Adamantine to resinous",
+  "streak": "Grayish white",
+  "cleavage": "Distinct in one direction, poor in another",
+  "transparency": "Translucent",
+  "forms": "As tiny crystals in fissures in light-colored veins through gneiss; also in bauxite and marine cherts.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Rutile",
+   "Xenotime",
+   "Gadolinite",
+   "Bastnäsite",
+   "Allanite"
+  ],
+  "nameOrigin": "The monazite group member with neodymium dominant.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/monazite-Nd.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Monazite-(Nd).shtml"
+   }
+  ]
+ },
+ "monazite-sm": {
+  "density": [
+   5.478,
+   5.478
+  ],
+  "densityBasis": "calculated",
+  "luster": "Glassy to greasy",
+  "streak": "White",
+  "cleavage": "Good in one direction",
+  "transparency": "Transparent to translucent",
+  "forms": "As crystals up to 0.4 mm in the inner part of a lithium-rich granitic pegmatite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Quartz",
+   "Albite",
+   "Lithian muscovite",
+   "Manganocolumbite"
+  ],
+  "nameOrigin": "The samarium-dominant counterpart of the other monazites.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Monazite-Sm.pdf"
+   }
+  ]
+ },
+ "xenotime-yb": {
+  "density": [
+   5.85,
+   5.85
+  ],
+  "densityBasis": "calculated",
+  "luster": "Glassy",
+  "streak": "White",
+  "cleavage": "None",
+  "transparency": "Transparent",
+  "forms": "As grains about 0.02 mm across in sugary albite within a rare-element granitic pegmatite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Ferrian muscovite",
+   "Ferrocolumbite",
+   "Albite",
+   "Microcline",
+   "Quartz"
+  ],
+  "nameOrigin": "Xenotime comes from Greek for vain and honor; Yb marks ytterbium as dominant.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Xenotime-Yb.pdf"
+   }
+  ]
+ },
+ "pyrolusite": {
+  "density": [
+   5.06,
+   5.06
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Black to bluish black",
+  "cleavage": "Perfect in two directions",
+  "transparency": "Opaque",
+  "forms": "In strongly oxidizing settings: hydrothermal deposits, bogs, lakes and shallow seas; often forms as manganite alters.",
+  "uses": "Manganese ore feeds alloy and steelmaking, dry cell batteries, fertilizers, animal feed and brick coloring.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+  "foundWith": [
+   "Manganite",
+   "Hollandite",
+   "Hausmannite",
+   "Braunite",
+   "Goethite"
+  ],
+  "nameOrigin": "From Greek for fire and to wash, because it removes color from glass.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/pyrolusite.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-L (manganese)",
+    "url": "https://pubs.usgs.gov/pp/1802/l/pp1802l.pdf"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026, manganese",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf"
+   }
+  ]
+ },
+ "calomel": {
+  "density": [
+   7.15,
+   7.15
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine",
+  "streak": "Pale yellowish white",
+  "cleavage": "Good in two directions, imperfect in others",
+  "transparency": "Transparent to translucent",
+  "forms": "A secondary mineral formed when other mercury minerals alter.",
+  "uses": "The compound served as a laxative and fungicide, and is used in electrodes for pH meters.",
+  "usesSource": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/mercurous-chloride",
+  "foundWith": [
+   "Mercury",
+   "Cinnabar",
+   "Eglestonite",
+   "Terlinguaite",
+   "Montroydite"
+  ],
+  "nameOrigin": "Uncertain; possibly from Greek for beautiful and honey, or beautiful and black.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/calomel.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Calomel.shtml"
+   },
+   {
+    "name": "Encyclopedia.com, mercurous chloride",
+    "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/mercurous-chloride"
+   }
+  ]
+ },
+ "crocoite": {
+  "density": [
+   6.0,
+   6.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine",
+  "streak": "Yellow-orange",
+  "cleavage": "Distinct in two directions, indistinct in two others",
+  "transparency": "Transparent to translucent",
+  "forms": "Where lead deposits oxidize near chromium-bearing rocks; some may have grown after mining began.",
+  "uses": "Once used as a paint pigment, having the same composition as chrome yellow.",
+  "usesSource": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crocoite",
+  "foundWith": [
+   "Pyromorphite",
+   "Vauquelinite",
+   "Wulfenite",
+   "Cerussite",
+   "Dundasite"
+  ],
+  "nameOrigin": "From the Greek for saffron, for its red-orange color.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/crocoite.pdf"
+   },
+   {
+    "name": "Encyclopaedia Britannica 1911, crocoite",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crocoite"
+   }
+  ]
+ },
+ "stannite": {
+  "density": [
+   4.3,
+   4.5
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Blackish",
+  "cleavage": "Indistinct",
+  "transparency": "Opaque",
+  "forms": "Grows from hot water in tin-bearing veins.",
+  "uses": "A minor ore of tin.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/s/pp1802s.pdf",
+  "foundWith": [
+   "Chalcopyrite",
+   "Sphalerite",
+   "Tetrahedrite",
+   "Arsenopyrite",
+   "Cassiterite"
+  ],
+  "nameOrigin": "From the Latin stannum, tin.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/stannite.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-S",
+    "url": "https://pubs.usgs.gov/pp/1802/s/pp1802s.pdf"
+   }
+  ]
+ },
+ "witherite": {
+  "density": [
+   4.22,
+   4.31
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous, resinous on fractures",
+  "streak": "White",
+  "cleavage": "Distinct in one direction, poor in others",
+  "transparency": "Transparent to translucent",
+  "forms": "Low-temperature hydrothermal veins, usually by alteration of barite. Some may form in oxygen-poor sediments.",
+  "uses": "A minor source of barium. Also used as a rodenticide.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/d/pp1802d.pdf",
+  "foundWith": [
+   "Barite",
+   "Fluorite",
+   "Calcite",
+   "Galena"
+  ],
+  "nameOrigin": "For William Withering, the English physician and mineralogist who first noted it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/witherite.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-D",
+    "url": "https://pubs.usgs.gov/pp/1802/d/pp1802d.pdf"
+   }
+  ]
+ },
+ "baddeleyite": {
+  "density": [
+   5.4,
+   6.02
+  ],
+  "densityBasis": "measured",
+  "luster": "Greasy to vitreous, nearly submetallic when black",
+  "streak": "White to brownish white",
+  "cleavage": "Nearly perfect in one direction, less perfect in others",
+  "transparency": "Transparent, but dark crystals only in thin fragments",
+  "forms": "A minor mineral of carbonatites, kimberlites, syenites and gabbros. Also in gem gravels, lunar basalt and meteorites.",
+  "uses": "Alumina-zirconia abrasives, ceramic colors and refractories. A minor ore of zirconium.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/v/pp1802v.pdf",
+  "foundWith": [
+   "Ilmenite",
+   "Zirkelite",
+   "Apatite",
+   "Magnetite",
+   "Perovskite"
+  ],
+  "nameOrigin": "For Joseph Baddeley, who first drew attention to the material from Sri Lanka.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/baddeleyite.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-V",
+    "url": "https://pubs.usgs.gov/pp/1802/v/pp1802v.pdf"
+   }
+  ]
+ },
+ "danburite": {
+  "density": [
+   2.93,
+   3.02
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to greasy",
+  "streak": "White",
+  "cleavage": "Indistinct in one direction",
+  "transparency": "Transparent to translucent",
+  "forms": "Granite and metamorphosed carbonate rocks altered by hot water. Also in evaporites.",
+  "uses": "Occasionally cut as a gemstone.",
+  "usesSource": "https://www.minerals.net/mineral/danburite",
+  "foundWith": [
+   "Titanite",
+   "Axinite",
+   "Tourmaline",
+   "Quartz",
+   "Datolite"
+  ],
+  "nameOrigin": "For Danbury, Connecticut, where it was found.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/danburite.pdf"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/danburite"
+   }
+  ]
+ },
+ "strontianite": {
+  "density": [
+   3.76,
+   3.76
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous, resinous on breaks",
+  "streak": "White",
+  "cleavage": "Nearly perfect in two directions",
+  "transparency": "Transparent to translucent",
+  "forms": "Low-temperature veins in limestone, marl and chalk. Also in geodes and concretions, and common in carbonatites.",
+  "uses": "An ore of strontium, used in fireworks and sugar refining.",
+  "usesSource": "https://www.minerals.net/mineral/strontianite",
+  "foundWith": [
+   "Barite",
+   "Calcite",
+   "Celestine",
+   "Harmotome",
+   "Sulfur"
+  ],
+  "nameOrigin": "For Strontian, Scotland, source of the first specimens.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/strontianite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Strontianite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/strontianite"
+   }
+  ]
+ },
+ "torbernite": {
+  "density": [
+   3.22,
+   3.22
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to waxy, pearly on cleavage faces",
+  "streak": "Pale green",
+  "cleavage": "Perfect in one direction, micaceous",
+  "transparency": "Transparent to translucent",
+  "forms": "A secondary mineral in the oxidized zone of some uranium-bearing copper deposits.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Metatorbernite",
+   "Autunite",
+   "Zeunerite",
+   "Uraninite"
+  ],
+  "nameOrigin": "For Torbern Olof Bergmann, Swedish chemist and mineralogist.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/Torbernite.pdf"
+   }
+  ]
+ },
+ "tetrahedrite": {
+  "density": [
+   4.99,
+   5.41
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": "Black to brown",
+  "cleavage": "None",
+  "transparency": "Opaque, except in very thin fragments",
+  "forms": "Hydrothermal veins and contact metamorphic deposits of low to medium temperature. Density runs from copper-rich to silver-rich members.",
+  "uses": "An ore of copper.",
+  "usesSource": "https://www.minerals.net/mineral/tetrahedrite",
+  "foundWith": [
+   "Chalcopyrite",
+   "Galena",
+   "Sphalerite",
+   "Pyrite",
+   "Quartz"
+  ],
+  "nameOrigin": "For its tetrahedral crystals.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/tetrahedrite.pdf"
+   },
+   {
+    "name": "Handbook of Mineralogy: Freibergite",
+    "url": "https://www.handbookofmineralogy.org/pdfs/freibergite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Tetrahedrite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/tetrahedrite"
+   }
+  ]
+ },
+ "platinum": {
+  "density": [
+   14,
+   19
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Grayish white",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Mostly in placers and in mafic and ultramafic rocks. Rarely in quartz veins or contact metamorphic deposits.",
+  "uses": "Catalytic converters, chemical and refining catalysts, jewelry, electronics, medical devices and laboratory equipment.",
+  "usesSource": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+  "foundWith": [
+   "Platinum-iron alloys",
+   "Chalcopyrite",
+   "Chromite",
+   "Magnetite"
+  ],
+  "nameOrigin": "From the Spanish platina, a diminutive of plata, silver.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/platinum.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Platinum.shtml"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026: Platinum-Group Metals",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+   }
+  ]
+ },
+ "stibiopalladinite": {
+  "density": [
+   10.8,
+   10.8
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": "Black",
+  "cleavage": "Indistinct",
+  "transparency": "Opaque",
+  "forms": "An uncommon part of platinum deposits, as tiny tabular crystals.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Braggite",
+   "Cooperite",
+   "Sperrylite",
+   "Chromite",
+   "Pentlandite"
+  ],
+  "nameOrigin": "For its composition: antimony (stibium) and palladium.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/stibiopalladinite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Stibiopalladinite.shtml"
+   }
+  ]
+ },
+ "cobaltite": {
+  "density": [
+   6.33,
+   6.33
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Grayish black",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Opaque",
+  "forms": "High-temperature hydrothermal deposits, scattered through the rock, and veins in contact metamorphosed rocks.",
+  "uses": "An ore of cobalt.",
+  "usesSource": "https://www.minerals.net/mineral/cobaltite",
+  "foundWith": [
+   "Magnetite",
+   "Sphalerite",
+   "Chalcopyrite",
+   "Skutterudite",
+   "Allanite"
+  ],
+  "nameOrigin": "For the cobalt it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/cobaltite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Cobaltite.shtml"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/cobaltite"
+   }
+  ]
+ },
+ "thortveitite": {
+  "density": [
+   3.27,
+   3.58
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to subadamantine",
+  "streak": "Gray",
+  "cleavage": "Prismatic",
+  "transparency": "Semitransparent",
+  "forms": "Granite pegmatite dikes.",
+  "uses": "A source from which scandium can be recovered.",
+  "usesSource": "https://periodic-table.rsc.org/element/21/scandium",
+  "foundWith": [
+   "Euxenite",
+   "Monazite",
+   "Beryl",
+   "Biotite",
+   "Magnetite"
+  ],
+  "nameOrigin": "For Olaus Thortveit, the Norwegian who discovered it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/thortveitite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Thortveitite.shtml"
+   },
+   {
+    "name": "Royal Society of Chemistry: Scandium",
+    "url": "https://periodic-table.rsc.org/element/21/scandium"
+   }
+  ]
+ },
+ "thorianite": {
+  "density": [
+   9.7,
+   9.8
+  ],
+  "densityBasis": "measured",
+  "luster": "Submetallic when fresh, resinous or hornlike when altered",
+  "streak": "Gray to greenish gray",
+  "cleavage": "Poor, in three directions",
+  "transparency": "Opaque, transparent in very thin fragments",
+  "forms": "Granite pegmatites, more rarely carbonatites or serpentinites. Often collects in heavy mineral sands.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Thorite",
+   "Zircon",
+   "Ilmenite",
+   "Cassiterite",
+   "Allanite"
+  ],
+  "nameOrigin": "For the thorium it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/thorianite.pdf"
+   }
+  ]
+ },
+ "niter": {
+  "density": [
+   2.109,
+   2.109
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous",
+  "streak": "White",
+  "cleavage": "Nearly perfect in two directions, good in another",
+  "transparency": "Transparent",
+  "forms": "Caves, where bacteria break down guano or plant matter. Also crusts on soils and cliffs in dry regions.",
+  "uses": "Fertilizer, and historically gunpowder.",
+  "usesSource": "https://www.minerals.net/mineral/niter",
+  "foundWith": [
+   "Nitratine",
+   "Nitrocalcite",
+   "Epsomite",
+   "Gypsum",
+   "Calcite"
+  ],
+  "nameOrigin": "An ancient name, kept to tell potassium nitrate from sodium nitrate.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/niter.pdf"
+   },
+   {
+    "name": "Minerals.net",
+    "url": "https://www.minerals.net/mineral/niter"
+   }
+  ]
+ },
+ "argyrodite": {
+  "density": [
+   6.29,
+   6.29
+  ],
+  "densityBasis": "measured",
+  "luster": "Strong metallic",
+  "streak": "Gray-black",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Low-temperature deposits of several metals with silver sulfosalts, and high-temperature tin-silver deposits.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Canfieldite",
+   "Stephanite",
+   "Acanthite",
+   "Pyrargyrite",
+   "Polybasite"
+  ],
+  "nameOrigin": "From the Greek for silver-containing.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/argyrodite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Argyrodite.shtml"
+   }
+  ]
+ },
+ "tiemannite": {
+  "density": [
+   8.19,
+   8.47
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Nearly black",
+  "cleavage": "None",
+  "transparency": "Opaque",
+  "forms": "Hydrothermal veins, with other selenides and calcite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Clausthalite",
+   "Eucairite",
+   "Naumannite",
+   "Umangite",
+   "Metacinnabar"
+  ],
+  "nameOrigin": "For the German Tiemann who discovered it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/tiemannite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Tiemannite.shtml"
+   }
+  ]
+ },
+ "laurite": {
+  "density": [
+   6.43,
+   6.43
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": "Dark gray",
+  "cleavage": "Perfect in four directions",
+  "transparency": "Opaque",
+  "forms": "Ultramafic complexes and placer deposits.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Cooperite",
+   "Braggite",
+   "Sperrylite",
+   "Chromite"
+  ],
+  "nameOrigin": "For Laura R. Joy, wife of the American chemist Charles A. Joy.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/laurite.pdf"
+   }
+  ]
+ },
+ "erlichmanite": {
+  "density": [
+   8.28,
+   8.28
+  ],
+  "densityBasis": "measured",
+  "luster": "Metallic",
+  "streak": null,
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "Mostly in platinum placers, probably shed from chromite-rich ultramafic rocks.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Platinum-iron alloys",
+   "Osmium",
+   "Laurite",
+   "Hollingworthite",
+   "Irarsite"
+  ],
+  "nameOrigin": "For Jozef Erlichman, American electron probe analyst.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/erlichmanite.pdf"
+   }
+  ]
+ },
+ "irarsite": {
+  "density": [
+   11.92,
+   11.92
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": null,
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "Inclusions in chromite in ultramafic rock, and rims around platinum-group alloys.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Hollingworthite",
+   "Sperrylite",
+   "Laurite",
+   "Chromite",
+   "Pentlandite"
+  ],
+  "nameOrigin": "For its composition: iridium and arsenic.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/irarsite.pdf"
+   }
+  ]
+ },
+ "otavite": {
+  "density": [
+   4.96,
+   4.96
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to adamantine",
+  "streak": "White",
+  "cleavage": "Perfect in three directions",
+  "transparency": "Semitransparent",
+  "forms": "A rare secondary mineral in the oxidized zone of hydrothermal base-metal deposits. Density was measured on synthetic material.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Smithsonite",
+   "Cerussite",
+   "Hydrozincite",
+   "Hemimorphite",
+   "Malachite"
+  ],
+  "nameOrigin": "For the Otavi district, Namibia, which includes Tsumeb, where it was discovered.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/otavite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Otavite.shtml"
+   }
+  ]
+ },
+ "marshite": {
+  "density": [
+   5.59,
+   5.68
+  ],
+  "densityBasis": "measured",
+  "luster": "Adamantine",
+  "streak": "Bright to pale yellow",
+  "cleavage": "Perfect in six directions",
+  "transparency": "Transparent",
+  "forms": "Oxidized zones of lead-zinc-silver and porphyry copper deposits. Also in glacial till over a copper anomaly.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Copper",
+   "Cuprite",
+   "Cerussite",
+   "Malachite",
+   "Atacamite"
+  ],
+  "nameOrigin": "For Charles W. Marsh, who first noted it at Broken Hill, Australia.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/marshite.pdf"
+   }
+  ]
+ },
+ "descloizite": {
+  "density": [
+   6.2,
+   6.2
+  ],
+  "densityBasis": "measured",
+  "luster": "Greasy",
+  "streak": "Orange to brownish red",
+  "cleavage": "None",
+  "transparency": "Transparent to nearly opaque",
+  "forms": "A secondary mineral in the oxidized zone of base-metal deposits that contain vanadium.",
+  "uses": "Rarely, an ore of vanadium.",
+  "usesSource": "https://www.handbookofmineralogy.org/pdfs/descloizite.pdf",
+  "foundWith": [
+   "Mottramite",
+   "Vanadinite",
+   "Pyromorphite",
+   "Mimetite",
+   "Wulfenite"
+  ],
+  "nameOrigin": "For Alfred Des Cloizeaux, the French mineralogist who first described it.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/descloizite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Descloizite.shtml"
+   }
+  ]
+ },
+ "indite": {
+  "density": [
+   4.588,
+   4.588
+  ],
+  "densityBasis": "calculated",
+  "luster": "Metallic",
+  "streak": "Black",
+  "cleavage": null,
+  "transparency": "Opaque",
+  "forms": "Forms from hot water, replacing rounded masses of cassiterite.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Cassiterite",
+   "Dzhalindite"
+  ],
+  "nameOrigin": "For the indium it contains.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/indite.pdf"
+   },
+   {
+    "name": "Webmineral",
+    "url": "https://webmineral.com/data/Indite.shtml"
+   }
+  ]
+ },
+ "sohngeite": {
+  "density": [
+   3.84,
+   3.84
+  ],
+  "densityBasis": "measured",
+  "luster": null,
+  "streak": null,
+  "cleavage": null,
+  "transparency": "Semitransparent",
+  "forms": "Alteration of gallite-bearing germanite in the oxidized zone of a dolostone-hosted ore deposit at Tsumeb, Namibia.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Germanite",
+   "Gallite"
+  ],
+  "nameOrigin": "For A.P.G. Söhnge, former chief geologist of the Tsumeb Corporation, Namibia.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/sohngeite.pdf"
+   }
+  ]
+ },
+ "carlinite": {
+  "density": [
+   8.1,
+   8.1
+  ],
+  "densityBasis": "measured",
+  "luster": "Bright metallic",
+  "streak": "Dark gray to black",
+  "cleavage": "Perfect in one direction",
+  "transparency": "Opaque",
+  "forms": "Small grains in broken, carbon-rich limestone, left by shallow hydrothermal activity.",
+  "uses": null,
+  "usesSource": null,
+  "foundWith": [
+   "Gold",
+   "Arsenic",
+   "Antimony",
+   "Avicennite",
+   "Quartz"
+  ],
+  "nameOrigin": "For the Carlin gold deposit, Nevada, where it was discovered.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/carlinite.pdf"
+   }
+  ]
+ },
+ "pyrochlore": {
+  "density": [
+   4.45,
+   4.9
+  ],
+  "densityBasis": "measured",
+  "luster": "Vitreous to resinous",
+  "streak": "Brown",
+  "cleavage": "Octahedral, may be a parting",
+  "transparency": "Translucent to opaque",
+  "forms": "Alkaline and granite pegmatites, greisens and especially carbonatites. The density range reaches up to uranium-bearing material.",
+  "uses": "The main ore of niobium, used mostly in steel.",
+  "usesSource": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf",
+  "foundWith": [
+   "Zircon",
+   "Aegirine",
+   "Apatite",
+   "Perovskite",
+   "Columbite"
+  ],
+  "nameOrigin": "From the Greek for fire and green, because it usually turns green when heated strongly.",
+  "sources": [
+   {
+    "name": "Handbook of Mineralogy",
+    "url": "https://www.handbookofmineralogy.org/pdfs/pyrochlore.pdf"
+   },
+   {
+    "name": "USGS Professional Paper 1802-M",
+    "url": "https://pubs.usgs.gov/pp/1802/m/pp1802m.pdf"
+   }
+  ]
+ }
+}
