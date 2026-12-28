@@ -216,3 +216,53 @@ test("hardness filter lists a mineral under each band its Mohs range reaches", a
   await expect(card("Anglesite")).toHaveCount(1);
   await expect(card("Cerussite")).toHaveCount(0);
 });
+
+test("element labels count variable listings as well as required ones", async ({ page }) => {
+  await page.goto("/periodic/");
+  await expect(elementCell(page, "Lanthanum", "La")).toHaveAttribute(
+    "aria-label",
+    "Lanthanum, La, atomic number 57, a variable occupant in 2 minerals",
+  );
+  await expect(elementCell(page, "Iron", "Fe")).toHaveAttribute(
+    "aria-label",
+    "Iron, Fe, atomic number 26, 13 matching minerals, a variable occupant in 4 more",
+  );
+  await elementCell(page, "Iron", "Fe").click();
+  await expect(page.locator(".detail-heading b")).toHaveText("17");
+});
+
+test("focusing a mineral card previews it without marking it selected or losing focus", async ({ page }) => {
+  await page.goto("/periodic/?element=W&family=oxysalt");
+  const select = page.getByRole("button", { name: "Select Wolframite series", exact: true });
+  await select.focus();
+  await expect(select).toHaveAttribute("aria-pressed", "false");
+  const source = page.locator(".mineral-card.active").getByRole("link", { name: "Source", exact: true });
+  await expect(source).toBeVisible();
+  await page.keyboard.press("Tab");
+  await expect(source).toBeFocused();
+  await expect(select).toHaveAttribute("aria-pressed", "false");
+  expect(queryValue(page, "mineral")).toBeNull();
+  await page.keyboard.press("Tab");
+  await expect(source).toHaveCount(0);
+});
+
+test("comparison names the active slot, the hidden shared records, and the filters in force", async ({ page }) => {
+  await page.goto("/periodic/");
+  await page.getByRole("button", { name: "Compare" }).click();
+  const slots = page.locator(".compare-element");
+  await expect(slots.nth(0)).toHaveAttribute("aria-pressed", "false");
+  await expect(slots.nth(1)).toHaveAttribute("aria-pressed", "true");
+  await slots.nth(0).click();
+  await expect(slots.nth(0)).toHaveAttribute("aria-pressed", "true");
+  await expect(slots.nth(1)).toHaveAttribute("aria-pressed", "false");
+
+  const shared = page.locator(".shared-minerals");
+  await expect(page.locator(".compare-junction span")).toHaveText("23");
+  await expect(shared.locator("button")).toHaveCount(5);
+  await expect(shared).toContainText("first 5 of 23");
+
+  await page.getByRole("button", { name: "Filters" }).click();
+  await page.getByLabel("Crystal system").selectOption("triclinic");
+  await page.getByLabel("Typical color").selectOption("blue");
+  await expect(shared.locator("em")).toHaveText("No shared mineral in the current filters");
+});

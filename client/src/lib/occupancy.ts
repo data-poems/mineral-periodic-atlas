@@ -53,3 +53,12 @@ export function connectionSymbols(
   }
   return bySymbol;
 }
+
+/** Spoken count for a periodic-table cell: required listings, then variable ones. */
+export function mineralCountLabel(required: number, variable: number): string {
+  const plural = (count: number) => `${count} mineral${count === 1 ? "" : "s"}`;
+  const matching = `${required} matching mineral${required === 1 ? "" : "s"}`;
+  if (!variable) return matching;
+  if (!required) return `a variable occupant in ${plural(variable)}`;
+  return `${matching}, a variable occupant in ${variable} more`;
+}
