@@ -50,6 +50,17 @@ describe("reviewed property and source corrections", () => {
     });
   });
 
+  it("maps pyrite at Navajún (41°57′50″N 2°05′55″W)", () => {
+    const { lat, lng } = byId("pyrite").coordinates!;
+    expect(lat).toBeCloseTo(41.964, 2);
+    expect(lng).toBeCloseTo(-2.099, 2);
+  });
+
+  it("calls beryl and corundum species, not families", () => {
+    expect(byId("beryl").note).toContain("species");
+    expect(byId("corundum").note).toContain("species");
+  });
+
   it("has no source link to the retired RRUFF specimen addresses", () => {
     expect(minerals.filter((mineral) => mineral.sourceUrl?.includes("rruff.info")).map((mineral) => mineral.id)).toEqual([]);
   });

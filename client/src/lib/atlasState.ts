@@ -36,8 +36,9 @@ export function parseAtlasQuery(search: string, valid: AtlasValidity): AtlasQuer
   const compareRaw = params.get("compare");
   let compare: [string, string] | null = null;
   if (compareRaw && compareRaw !== "1") {
-    const [left, right] = compareRaw.split(/[-,]/);
-    if (left && right && valid.elements.has(left) && valid.elements.has(right)) {
+    const parts = compareRaw.split(/[-,]/);
+    const [left, right] = parts;
+    if (parts.length === 2 && left !== right && valid.elements.has(left) && valid.elements.has(right)) {
       compare = [left, right];
     }
   } else if (compareRaw === "1") {

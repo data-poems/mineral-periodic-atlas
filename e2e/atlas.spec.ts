@@ -266,3 +266,69 @@ test("comparison names the active slot, the hidden shared records, and the filte
   await page.getByLabel("Typical color").selectOption("blue");
   await expect(shared.locator("em")).toHaveText("No shared mineral in the current filters");
 });
+
+test("a link to a mineral the element does not list opens without that mineral", async ({ page }) => {
+  await page.goto("/periodic/?element=Fe&mineral=quartz");
+  await expect(page.locator(".detail-heading b")).toHaveText("17");
+  await expect.poll(() => queryValue(page, "mineral")).toBeNull();
+  await expect(page.locator(".locality-row.active")).toHaveCount(0);
+
+  await page.goto("/periodic/?element=Fe&mineral=pyrite&family=oxide");
+  await expect.poll(() => queryValue(page, "mineral")).toBeNull();
+  expect(queryValue(page, "family")).toBe("oxide");
+
+  await page.goto("/periodic/?element=Fe&mineral=pyrite");
+  await expect(page.locator(".mineral-card.active")).toContainText("Pyrite");
+  expect(queryValue(page, "mineral")).toBe("pyrite");
+});
+
+test("comparison never holds the same element twice", async ({ page }) => {
+  await page.goto("/periodic/?compare=Si-Si");
+  await expect(page.locator(".compare-workspace")).toHaveCount(0);
+  await expect.poll(() => queryValue(page, "compare")).toBeNull();
+
+  await page.goto("/periodic/?compare=Fe-S");
+  await elementCell(page, "Iron", "Fe").click();
+  await expect.poll(() => queryValue(page, "compare")).toBe("S-Fe");
+});
+
+test("selecting a mineral leaves the page where it was", async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 600 });
+  await page.goto("/periodic/?element=F");
+  await page.getByRole("button", { name: "Select Fluorite", exact: true }).scrollIntoViewIfNeeded();
+  const before = await page.evaluate(() => window.scrollY);
+  await page.getByRole("button", { name: "Select Fluorite", exact: true }).click();
+  await expect(page.locator(".locality-row.active")).toContainText("Fluorite");
+  await page.waitForTimeout(600);
+  expect(await page.evaluate(() => window.scrollY)).toBe(before);
+  const row = page.locator(".locality-row.active");
+  const list = page.locator(".locality-index");
+  const [rowBox, listBox] = [await row.boundingBox(), await list.boundingBox()];
+  expect(rowBox!.y).toBeGreaterThanOrEqual(listBox!.y - 1);
+  expect(rowBox!.y + rowBox!.height).toBeLessThanOrEqual(listBox!.y + listBox!.height + 1);
+});
+
+test("search results close when focus leaves and hand focus back after a choice", async ({ page }) => {
+  await page.goto("/periodic/");
+  const search = page.getByLabel("Find an element by name, symbol, or atomic number");
+  const results = page.getByRole("group", { name: "Matching elements" });
+  await search.fill("   ");
+  await expect(results).toHaveCount(0);
+  await search.fill("iro");
+  await expect(results).toBeVisible();
+  await page.getByRole("button", { name: "Compare" }).focus();
+  await expect(results).toHaveCount(0);
+  await search.focus();
+  await expect(results).toBeVisible();
+  await results.getByRole("button").first().click();
+  await expect(search).toBeFocused();
+  await expect(search).toHaveValue("");
+  await expect.poll(() => queryValue(page, "element")).toBe("Fe");
+});
+
+test("closing the comparison returns focus to the Compare button", async ({ page }) => {
+  await page.goto("/periodic/?compare=Fe-S");
+  await page.getByRole("button", { name: "Close comparison" }).click();
+  await expect(page.getByRole("button", { name: "Compare" })).toBeFocused();
+  await expect(page.getByRole("group", { name: "Filter by mineral family" })).toBeVisible();
+});
