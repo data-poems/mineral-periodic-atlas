@@ -117,7 +117,7 @@ describe("records that fill element gaps", () => {
 
   it("leaves an unpublished hardness unknown and out of every band", () => {
     const unknown = minerals.filter((mineral) => mineral.hardness === null);
-    expect(unknown.map((mineral) => mineral.id).sort()).toEqual(["monazite-sm", "xenotime-yb"]);
+    expect(unknown.map((mineral) => mineral.id).sort()).toEqual(["monazite-sm", "rheniite", "rubicline", "xenotime-yb"]);
     for (const { hardness, hardnessBand } of unknown) {
       expect(hardnessBand).toBeNull();
       expect((["soft", "moderate", "hard", "very-hard"] as const).some((band) => matchesHardnessBand(hardness, band))).toBe(false);
