@@ -17,7 +17,6 @@ import { parseAtlasQuery, serializeAtlasQuery, type AtlasQuery } from "@/lib/atl
 import {
   elements,
   familyMeta,
-  matchesHardnessBand,
   minerals,
   type ColorGroup,
   type CrystalSystem,
@@ -25,6 +24,7 @@ import {
   type MineralData,
   type MineralFamily,
 } from "@/lib/mineralData";
+import { matchesMineralFilters, mineralIsReachable } from "@/lib/mineralFilters";
 import { connectionSymbols, distinctiveElement, listsMineralForElement, mineralCountLabel } from "@/lib/occupancy";
 import { searchElements } from "@/lib/elementSearch";
 import { publicUrl } from "@/lib/publicUrl";
@@ -70,13 +70,19 @@ const atlasValidity = {
 };
 const initialChoice = <T extends string>(value: string, choices: readonly T[], fallback: T): T =>
   choices.includes(value as T) ? (value as T) : fallback;
-const normalizeAtlasQuery = (query: AtlasQuery): AtlasQuery => ({
-  ...query,
-  family: initialChoice(query.family, filters.map((item) => item.id), "all"),
-  hardness: initialChoice(query.hardness, hardnessOptions.map((option) => option.id), "all"),
-  crystal: initialChoice(query.crystal, crystalOptions, "all"),
-  color: initialChoice(query.color, colorOptions, "all"),
-});
+const normalizeAtlasQuery = (query: AtlasQuery): AtlasQuery => {
+  const next = {
+    ...query,
+    family: initialChoice(query.family, filters.map((item) => item.id), "all"),
+    hardness: initialChoice(query.hardness, hardnessOptions.map((option) => option.id), "all"),
+    crystal: initialChoice(query.crystal, crystalOptions, "all"),
+    color: initialChoice(query.color, colorOptions, "all"),
+  };
+  // A link can name a mineral the chosen element or filters do not list; drop it so
+  // the cards, the map, and the address agree.
+  const selected = minerals.find((mineral) => mineral.id === next.mineral);
+  return mineralIsReachable(selected, next.element, next) ? next : { ...next, mineral: null };
+};
 const readAtlasQuery = () => normalizeAtlasQuery(parseAtlasQuery(window.location.search, atlasValidity));
 
 function revealHorizontally(container: HTMLElement | null, item: HTMLElement | null) {
@@ -105,6 +111,7 @@ export default function Home() {
   const [hoveredSymbol, setHoveredSymbol] = useState<string | null>(null);
   const [family, setFamily] = useState<"all" | MineralFamily>(() => initialChoice(initialQuery.family, filters.map((item) => item.id), "all"));
   const [query, setQuery] = useState("");
+  const [searchOpen, setSearchOpen] = useState(false);
   const [hoveredMineral, setHoveredMineral] = useState<string | null>(null);
   const [pinnedMineral, setPinnedMineral] = useState<string | null>(initialQuery.mineral);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -124,6 +131,8 @@ export default function Home() {
   const tableScrollRef = useRef<HTMLDivElement | null>(null);
   const elementRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const isInitialUrlSync = useRef(true);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const compareToggleRef = useRef<HTMLButtonElement | null>(null);
 
   useLayoutEffect(() => {
     return keepHorizontallyVisible(familyStripRef.current, familyStripRef.current?.querySelector<HTMLButtonElement>('[aria-pressed="true"]') ?? null);
@@ -140,12 +149,12 @@ export default function Home() {
   const compareB = elements.find((item) => item.symbol === compareSymbols[1]) ?? elements[7];
 
   const filteredMinerals = useMemo(
-    () => minerals.filter((mineral) =>
-      (family === "all" || mineral.family === family) &&
-      (hardnessFilter === "all" || matchesHardnessBand(mineral.hardness, hardnessFilter)) &&
-      (crystalFilter === "all" || mineral.crystalSystem === crystalFilter) &&
-      (colorFilter === "all" || mineral.colorGroup === colorFilter),
-    ),
+    () => minerals.filter((mineral) => matchesMineralFilters(mineral, {
+      family,
+      hardness: hardnessFilter,
+      crystal: crystalFilter,
+      color: colorFilter,
+    })),
     [family, hardnessFilter, crystalFilter, colorFilter],
   );
 
@@ -212,6 +221,8 @@ export default function Home() {
   const chooseElement = (symbol: string) => {
     if (compareMode) {
       setCompareSymbols((current) => {
+        // Choosing the element already in the other slot swaps the two.
+        if (current[compareSlot === 0 ? 1 : 0] === symbol) return [current[1], current[0]];
         const next: [string, string] = [...current];
         next[compareSlot] = symbol;
         return next;
@@ -227,14 +238,11 @@ export default function Home() {
   };
 
   const toggleCompareMode = () => {
-    setCompareMode((current) => {
-      const next = !current;
-      if (next) {
-        setCompareSymbols([pinnedSymbol, pinnedSymbol === "O" ? "Si" : "O"]);
-        setCompareSlot(1);
-      }
-      return next;
-    });
+    if (!compareMode) {
+      setCompareSymbols([pinnedSymbol, pinnedSymbol === "O" ? "Si" : "O"]);
+      setCompareSlot(1);
+    }
+    setCompareMode(!compareMode);
   };
 
   const clearAdvancedFilters = () => {
@@ -248,6 +256,7 @@ export default function Home() {
   const handleMapSelect = useCallback((mineral: MineralData) => {
     setPinnedSymbol((current) => distinctiveElement(mineral, current));
     setPinnedMineral(mineral.id);
+    setHoveredSymbol(null);
     setHoveredMineral(null);
     setUiError(null);
   }, []);
@@ -395,25 +404,36 @@ export default function Home() {
 
       <section className="explorer" aria-label="Mineral relationship explorer">
         <div className="controls-row">
-          <div className="search-wrap">
+          <div
+            className="search-wrap"
+            onFocus={() => setSearchOpen(true)}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) setSearchOpen(false);
+            }}
+            onKeyDown={(event) => {
+              if (event.key !== "Escape") return;
+              setQuery("");
+              searchInputRef.current?.focus();
+            }}
+          >
             <Search size={16} aria-hidden="true" />
             <input
+              ref={searchInputRef}
               value={query}
-              onChange={(event) => setQuery(event.target.value)}
+              onChange={(event) => { setQuery(event.target.value); setSearchOpen(true); }}
               onKeyDown={(event) => {
                 if (event.key === "Enter") {
                   const match = searchElements(elements, event.currentTarget.value)[0];
                   if (match) chooseElement(match.symbol);
                 }
-                if (event.key === "Escape") setQuery("");
               }}
               placeholder="Find an element…"
               aria-label="Find an element by name, symbol, or atomic number"
             />
-            {query && (
+            {searchOpen && query.trim() && (
               <div className="search-results" role="group" aria-label="Matching elements">
                 {searchMatches.length ? searchMatches.map((item) => (
-                  <button key={item.symbol} onClick={() => chooseElement(item.symbol)}>
+                  <button key={item.symbol} onClick={() => { chooseElement(item.symbol); searchInputRef.current?.focus(); }}>
                     <span className="search-symbol">{item.symbol}</span>
                     <span>{item.name}</span>
                     <small>{item.number}</small>
@@ -424,6 +444,7 @@ export default function Home() {
           </div>
 
           <button
+            ref={compareToggleRef}
             className={compareMode ? "compare-toggle active" : "compare-toggle"}
             onClick={toggleCompareMode}
             aria-pressed={compareMode}
@@ -441,7 +462,7 @@ export default function Home() {
             {activeAdvancedFilters > 0 && <b>{activeAdvancedFilters}</b>}
           </button>
 
-          <div className="filter-scroll" ref={familyStripRef} aria-label="Filter by mineral family">
+          <div className="filter-scroll" ref={familyStripRef} role="group" aria-label="Filter by mineral family">
             {filters.map((item) => (
               <button
                 key={item.id}
@@ -468,19 +489,19 @@ export default function Home() {
             </div>
             <label>
               <span>Mohs hardness</span>
-              <select aria-label="Mohs hardness" value={hardnessFilter} onChange={(event) => { setHardnessFilter(event.target.value as "all" | HardnessBand); setPinnedMineral(null); }}>
+              <select aria-label="Mohs hardness" value={hardnessFilter} onChange={(event) => { setHardnessFilter(event.target.value as "all" | HardnessBand); setPinnedMineral(null); setHoveredMineral(null); }}>
                 {hardnessOptions.map((option) => <option key={option.id} value={option.id}>{option.label} · {option.detail}</option>)}
               </select>
             </label>
             <label>
               <span>Crystal system</span>
-              <select aria-label="Crystal system" value={crystalFilter} onChange={(event) => { setCrystalFilter(event.target.value as "all" | CrystalSystem); setPinnedMineral(null); }}>
+              <select aria-label="Crystal system" value={crystalFilter} onChange={(event) => { setCrystalFilter(event.target.value as "all" | CrystalSystem); setPinnedMineral(null); setHoveredMineral(null); }}>
                 {crystalOptions.map((option) => <option key={option} value={option}>{titleCase(option)}</option>)}
               </select>
             </label>
             <label>
               <span>Typical color</span>
-              <select aria-label="Typical color" value={colorFilter} onChange={(event) => { setColorFilter(event.target.value as "all" | ColorGroup); setPinnedMineral(null); }}>
+              <select aria-label="Typical color" value={colorFilter} onChange={(event) => { setColorFilter(event.target.value as "all" | ColorGroup); setPinnedMineral(null); setHoveredMineral(null); }}>
                 {colorOptions.map((option) => <option key={option} value={option}>{titleCase(option)}</option>)}
               </select>
             </label>
@@ -500,7 +521,7 @@ export default function Home() {
             <div className="compare-title">
               <div><span className="caption-index">COMPARE</span><strong>Element overlap</strong></div>
               <p>Choose a slot, then select any element from the table.</p>
-              <button onClick={() => setCompareMode(false)} aria-label="Close comparison"><X size={15} /></button>
+              <button onClick={() => { setCompareMode(false); compareToggleRef.current?.focus(); }} aria-label="Close comparison"><X size={15} /></button>
             </div>
             <div className="compare-elements">
               <button className={compareSlot === 0 ? "compare-element active" : "compare-element"} aria-pressed={compareSlot === 0} onClick={() => setCompareSlot(0)}>
@@ -515,7 +536,7 @@ export default function Home() {
               <div><span>Only {compareA.symbol}</span><b>{comparison.leftOnly.length}</b></div>
               <div className="shared-minerals">
                 <span>Shared minerals{comparison.shared.length > 5 ? ` · first 5 of ${comparison.shared.length}` : ""}</span>
-                <div>{comparison.shared.length ? comparison.shared.slice(0, 5).map((mineral) => <button key={mineral.id} onClick={() => { setPinnedSymbol(compareA.symbol); setPinnedMineral(mineral.id); }}>{mineral.name}</button>) : <em>No shared mineral in the current filters</em>}</div>
+                <div>{comparison.shared.length ? comparison.shared.slice(0, 5).map((mineral) => <button key={mineral.id} onClick={() => { setPinnedSymbol(compareA.symbol); setPinnedMineral(mineral.id); setHoveredSymbol(null); setHoveredMineral(null); }}>{mineral.name}</button>) : <em>No shared mineral in the current filters</em>}</div>
               </div>
               <div><span>Only {compareB.symbol}</span><b>{comparison.rightOnly.length}</b></div>
             </div>
@@ -641,6 +662,8 @@ export default function Home() {
 
             <button className="reset-button" onClick={() => {
               setPinnedSymbol("Si");
+              setQuery("");
+              setUiError(null);
               setHoveredSymbol(null);
               setFamily("all");
               setPinnedMineral(null);

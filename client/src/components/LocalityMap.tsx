@@ -18,10 +18,16 @@ export default function LocalityMap({ minerals, selectedId, onSelect, onHover }:
   );
 
   useEffect(() => {
-    if (!selectedId) return;
-    listRef.current
-      ?.querySelector<HTMLElement>(`[data-mineral-id="${selectedId}"]`)
-      ?.scrollIntoView({ block: "nearest", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    const list = listRef.current;
+    if (!selectedId || !list) return;
+    const row = list.querySelector<HTMLElement>(`[data-mineral-id="${selectedId}"]`);
+    if (!row) return;
+    // Scroll the list only. scrollIntoView would also move the page toward the map.
+    const outer = list.getBoundingClientRect();
+    const inner = row.getBoundingClientRect();
+    const offset = inner.top < outer.top ? inner.top - outer.top : inner.bottom > outer.bottom ? inner.bottom - outer.bottom : 0;
+    if (!offset) return;
+    list.scrollBy({ top: offset, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }, [selectedId]);
 
   if (!mappedMinerals.length) {

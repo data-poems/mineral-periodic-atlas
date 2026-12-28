@@ -47,4 +47,12 @@ describe("atlas query state", () => {
     expect(parsed.mineral).toBeNull();
     expect(parsed.compare).toEqual(["Si", "O"]);
   });
+
+  it("accepts only a pair of two different known elements for comparison", () => {
+    expect(parseAtlasQuery("?compare=Pt-As", valid).compare).toEqual(["Pt", "As"]);
+    expect(parseAtlasQuery("?compare=Si-Si", valid).compare).toBeNull();
+    expect(parseAtlasQuery("?compare=Si-O-N", valid).compare).toBeNull();
+    expect(parseAtlasQuery("?compare=Si", valid).compare).toBeNull();
+    expect(parseAtlasQuery("?compare=Si-Xx", valid).compare).toBeNull();
+  });
 });
