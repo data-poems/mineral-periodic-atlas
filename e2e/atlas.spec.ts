@@ -223,11 +223,11 @@ test("element labels count variable listings as well as required ones", async ({
   await page.goto("/periodic/");
   await expect(elementCell(page, "Gadolinium", "Gd")).toHaveAttribute(
     "aria-label",
-    /^Gadolinium, Gd, atomic number 64, a variable occupant in 1 mineral, in \d+ known species$/,
+    /^Gadolinium, Gd, atomic number 64, a variable occupant in 1 mineral, in \d+ known minerals$/,
   );
   await expect(elementCell(page, "Iron", "Fe")).toHaveAttribute(
     "aria-label",
-    /^Iron, Fe, atomic number 26, 15 matching minerals, a variable occupant in 5 more, in \d+ known species$/,
+    /^Iron, Fe, atomic number 26, 15 matching minerals, a variable occupant in 5 more, in \d+ known minerals$/,
   );
   await elementCell(page, "Iron", "Fe").click();
   await expect(page.locator(".detail-heading b").last()).toHaveText("20");
@@ -348,7 +348,7 @@ test("opens with no element selected and no connection lines", async ({ page }) 
   await expect.poll(() => queryValue(page, "element")).toBe("Si");
   await expect(page.locator(".detail-heading b").last()).toHaveText("25");
   await expect(elementCell(page, "Oxygen", "O")).toHaveClass(/is-shaded/);
-  await expect(page.locator(".connection-path")).toHaveCount(0);
+  await expect(page.locator(".connection-path")).toHaveCount(6);
 
   await elementCell(page, "Silicon", "Si").click();
   await expect.poll(() => queryValue(page, "element")).toBeNull();
@@ -453,12 +453,12 @@ test("the phone header keeps its buttons on the title row", async ({ page }) => 
   expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(4);
 });
 
-test("an element shows its facts and the elements it combines with", async ({ page }) => {
+test("an element shows its facts and the elements found in the same minerals", async ({ page }) => {
   await page.goto("/periodic/?element=Fe");
   const facts = page.getByRole("region", { name: "Element facts" });
   await expect(facts.getByText("55.845")).toBeVisible();
   await expect(facts.getByText("1,538 °C")).toBeVisible();
-  const partners = page.getByRole("region", { name: "Elements it combines with" });
+  const partners = page.getByRole("region", { name: "Elements found in the same minerals" });
   await expect(partners.locator("li")).toHaveCount(6);
   await expect(partners.getByText("Hematite")).toBeVisible();
   await partners.getByRole("button", { name: /Choose S$/ }).click();
@@ -520,4 +520,20 @@ test("every column of the table is in view on small laptops", async ({ page }) =
     await page.goto("/periodic/");
     await expect(elementCell(page, "Helium", "He")).toBeInViewport({ ratio: 1 });
   }
+});
+
+test("an element's panel says in plain words what its partner counts mean", async ({ page }) => {
+  await page.goto("/periodic/?element=Fe");
+  await expect(page.getByText("Found in the same minerals")).toBeVisible();
+  await expect(page.locator(".partner-note")).toHaveText(/^Of 1,306 known minerals containing iron, how many also contain:$/);
+  await expect(page.locator(".partner-list li")).toHaveCount(6);
+  await expect(page.locator(".element-cell.is-linked")).toHaveCount(6);
+});
+
+test("an opened mineral shows its photo with one description", async ({ page }) => {
+  await page.goto("/periodic/?element=Fe&mineral=hematite");
+  const photo = page.locator(".mineral-photo-large");
+  await expect(photo).toBeVisible();
+  await expect(photo).toHaveAttribute("alt", /hematite/i);
+  await expect(page.locator(".mineral-card.active .mineral-photo img")).toHaveAttribute("alt", "");
 });

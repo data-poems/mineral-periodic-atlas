@@ -75,6 +75,6 @@ image to the public domain as described on its source page.
 
 ## Fonts and dependencies
 
-The page requests Instrument Sans, Instrument Serif, and IBM Plex Mono through
+The page requests Instrument Sans and IBM Plex Mono through
 Google Fonts, with local fallbacks. No font binaries are bundled. Dependencies
 retain their own licenses; package-manager metadata records their versions.
