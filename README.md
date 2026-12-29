@@ -2,23 +2,25 @@
 
 Explore the elements listed together in simplified mineral formulas. Select an element,
 focus a mineral, or compare two elements across a curated set of 125 mineral
-records. The table includes all 118 elements; an empty result means there is
-no match in this collection.
+records. The table includes all 118 elements and shows how many of the 6,156 species
+in the IMA list contain each one.
 
 [Open the atlas](https://datapoems.io/periodic/)
 
 ## Explore
 
 - Search by name, symbol, or atomic number. Press Enter to select the first result.
-- Select an element to keep it in view. Hover or focus a mineral to see its connections; select it to keep its details open.
+- Select an element for its basic facts and uses, the elements it shares species with, and its minerals. The table shades every partner by how often the two occur together.
+- Select a mineral for its density, luster, streak, cleavage, how it forms, what it is used for and where its name comes from, with sources.
 - Use Compare to find shared formula elements. Filter by mineral family, hardness, crystal system, or typical color.
 - Select a map marker to open a mineral at an example locality. The map does not show occurrence ranges or the origins of every pictured specimen.
 - Share the current URL to preserve the selected element, mineral, comparison, and filters.
 
 ## Read the connections
 
-The default graph uses the elements listed as required by each record's
-simplified formula. “Required” describes that represented formula, not a measurement of a natural specimen. A species record shows an ideal formula or a simplified one with selected
+Shading and counts on the table come from the full IMA list. When you filter,
+compare or choose a mineral, the table switches to the 125 records here, using the
+elements each record's simplified formula requires. “Required” describes that represented formula, not a measurement of a natural specimen. A species record shows an ideal formula or a simplified one with selected
 substitutions; a group or series record summarizes a range of compositions. Natural specimens can
 contain substitutions and impurities that are not listed here.
 

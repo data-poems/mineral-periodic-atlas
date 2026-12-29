@@ -1,0 +1,4442 @@
+{
+ "H": {
+  "atomicWeight": "1.0080",
+  "configuration": "1s1",
+  "meltingC": -259.3,
+  "boilingC": -252.9,
+  "density": 8.988e-05,
+  "electronegativity": 2.2,
+  "crustPpm": 1400,
+  "stateAt20C": "gas",
+  "discovered": "1766",
+  "discoveredBy": "Henry Cavendish",
+  "uses": "Making ammonia for fertilizer, producing methanol, removing sulfur from fuels, and powering fuel cells",
+  "mainOre": "Natural gas reacted with steam; water by electrolysis",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Hydrogen",
+    "url": "https://periodic-table.rsc.org/element/1/hydrogen"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "He": {
+  "atomicWeight": "4.0026",
+  "configuration": "1s2",
+  "meltingC": null,
+  "boilingC": -268.9,
+  "density": 0.0001785,
+  "electronegativity": null,
+  "crustPpm": 0.008,
+  "stateAt20C": "gas",
+  "discovered": "1868",
+  "discoveredBy": "Pierre Janssen and Norman Lockyer (solar spectrum)",
+  "uses": "Cooling MRI magnets, protective atmospheres for fiber optics and semiconductors, and filling balloons",
+  "mainOre": "Separated from natural gas",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Helium",
+    "url": "https://periodic-table.rsc.org/element/2/helium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Li": {
+  "atomicWeight": "6.94",
+  "configuration": "[He] 2s1",
+  "meltingC": 180.5,
+  "boilingC": 1341.9,
+  "density": 0.534,
+  "electronegativity": 0.98,
+  "crustPpm": 20,
+  "stateAt20C": "solid",
+  "discovered": "1817",
+  "discoveredBy": "Johan August Arfvedson",
+  "uses": "Rechargeable batteries above all, then ceramics, glass and lubricating greases",
+  "mainOre": "Spodumene, lepidolite and petalite; lithium-rich brines",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Lithium",
+    "url": "https://periodic-table.rsc.org/element/3/lithium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Be": {
+  "atomicWeight": "9.0122",
+  "configuration": "[He] 2s2",
+  "meltingC": 1286.9,
+  "boilingC": 2470.9,
+  "density": 1.85,
+  "electronegativity": 1.57,
+  "crustPpm": 2.8,
+  "stateAt20C": "solid",
+  "discovered": "1798",
+  "discoveredBy": "Nicolas-Louis Vauquelin",
+  "uses": "Copper alloys for springs and contacts, aerospace structures, and windows transparent to X-rays",
+  "mainOre": "Bertrandite and beryl",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Beryllium",
+    "url": "https://periodic-table.rsc.org/element/4/beryllium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "B": {
+  "atomicWeight": "10.81",
+  "configuration": "[He] 2s2 2p1",
+  "meltingC": 2074.9,
+  "boilingC": 3999.9,
+  "density": 2.34,
+  "electronegativity": 2.04,
+  "crustPpm": 10,
+  "stateAt20C": "solid",
+  "discovered": "1808",
+  "discoveredBy": "Joseph-Louis Gay-Lussac, Louis-Jacques Thénard and Humphry Davy",
+  "uses": "Heat-resistant borosilicate glass, tile glazes, washing powders and mild antiseptics; pure boron in flares",
+  "mainOre": "Borax (tincal), kernite, colemanite and ulexite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Boron",
+    "url": "https://periodic-table.rsc.org/element/5/boron"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "C": {
+  "atomicWeight": "12.011",
+  "configuration": "[He] 2s2 2p2",
+  "meltingC": null,
+  "boilingC": 3825.0,
+  "density": 2.267,
+  "electronegativity": 2.55,
+  "crustPpm": 200,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Fuels and petrochemicals as hydrocarbons; coke for smelting; graphite in batteries, lubricants and refractories",
+  "mainOre": "Coal, petroleum, natural gas and graphite; diamond in kimberlite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Carbon",
+    "url": "https://periodic-table.rsc.org/element/6/carbon"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "N": {
+  "atomicWeight": "14.007",
+  "configuration": "[He] 2s2 2p3",
+  "meltingC": -210.0,
+  "boilingC": -195.8,
+  "density": 0.0012506,
+  "electronegativity": 3.04,
+  "crustPpm": 19,
+  "stateAt20C": "gas",
+  "discovered": "1772",
+  "discoveredBy": "Daniel Rutherford",
+  "uses": "Ammonia for fertilizers, nitric acid, nylon and explosives; inert gas for food and electronics",
+  "mainOre": "Distilled from liquid air",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Nitrogen",
+    "url": "https://periodic-table.rsc.org/element/7/nitrogen"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "O": {
+  "atomicWeight": "15.999",
+  "configuration": "[He] 2s2 2p4",
+  "meltingC": -218.8,
+  "boilingC": -183.0,
+  "density": 0.001429,
+  "electronegativity": 3.44,
+  "crustPpm": 461000,
+  "stateAt20C": "gas",
+  "discovered": "1774",
+  "discoveredBy": "Joseph Priestley and Carl Wilhelm Scheele",
+  "uses": "Steelmaking, chemical manufacture, welding and cutting metals, and treating sewage",
+  "mainOre": "Distilled from liquid air, or separated from air with zeolites",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Oxygen",
+    "url": "https://periodic-table.rsc.org/element/8/oxygen"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "F": {
+  "atomicWeight": "18.998",
+  "configuration": "[He] 2s2 2p5",
+  "meltingC": -219.6,
+  "boilingC": -188.1,
+  "density": 0.001696,
+  "electronegativity": 3.98,
+  "crustPpm": 585,
+  "stateAt20C": "gas",
+  "discovered": "1886",
+  "discoveredBy": "Henri Moissan",
+  "uses": "Uranium hexafluoride for nuclear fuel, sulfur hexafluoride and other fluorine chemicals",
+  "mainOre": "Fluorite (fluorspar); also phosphate rock",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Fluorine",
+    "url": "https://periodic-table.rsc.org/element/9/fluorine"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ne": {
+  "atomicWeight": "20.180",
+  "configuration": "[He] 2s2 2p6",
+  "meltingC": -248.6,
+  "boilingC": -246.1,
+  "density": 0.0008999,
+  "electronegativity": null,
+  "crustPpm": 0.005,
+  "stateAt20C": "gas",
+  "discovered": "1898",
+  "discoveredBy": "William Ramsay and Morris Travers",
+  "uses": "Red neon signs, high-voltage indicators, lasers and very cold refrigeration",
+  "mainOre": "Distilled from liquid air",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Neon",
+    "url": "https://periodic-table.rsc.org/element/10/neon"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Na": {
+  "atomicWeight": "22.990",
+  "configuration": "[Ne] 3s1",
+  "meltingC": 97.8,
+  "boilingC": 882.9,
+  "density": 0.97,
+  "electronegativity": 0.93,
+  "crustPpm": 23600,
+  "stateAt20C": "solid",
+  "discovered": "1807",
+  "discoveredBy": "Humphry Davy",
+  "uses": "Mostly as salts: table salt, road de-icing, chemical feedstock and soda ash; metal carries reactor heat",
+  "mainOre": "Halite and brines; trona for sodium carbonate",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Sodium",
+    "url": "https://periodic-table.rsc.org/element/11/sodium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Mg": {
+  "atomicWeight": "24.305",
+  "configuration": "[Ne] 3s2",
+  "meltingC": 649.9,
+  "boilingC": 1089.9,
+  "density": 1.74,
+  "electronegativity": 1.31,
+  "crustPpm": 23300,
+  "stateAt20C": "solid",
+  "discovered": "1755",
+  "discoveredBy": "Joseph Black",
+  "uses": "Light castings for vehicles, aluminum alloys, and removing sulfur from iron and steel",
+  "mainOre": "Magnesite, dolomite, seawater and salt-lake brines",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Magnesium",
+    "url": "https://periodic-table.rsc.org/element/12/magnesium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Al": {
+  "atomicWeight": "26.982",
+  "configuration": "[Ne] 3s2 3p1",
+  "meltingC": 660.3,
+  "boilingC": 2518.9,
+  "density": 2.7,
+  "electronegativity": 1.61,
+  "crustPpm": 82300,
+  "stateAt20C": "solid",
+  "discovered": "1825",
+  "discoveredBy": "Hans Christian Ørsted",
+  "uses": "Aircraft parts, cans, foil, window frames, kitchen utensils and light alloys",
+  "mainOre": "Bauxite, refined to alumina and then electrolysed",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Aluminium",
+    "url": "https://periodic-table.rsc.org/element/13/aluminium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Si": {
+  "atomicWeight": "28.085",
+  "configuration": "[Ne] 3s2 3p2",
+  "meltingC": 1413.9,
+  "boilingC": 3264.9,
+  "density": 2.3296,
+  "electronegativity": 1.9,
+  "crustPpm": 282000,
+  "stateAt20C": "solid",
+  "discovered": "1824",
+  "discoveredBy": "Jöns Jacob Berzelius",
+  "uses": "Aluminum and iron alloys, silicones, semiconductor chips and solar cells",
+  "mainOre": "Quartzite and quartz sand, reduced with carbon",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Silicon",
+    "url": "https://periodic-table.rsc.org/element/14/silicon"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "P": {
+  "atomicWeight": "30.974",
+  "configuration": "[Ne] 3s2 3p3",
+  "meltingC": 44.2,
+  "boilingC": 280.5,
+  "density": 1.823,
+  "electronegativity": 2.19,
+  "crustPpm": 1050,
+  "stateAt20C": "solid",
+  "discovered": "1669",
+  "discoveredBy": "Hennig Brand",
+  "uses": "Fertilizers above all; also match-striking surfaces, flares and steelmaking",
+  "mainOre": "Apatite minerals in phosphate rock",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Phosphorus",
+    "url": "https://periodic-table.rsc.org/element/15/phosphorus"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "S": {
+  "atomicWeight": "32.06",
+  "configuration": "[Ne] 3s2 3p4",
+  "meltingC": 115.2,
+  "boilingC": 444.6,
+  "density": 2.067,
+  "electronegativity": 2.58,
+  "crustPpm": 350,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Sulfuric acid, much of it for phosphate fertilizer; also vulcanized rubber, fungicide and gunpowder",
+  "mainOre": "Recovered from petroleum and natural gas; also metal sulfides",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Sulfur",
+    "url": "https://periodic-table.rsc.org/element/16/sulfur"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Cl": {
+  "atomicWeight": "35.45",
+  "configuration": "[Ne] 3s2 3p5",
+  "meltingC": -101.5,
+  "boilingC": -34.0,
+  "density": 0.003214,
+  "electronegativity": 3.16,
+  "crustPpm": 145,
+  "stateAt20C": "gas",
+  "discovered": "1774",
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "uses": "Disinfecting water, making PVC, and producing many other chemicals",
+  "mainOre": "Halite and salt brines",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Chlorine",
+    "url": "https://periodic-table.rsc.org/element/17/chlorine"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ar": {
+  "atomicWeight": "39.95",
+  "configuration": "[Ne] 3s2 3p6",
+  "meltingC": -189.4,
+  "boilingC": -185.9,
+  "density": 0.0017837,
+  "electronegativity": null,
+  "crustPpm": 3.5,
+  "stateAt20C": "gas",
+  "discovered": "1894",
+  "discoveredBy": "Lord Rayleigh and William Ramsay",
+  "uses": "Shielding gas for welding, inert atmosphere for titanium production, and filling lamps",
+  "mainOre": "Distilled from liquid air",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Argon",
+    "url": "https://periodic-table.rsc.org/element/18/argon"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "K": {
+  "atomicWeight": "39.098",
+  "configuration": "[Ar] 4s1",
+  "meltingC": 63.4,
+  "boilingC": 758.9,
+  "density": 0.89,
+  "electronegativity": 0.82,
+  "crustPpm": 20900,
+  "stateAt20C": "solid",
+  "discovered": "1807",
+  "discoveredBy": "Humphry Davy",
+  "uses": "Fertilizers above all; also glass, liquid soap, detergents and saline drips",
+  "mainOre": "Sylvinite (sylvite with halite) and langbeinite; brines",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Potassium",
+    "url": "https://periodic-table.rsc.org/element/19/potassium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ca": {
+  "atomicWeight": "40.078",
+  "configuration": "[Ar] 4s2",
+  "meltingC": 841.9,
+  "boilingC": 1483.9,
+  "density": 1.54,
+  "electronegativity": 1.0,
+  "crustPpm": 41500,
+  "stateAt20C": "solid",
+  "discovered": "1808",
+  "discoveredBy": "Humphry Davy",
+  "uses": "Limestone for building and cement, lime for industry; metal used to reduce thorium and uranium",
+  "mainOre": "Limestone (calcite); also gypsum",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Calcium",
+    "url": "https://periodic-table.rsc.org/element/20/calcium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Sc": {
+  "atomicWeight": "44.956",
+  "configuration": "[Ar] 3d1 4s2",
+  "meltingC": 1540.9,
+  "boilingC": 2835.9,
+  "density": 2.99,
+  "electronegativity": 1.36,
+  "crustPpm": 22,
+  "stateAt20C": "solid",
+  "discovered": "1879",
+  "discoveredBy": "Lars Fredrik Nilson",
+  "uses": "Aluminum alloys for aerospace and sports gear, solid oxide fuel cells, and bright lamps",
+  "mainOre": "Byproduct of nickel and titanium processing; thortveitite is rare",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Scandium",
+    "url": "https://periodic-table.rsc.org/element/21/scandium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ti": {
+  "atomicWeight": "47.867",
+  "configuration": "[Ar] 3d2 4s2",
+  "meltingC": 1667.9,
+  "boilingC": 3286.9,
+  "density": 4.5,
+  "electronegativity": 1.54,
+  "crustPpm": 5650,
+  "stateAt20C": "solid",
+  "discovered": "1791",
+  "discoveredBy": "William Gregor",
+  "uses": "White oxide pigment, and strong light alloys for aircraft, spacecraft and corrosion-resistant pipes",
+  "mainOre": "Ilmenite and rutile",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Titanium",
+    "url": "https://periodic-table.rsc.org/element/22/titanium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "V": {
+  "atomicWeight": "50.942",
+  "configuration": "[Ar] 3d3 4s2",
+  "meltingC": 1909.9,
+  "boilingC": 3406.9,
+  "density": 6.0,
+  "electronegativity": 1.63,
+  "crustPpm": 120,
+  "stateAt20C": "solid",
+  "discovered": "1801",
+  "discoveredBy": "Andrés Manuel del Río",
+  "uses": "Toughening steel for tools, axles and armour; oxide as a catalyst and ceramic pigment",
+  "mainOre": "Titaniferous magnetite, phosphate rock and uranium-bearing sandstone",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Vanadium",
+    "url": "https://periodic-table.rsc.org/element/23/vanadium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Cr": {
+  "atomicWeight": "51.996",
+  "configuration": "[Ar] 3d5 4s1",
+  "meltingC": 1906.9,
+  "boilingC": 2670.9,
+  "density": 7.15,
+  "electronegativity": 1.66,
+  "crustPpm": 102,
+  "stateAt20C": "solid",
+  "discovered": "1798",
+  "discoveredBy": "Nicolas-Louis Vauquelin",
+  "uses": "Stainless steel, hard alloys, bright plating and leather tanning",
+  "mainOre": "Chromite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Chromium",
+    "url": "https://periodic-table.rsc.org/element/24/chromium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Mn": {
+  "atomicWeight": "54.938",
+  "configuration": "[Ar] 3d5 4s2",
+  "meltingC": 1245.9,
+  "boilingC": 2060.9,
+  "density": 7.3,
+  "electronegativity": 1.55,
+  "crustPpm": 950,
+  "stateAt20C": "solid",
+  "discovered": "1774",
+  "discoveredBy": "Johan Gottlieb Gahn",
+  "uses": "Strengthening steel and aluminum drink cans; also batteries, animal feed and fertilizers",
+  "mainOre": "Pyrolusite and rhodochrosite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Manganese",
+    "url": "https://periodic-table.rsc.org/element/25/manganese"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Fe": {
+  "atomicWeight": "55.845",
+  "configuration": "[Ar] 3d6 4s2",
+  "meltingC": 1537.9,
+  "boilingC": 2860.9,
+  "density": 7.874,
+  "electronegativity": 1.83,
+  "crustPpm": 56300,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Steel for buildings, vehicles and machinery; cast iron for pipes and pumps; magnets and catalysts",
+  "mainOre": "Hematite and magnetite, including taconite ores",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Iron",
+    "url": "https://periodic-table.rsc.org/element/26/iron"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Co": {
+  "atomicWeight": "58.933",
+  "configuration": "[Ar] 3d7 4s2",
+  "meltingC": 1494.9,
+  "boilingC": 2926.9,
+  "density": 8.86,
+  "electronegativity": 1.88,
+  "crustPpm": 25,
+  "stateAt20C": "solid",
+  "discovered": "1739",
+  "discoveredBy": "Georg Brandt",
+  "uses": "Jet-engine superalloys, strong magnets, cemented carbide tools, chemicals and blue pigments",
+  "mainOre": "Mostly a byproduct of nickel and copper; cobaltite, skutterudite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Cobalt",
+    "url": "https://periodic-table.rsc.org/element/27/cobalt"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ni": {
+  "atomicWeight": "58.693",
+  "configuration": "[Ar] 3d8 4s2",
+  "meltingC": 1454.9,
+  "boilingC": 2912.9,
+  "density": 8.9,
+  "electronegativity": 1.91,
+  "crustPpm": 84,
+  "stateAt20C": "solid",
+  "discovered": "1751",
+  "discoveredBy": "Axel Fredrik Cronstedt",
+  "uses": "Stainless steel and other alloys, corrosion-resistant plating and catalysts",
+  "mainOre": "Laterites including garnierite, and sulfide ores with pentlandite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Nickel",
+    "url": "https://periodic-table.rsc.org/element/28/nickel"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Cu": {
+  "atomicWeight": "63.546",
+  "configuration": "[Ar] 3d10 4s1",
+  "meltingC": 1084.6,
+  "boilingC": 2561.9,
+  "density": 8.96,
+  "electronegativity": 1.9,
+  "crustPpm": 60,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Electrical wiring and equipment, coins, and alloys such as bronze",
+  "mainOre": "Chalcopyrite and bornite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Copper",
+    "url": "https://periodic-table.rsc.org/element/29/copper"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Zn": {
+  "atomicWeight": "65.38",
+  "configuration": "[Ar] 3d10 4s2",
+  "meltingC": 419.5,
+  "boilingC": 906.9,
+  "density": 7.134,
+  "electronegativity": 1.65,
+  "crustPpm": 70,
+  "stateAt20C": "solid",
+  "discovered": "1746",
+  "discoveredBy": "Andreas Marggraf",
+  "uses": "Galvanizing steel, die-cast parts, brass and other alloys, and zinc oxide products",
+  "mainOre": "Sphalerite (zinc blende)",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Zinc",
+    "url": "https://periodic-table.rsc.org/element/30/zinc"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ga": {
+  "atomicWeight": "69.723",
+  "configuration": "[Ar] 3d10 4s2 4p1",
+  "meltingC": 29.8,
+  "boilingC": 2203.9,
+  "density": 5.91,
+  "electronegativity": 1.81,
+  "crustPpm": 19,
+  "stateAt20C": "solid",
+  "discovered": "1875",
+  "discoveredBy": "Paul-Émile Lecoq de Boisbaudran",
+  "uses": "Gallium arsenide and nitride semiconductors for LEDs, phones and other electronics",
+  "mainOre": "Byproduct of bauxite processing; some from zinc ores",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Gallium",
+    "url": "https://periodic-table.rsc.org/element/31/gallium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ge": {
+  "atomicWeight": "72.630",
+  "configuration": "[Ar] 3d10 4s2 4p2",
+  "meltingC": 938.3,
+  "boilingC": 2832.9,
+  "density": 5.323,
+  "electronegativity": 2.01,
+  "crustPpm": 1.5,
+  "stateAt20C": "solid",
+  "discovered": "1886",
+  "discoveredBy": "Clemens Winkler",
+  "uses": "Wide-angle camera and microscope lenses, semiconductors, tarnish-resistant silver and catalysts",
+  "mainOre": "Byproduct of zinc ores and some coals",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Germanium",
+    "url": "https://periodic-table.rsc.org/element/32/germanium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "As": {
+  "atomicWeight": "74.922",
+  "configuration": "[Ar] 3d10 4s2 4p3",
+  "meltingC": null,
+  "boilingC": 616.0,
+  "density": 5.776,
+  "electronegativity": 2.18,
+  "crustPpm": 1.8,
+  "stateAt20C": "solid",
+  "discovered": "c. 1250",
+  "discoveredBy": "Albertus Magnus (attributed)",
+  "uses": "Wood preservatives, herbicides and insecticides; high-purity arsenic in semiconductors",
+  "mainOre": "Arsenopyrite, realgar and orpiment; copper and lead smelter dust",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Arsenic",
+    "url": "https://periodic-table.rsc.org/element/33/arsenic"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Se": {
+  "atomicWeight": "78.971",
+  "configuration": "[Ar] 3d10 4s2 4p4",
+  "meltingC": 220.5,
+  "boilingC": 684.9,
+  "density": 4.809,
+  "electronegativity": 2.55,
+  "crustPpm": 0.05,
+  "stateAt20C": "solid",
+  "discovered": "1817",
+  "discoveredBy": "Jöns Jacob Berzelius",
+  "uses": "Decoloring or reddening glass, tinting architectural glass, pigments and light-sensitive devices",
+  "mainOre": "Copper refinery anode slimes",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Selenium",
+    "url": "https://periodic-table.rsc.org/element/34/selenium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Br": {
+  "atomicWeight": "79.904",
+  "configuration": "[Ar] 3d10 4s2 4p5",
+  "meltingC": -7.2,
+  "boilingC": 58.8,
+  "density": 3.11,
+  "electronegativity": 2.96,
+  "crustPpm": 2.4,
+  "stateAt20C": "liquid",
+  "discovered": "1826",
+  "discoveredBy": "Antoine-Jérôme Balard and Carl Löwig",
+  "uses": "Flame retardants, dense drilling fluids, chemical intermediates and water treatment",
+  "mainOre": "Underground brines and salt lakes such as the Dead Sea",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Bromine",
+    "url": "https://periodic-table.rsc.org/element/35/bromine"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Kr": {
+  "atomicWeight": "83.798",
+  "configuration": "[Ar] 3d10 4s2 4p6",
+  "meltingC": -157.4,
+  "boilingC": -153.2,
+  "density": 0.003733,
+  "electronegativity": 3.0,
+  "crustPpm": 0.0001,
+  "stateAt20C": "gas",
+  "discovered": "1898",
+  "discoveredBy": "William Ramsay and Morris Travers",
+  "uses": "Filling energy-saving fluorescent lights, high-speed photographic flash lamps and some lasers",
+  "mainOre": "Distilled from liquid air",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Krypton",
+    "url": "https://periodic-table.rsc.org/element/36/krypton"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Rb": {
+  "atomicWeight": "85.468",
+  "configuration": "[Kr] 5s1",
+  "meltingC": 39.3,
+  "boilingC": 687.9,
+  "density": 1.53,
+  "electronegativity": 0.82,
+  "crustPpm": 90,
+  "stateAt20C": "solid",
+  "discovered": "1861",
+  "discoveredBy": "Gustav Kirchhoff and Robert Bunsen",
+  "uses": "Research, electronics, special glass, photocells and purple fireworks",
+  "mainOre": "Byproduct of lepidolite and pollucite mining",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Rubidium",
+    "url": "https://periodic-table.rsc.org/element/37/rubidium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Sr": {
+  "atomicWeight": "87.62",
+  "configuration": "[Kr] 5s2",
+  "meltingC": 776.9,
+  "boilingC": 1381.9,
+  "density": 2.64,
+  "electronegativity": 0.95,
+  "crustPpm": 370,
+  "stateAt20C": "solid",
+  "discovered": "1790",
+  "discoveredBy": "Adair Crawford",
+  "uses": "Red fireworks and flares, ferrite magnets, glow-in-the-dark paints and drilling fluids",
+  "mainOre": "Celestine (celestite) and strontianite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Strontium",
+    "url": "https://periodic-table.rsc.org/element/38/strontium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Y": {
+  "atomicWeight": "88.906",
+  "configuration": "[Kr] 4d1 5s2",
+  "meltingC": 1521.9,
+  "boilingC": 3344.9,
+  "density": 4.47,
+  "electronegativity": 1.22,
+  "crustPpm": 33,
+  "stateAt20C": "solid",
+  "discovered": "1794",
+  "discoveredBy": "Johan Gadolin",
+  "uses": "Ceramics, phosphors and LED lights, YAG lasers, and aluminum and magnesium alloys",
+  "mainOre": "Xenotime, monazite, bastnäsite and ion-adsorption clays",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Yttrium",
+    "url": "https://periodic-table.rsc.org/element/39/yttrium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Zr": {
+  "atomicWeight": "91.222",
+  "configuration": "[Kr] 4d2 5s2",
+  "meltingC": 1854.9,
+  "boilingC": 4408.9,
+  "density": 6.52,
+  "electronegativity": 1.33,
+  "crustPpm": 165,
+  "stateAt20C": "solid",
+  "discovered": "1789",
+  "discoveredBy": "Martin Heinrich Klaproth",
+  "uses": "Zircon for ceramics and foundry sand; metal for nuclear fuel tubing and corrosion resistance",
+  "mainOre": "Zircon; also baddeleyite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Zirconium",
+    "url": "https://periodic-table.rsc.org/element/40/zirconium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Nb": {
+  "atomicWeight": "92.906",
+  "configuration": "[Kr] 4d4 5s1",
+  "meltingC": 2476.9,
+  "boilingC": 4743.9,
+  "density": 8.57,
+  "electronegativity": 1.6,
+  "crustPpm": 20,
+  "stateAt20C": "solid",
+  "discovered": "1801",
+  "discoveredBy": "Charles Hatchett",
+  "uses": "High-strength steels, jet-engine superalloys and superconducting magnets",
+  "mainOre": "Pyrochlore in carbonatites; also columbite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Niobium",
+    "url": "https://periodic-table.rsc.org/element/41/niobium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Mo": {
+  "atomicWeight": "95.95",
+  "configuration": "[Kr] 4d5 5s1",
+  "meltingC": 2622.9,
+  "boilingC": 4638.9,
+  "density": 10.2,
+  "electronegativity": 2.16,
+  "crustPpm": 1.2,
+  "stateAt20C": "solid",
+  "discovered": "1781",
+  "discoveredBy": "Peter Jacob Hjelm",
+  "uses": "Strengthening steels against heat, wear and corrosion; heating elements, drills and saw blades",
+  "mainOre": "Molybdenite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Molybdenum",
+    "url": "https://periodic-table.rsc.org/element/42/molybdenum"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Tc": {
+  "atomicWeight": "[98]",
+  "configuration": "[Kr] 4d5 5s2",
+  "meltingC": 2156.9,
+  "boilingC": 4264.9,
+  "density": 11.0,
+  "electronegativity": 1.9,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1937",
+  "discoveredBy": "Carlo Perrier and Emilio Segrè",
+  "uses": "Technetium-99m imaging in medicine; tiny amounts prevent steel corrosion in closed systems",
+  "mainOre": "No ore; recovered from spent uranium nuclear fuel",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Technetium",
+    "url": "https://periodic-table.rsc.org/element/43/technetium"
+   }
+  ]
+ },
+ "Ru": {
+  "atomicWeight": "101.07",
+  "configuration": "[Kr] 4d7 5s1",
+  "meltingC": 2333.9,
+  "boilingC": 4149.9,
+  "density": 12.1,
+  "electronegativity": 2.2,
+  "crustPpm": 0.001,
+  "stateAt20C": "solid",
+  "discovered": "1844",
+  "discoveredBy": "Karl Klaus",
+  "uses": "Chip resistors, electrical contacts, chlorine-cell anodes and catalysts",
+  "mainOre": "Platinum-group ores; byproduct of nickel refining",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Ruthenium",
+    "url": "https://periodic-table.rsc.org/element/44/ruthenium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Rh": {
+  "atomicWeight": "102.91",
+  "configuration": "[Kr] 4d8 5s1",
+  "meltingC": 1963.9,
+  "boilingC": 3694.9,
+  "density": 12.4,
+  "electronegativity": 2.28,
+  "crustPpm": 0.001,
+  "stateAt20C": "solid",
+  "discovered": "1803",
+  "discoveredBy": "William Hyde Wollaston",
+  "uses": "Vehicle catalytic converters, chemical catalysts, mirror coatings and thermocouples",
+  "mainOre": "Platinum-group ores; byproduct of copper and nickel refining",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Rhodium",
+    "url": "https://periodic-table.rsc.org/element/45/rhodium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Pd": {
+  "atomicWeight": "106.42",
+  "configuration": "[Kr] 4d10",
+  "meltingC": 1554.9,
+  "boilingC": 2962.9,
+  "density": 12.0,
+  "electronegativity": 2.2,
+  "crustPpm": 0.015,
+  "stateAt20C": "solid",
+  "discovered": "1803",
+  "discoveredBy": "William Hyde Wollaston",
+  "uses": "Vehicle catalytic converters, ceramic capacitors, jewellery, white gold and dental alloys",
+  "mainOre": "Platinum-group ores; braggite; byproduct of nickel and copper refining",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Palladium",
+    "url": "https://periodic-table.rsc.org/element/46/palladium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ag": {
+  "atomicWeight": "107.87",
+  "configuration": "[Kr] 4d10 5s1",
+  "meltingC": 961.8,
+  "boilingC": 2161.9,
+  "density": 10.501,
+  "electronegativity": 1.93,
+  "crustPpm": 0.075,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Jewellery, tableware, mirrors, solders, electrical contacts and batteries",
+  "mainOre": "Byproduct of lead-zinc, copper and gold ores; argentite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Silver",
+    "url": "https://periodic-table.rsc.org/element/47/silver"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Cd": {
+  "atomicWeight": "112.41",
+  "configuration": "[Kr] 4d10 5s2",
+  "meltingC": 321.1,
+  "boilingC": 766.9,
+  "density": 8.69,
+  "electronegativity": 1.69,
+  "crustPpm": 0.15,
+  "stateAt20C": "solid",
+  "discovered": "1817",
+  "discoveredBy": "Friedrich Stromeyer",
+  "uses": "Nickel-cadmium batteries, protective coatings, pigments and cadmium telluride solar cells",
+  "mainOre": "Byproduct of zinc smelting, from sphalerite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Cadmium",
+    "url": "https://periodic-table.rsc.org/element/48/cadmium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "In": {
+  "atomicWeight": "114.82",
+  "configuration": "[Kr] 4d10 5s2 5p1",
+  "meltingC": 156.6,
+  "boilingC": 2071.9,
+  "density": 7.31,
+  "electronegativity": 1.78,
+  "crustPpm": 0.25,
+  "stateAt20C": "solid",
+  "discovered": "1863",
+  "discoveredBy": "Ferdinand Reich and Hieronymous Theodor Richter",
+  "uses": "Indium tin oxide for flat screens and touch panels; also solders and semiconductors",
+  "mainOre": "Byproduct of zinc refining, from sphalerite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Indium",
+    "url": "https://periodic-table.rsc.org/element/49/indium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Sn": {
+  "atomicWeight": "118.71",
+  "configuration": "[Kr] 4d10 5s2 5p2",
+  "meltingC": 231.9,
+  "boilingC": 2601.9,
+  "density": 7.287,
+  "electronegativity": 1.96,
+  "crustPpm": 2.3,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Tinplate for cans, solder, bronze and pewter, chemicals, and float-glass making",
+  "mainOre": "Cassiterite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Tin",
+    "url": "https://periodic-table.rsc.org/element/50/tin"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Sb": {
+  "atomicWeight": "121.76",
+  "configuration": "[Kr] 4d10 5s2 5p3",
+  "meltingC": 630.6,
+  "boilingC": 1586.9,
+  "density": 6.685,
+  "electronegativity": 2.05,
+  "crustPpm": 0.2,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Flame retardants, hardening lead for batteries and bullets, and infrared detectors",
+  "mainOre": "Stibnite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Antimony",
+    "url": "https://periodic-table.rsc.org/element/51/antimony"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Te": {
+  "atomicWeight": "127.60",
+  "configuration": "[Kr] 4d10 5s2 5p4",
+  "meltingC": 449.5,
+  "boilingC": 987.9,
+  "density": 6.232,
+  "electronegativity": 2.1,
+  "crustPpm": 0.001,
+  "stateAt20C": "solid",
+  "discovered": "1783",
+  "discoveredBy": "Franz-Joseph Müller von Reichenstein",
+  "uses": "Solar cells, easier-to-machine copper and steel, rubber vulcanizing and tinted glass",
+  "mainOre": "Copper refinery anode slimes",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Tellurium",
+    "url": "https://periodic-table.rsc.org/element/52/tellurium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "I": {
+  "atomicWeight": "126.90",
+  "configuration": "[Kr] 4d10 5s2 5p5",
+  "meltingC": 113.7,
+  "boilingC": 184.4,
+  "density": 4.93,
+  "electronegativity": 2.66,
+  "crustPpm": 0.45,
+  "stateAt20C": "solid",
+  "discovered": "1811",
+  "discoveredBy": "Bernard Courtois",
+  "uses": "Medicines, disinfectants, animal feed supplements, catalysts, dyes and polarizing films for displays",
+  "mainOre": "Iodate in nitrate ores; oil and gas brines",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Iodine",
+    "url": "https://periodic-table.rsc.org/element/53/iodine"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Xe": {
+  "atomicWeight": "131.29",
+  "configuration": "[Kr] 4d10 5s2 5p6",
+  "meltingC": -111.8,
+  "boilingC": -108.1,
+  "density": 0.005887,
+  "electronegativity": 2.6,
+  "crustPpm": 3e-05,
+  "stateAt20C": "gas",
+  "discovered": "1898",
+  "discoveredBy": "William Ramsay and Morris Travers",
+  "uses": "Flash and germ-killing lamps, lasers, and ion engines for spacecraft",
+  "mainOre": "Distilled from liquid air",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Xenon",
+    "url": "https://periodic-table.rsc.org/element/54/xenon"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Cs": {
+  "atomicWeight": "132.91",
+  "configuration": "[Xe] 6s1",
+  "meltingC": 28.4,
+  "boilingC": 670.9,
+  "density": 1.873,
+  "electronegativity": 0.79,
+  "crustPpm": 3,
+  "stateAt20C": "solid",
+  "discovered": "1860",
+  "discoveredBy": "Gustav Kirchhoff and Robert Bunsen",
+  "uses": "Dense drilling fluids, atomic clocks, special optical glass and radiation detectors",
+  "mainOre": "Pollucite; also lepidolite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Caesium",
+    "url": "https://periodic-table.rsc.org/element/55/caesium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ba": {
+  "atomicWeight": "137.33",
+  "configuration": "[Xe] 6s2",
+  "meltingC": 726.9,
+  "boilingC": 1845.0,
+  "density": 3.62,
+  "electronegativity": 0.89,
+  "crustPpm": 425,
+  "stateAt20C": "solid",
+  "discovered": "1808",
+  "discoveredBy": "Humphry Davy",
+  "uses": "Weighting drilling muds for oil and gas wells; paint, glass and X-ray contrast meals",
+  "mainOre": "Baryte (barite); also witherite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Barium",
+    "url": "https://periodic-table.rsc.org/element/56/barium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "La": {
+  "atomicWeight": "138.91",
+  "configuration": "[Xe] 5d1 6s2",
+  "meltingC": 917.9,
+  "boilingC": 3463.9,
+  "density": 6.15,
+  "electronegativity": 1.1,
+  "crustPpm": 39,
+  "stateAt20C": "solid",
+  "discovered": "1839",
+  "discoveredBy": "Carl Gustaf Mosander",
+  "uses": "Nickel-metal hydride batteries, hydrogen-storing alloys and lighter flints",
+  "mainOre": "Bastnäsite and monazite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Lanthanum",
+    "url": "https://periodic-table.rsc.org/element/57/lanthanum"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Ce": {
+  "atomicWeight": "140.12",
+  "configuration": "[Xe] 4f1 5d1 6s2",
+  "meltingC": 797.9,
+  "boilingC": 3443.0,
+  "density": 6.77,
+  "electronegativity": 1.12,
+  "crustPpm": 66.5,
+  "stateAt20C": "solid",
+  "discovered": "1803",
+  "discoveredBy": "Jöns Jacob Berzelius and Wilhelm Hisinger",
+  "uses": "Catalytic converters, self-cleaning oven linings and lighter flints",
+  "mainOre": "Bastnäsite and monazite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Cerium",
+    "url": "https://periodic-table.rsc.org/element/58/cerium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Pr": {
+  "atomicWeight": "140.91",
+  "configuration": "[Xe] 4f3 6s2",
+  "meltingC": 930.9,
+  "boilingC": 3519.9,
+  "density": 6.77,
+  "electronegativity": 1.13,
+  "crustPpm": 9.2,
+  "stateAt20C": "solid",
+  "discovered": "1885",
+  "discoveredBy": "Carl Auer von Welsbach",
+  "uses": "Permanent magnets, strong magnesium alloys for aircraft engines, and colored glass and enamel",
+  "mainOre": "Bastnäsite and monazite",
+  "sources": [
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Pr+I&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&shells_out=on&level_out=on&e_out=0&unc_out=on"
+   },
+   {
+    "name": "Royal Society of Chemistry: Praseodymium",
+    "url": "https://periodic-table.rsc.org/element/59/praseodymium"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   }
+  ]
+ },
+ "Nd": {
+  "atomicWeight": "144.24",
+  "configuration": "[Xe] 4f4 6s2",
+  "meltingC": 1020.9,
+  "boilingC": 3073.8,
+  "density": 7.01,
+  "electronegativity": 1.14,
+  "crustPpm": 41.5,
+  "stateAt20C": "solid",
+  "discovered": "1885",
+  "discoveredBy": "Carl Auer von Welsbach",
+  "uses": "Strong iron-boron magnets for motors, wind turbines and speakers; lasers; tinted glass.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Neodymium",
+    "url": "https://periodic-table.rsc.org/element/60/neodymium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Pm": {
+  "atomicWeight": "[145]",
+  "configuration": "[Xe] 4f5 6s2",
+  "meltingC": 1041.8,
+  "boilingC": 2999.8,
+  "density": 7.26,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1945",
+  "discoveredBy": "Jacob A. Marinsky, Lawrence E. Glendenin and Charles D. Coryell",
+  "uses": "Mostly research; small nuclear batteries and radiation sources for gauges.",
+  "mainOre": "Made in reactors; separated from spent nuclear fuel",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Promethium",
+    "url": "https://periodic-table.rsc.org/element/61/promethium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Sm": {
+  "atomicWeight": "150.36",
+  "configuration": "[Xe] 4f6 6s2",
+  "meltingC": 1073.8,
+  "boilingC": 1793.8,
+  "density": 7.52,
+  "electronegativity": 1.17,
+  "crustPpm": 7.05,
+  "stateAt20C": "solid",
+  "discovered": "1879",
+  "discoveredBy": "Paul-Émile Lecoq de Boisbaudran",
+  "uses": "Heat-resistant samarium-cobalt magnets; neutron absorber in reactors; infrared-absorbing glass.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Samarium",
+    "url": "https://periodic-table.rsc.org/element/62/samarium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Eu": {
+  "atomicWeight": "151.96",
+  "configuration": "[Xe] 4f7 6s2",
+  "meltingC": 821.9,
+  "boilingC": 1528.8,
+  "density": 5.24,
+  "electronegativity": null,
+  "crustPpm": 2.0,
+  "stateAt20C": "solid",
+  "discovered": "1901",
+  "discoveredBy": "Eugène-Anatole Demarçay",
+  "uses": "Red glow in lamps and banknote security inks; neutron absorber in control rods.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Europium",
+    "url": "https://periodic-table.rsc.org/element/63/europium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Gd": {
+  "atomicWeight": "157.25",
+  "configuration": "[Xe] 4f7 5d1 6s2",
+  "meltingC": 1312.8,
+  "boilingC": 3272.8,
+  "density": 7.9,
+  "electronegativity": 1.2,
+  "crustPpm": 6.2,
+  "stateAt20C": "solid",
+  "discovered": "1880",
+  "discoveredBy": "Jean Charles Galissard de Marignac",
+  "uses": "MRI contrast compounds; neutron absorber in reactors; additive in alloys and magnets.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Gadolinium",
+    "url": "https://periodic-table.rsc.org/element/64/gadolinium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Tb": {
+  "atomicWeight": "158.93",
+  "configuration": "[Xe] 4f9 6s2",
+  "meltingC": 1355.8,
+  "boilingC": 3229.8,
+  "density": 8.23,
+  "electronegativity": null,
+  "crustPpm": 1.2,
+  "stateAt20C": "solid",
+  "discovered": "1843",
+  "discoveredBy": "Carl Gustav Mosander",
+  "uses": "Lamps and X-ray imaging; alloys that change length in a magnetic field.",
+  "mainOre": "Monazite, bastnaesite and euxenite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Terbium",
+    "url": "https://periodic-table.rsc.org/element/65/terbium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Dy": {
+  "atomicWeight": "162.50",
+  "configuration": "[Xe] 4f10 6s2",
+  "meltingC": 1411.8,
+  "boilingC": 2566.8,
+  "density": 8.55,
+  "electronegativity": 1.22,
+  "crustPpm": 5.2,
+  "stateAt20C": "solid",
+  "discovered": "1886",
+  "discoveredBy": "Paul-Émile Lecoq de Boisbaudran",
+  "uses": "Helps neodymium magnets keep their strength when hot; halide lamps; reactor control rods.",
+  "mainOre": "Monazite and bastnaesite; also xenotime and fergusonite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Dysprosium",
+    "url": "https://periodic-table.rsc.org/element/66/dysprosium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Ho": {
+  "atomicWeight": "164.93",
+  "configuration": "[Xe] 4f11 6s2",
+  "meltingC": 1473.8,
+  "boilingC": 2699.8,
+  "density": 8.8,
+  "electronegativity": 1.23,
+  "crustPpm": 1.3,
+  "stateAt20C": "solid",
+  "discovered": "1878",
+  "discoveredBy": "Per Teodor Cleve; independently Marc Delafontaine and Louis Soret",
+  "uses": "Neutron absorber in nuclear reactors; some magnet alloys.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Holmium",
+    "url": "https://periodic-table.rsc.org/element/67/holmium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Er": {
+  "atomicWeight": "167.26",
+  "configuration": "[Xe] 4f12 6s2",
+  "meltingC": 1528.8,
+  "boilingC": 2867.8,
+  "density": 9.07,
+  "electronegativity": 1.24,
+  "crustPpm": 3.5,
+  "stateAt20C": "solid",
+  "discovered": "1843",
+  "discoveredBy": "Carl Gustav Mosander",
+  "uses": "Amplifies signals in optical fiber; pink tint in glass; infrared-absorbing safety glass.",
+  "mainOre": "Monazite and bastnaesite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Erbium",
+    "url": "https://periodic-table.rsc.org/element/68/erbium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Tm": {
+  "atomicWeight": "168.93",
+  "configuration": "[Xe] 4f13 6s2",
+  "meltingC": 1544.8,
+  "boilingC": 1949.8,
+  "density": 9.32,
+  "electronegativity": 1.25,
+  "crustPpm": 0.52,
+  "stateAt20C": "solid",
+  "discovered": "1879",
+  "discoveredBy": "Per Teodor Cleve",
+  "uses": "Surgical lasers; X-ray source for portable medical units.",
+  "mainOre": "Monazite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Thulium",
+    "url": "https://periodic-table.rsc.org/element/69/thulium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Yb": {
+  "atomicWeight": "173.05",
+  "configuration": "[Xe] 4f14 6s2",
+  "meltingC": 818.9,
+  "boilingC": 1195.8,
+  "density": 6.9,
+  "electronegativity": null,
+  "crustPpm": 3.2,
+  "stateAt20C": "solid",
+  "discovered": "1878",
+  "discoveredBy": "Jean Charles Galissard de Marignac",
+  "uses": "Tunable lasers, memory devices and industrial catalysts.",
+  "mainOre": "Monazite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Ytterbium",
+    "url": "https://periodic-table.rsc.org/element/70/ytterbium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Lu": {
+  "atomicWeight": "174.97",
+  "configuration": "[Xe] 4f14 5d1 6s2",
+  "meltingC": 1662.8,
+  "boilingC": 3401.8,
+  "density": 9.84,
+  "electronegativity": 1.27,
+  "crustPpm": 0.8,
+  "stateAt20C": "solid",
+  "discovered": "1907",
+  "discoveredBy": "Georges Urbain; independently Charles James",
+  "uses": "Mostly research; catalyst for cracking hydrocarbons in oil refining.",
+  "mainOre": "Monazite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Lutetium",
+    "url": "https://periodic-table.rsc.org/element/71/lutetium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+   }
+  ]
+ },
+ "Hf": {
+  "atomicWeight": "178.49",
+  "configuration": "[Xe] 4f14 5d2 6s2",
+  "meltingC": 2232.8,
+  "boilingC": 4602.9,
+  "density": 13.3,
+  "electronegativity": 1.3,
+  "crustPpm": 3.0,
+  "stateAt20C": "solid",
+  "discovered": "1923",
+  "discoveredBy": "George de Hevesy and Dirk Coster",
+  "uses": "Superalloys, reactor control rods, plasma torches and insulating layers in microchips.",
+  "mainOre": "Zircon and baddeleyite, recovered during zirconium processing",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Hafnium",
+    "url": "https://periodic-table.rsc.org/element/72/hafnium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf"
+   }
+  ]
+ },
+ "Ta": {
+  "atomicWeight": "180.95",
+  "configuration": "[Xe] 4f14 5d3 6s2",
+  "meltingC": 3016.8,
+  "boilingC": 5457.9,
+  "density": 16.4,
+  "electronegativity": 1.5,
+  "crustPpm": 2.0,
+  "stateAt20C": "solid",
+  "discovered": "1802",
+  "discoveredBy": "Anders Gustav Ekeberg",
+  "uses": "Compact capacitors for electronics; surgical implants; corrosion-resistant equipment; high-temperature alloys.",
+  "mainOre": "Columbite-tantalite; also a by-product of tin extraction",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Tantalum",
+    "url": "https://periodic-table.rsc.org/element/73/tantalum"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tantalum.pdf"
+   }
+  ]
+ },
+ "W": {
+  "atomicWeight": "183.84",
+  "configuration": "[Xe] 4f14 5d4 6s2",
+  "meltingC": 3421.8,
+  "boilingC": 5554.9,
+  "density": 19.3,
+  "electronegativity": 2.36,
+  "crustPpm": 1.25,
+  "stateAt20C": "solid",
+  "discovered": "1783",
+  "discoveredBy": "Juan and Fausto Elhuyar",
+  "uses": "Carbide cutting and drilling tools; steels and alloys; welding electrodes and heating elements.",
+  "mainOre": "Scheelite and wolframite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Tungsten",
+    "url": "https://periodic-table.rsc.org/element/74/tungsten"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf"
+   }
+  ]
+ },
+ "Re": {
+  "atomicWeight": "186.21",
+  "configuration": "[Xe] 4f14 5d5 6s2",
+  "meltingC": 3185.8,
+  "boilingC": 5595.9,
+  "density": 20.8,
+  "electronegativity": 1.9,
+  "crustPpm": 0.0007,
+  "stateAt20C": "solid",
+  "discovered": "1925",
+  "discoveredBy": "Walter Noddack, Ida Tacke and Otto Berg",
+  "uses": "Superalloys for turbine engine parts; platinum-rhenium catalysts for petroleum refining.",
+  "mainOre": "By-product of roasting molybdenum concentrates from porphyry copper deposits",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Rhenium",
+    "url": "https://periodic-table.rsc.org/element/75/rhenium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf"
+   }
+  ]
+ },
+ "Os": {
+  "atomicWeight": "190.23",
+  "configuration": "[Xe] 4f14 5d6 6s2",
+  "meltingC": 3032.8,
+  "boilingC": 5011.9,
+  "density": 22.59,
+  "electronegativity": 2.2,
+  "crustPpm": 0.0015,
+  "stateAt20C": "solid",
+  "discovered": "1803",
+  "discoveredBy": "Smithson Tennant",
+  "uses": "Very hard alloys for pen tips, pivots and electrical contacts; chemical catalyst.",
+  "mainOre": "Native osmium and osmium-iridium alloy; by-product of nickel refining",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Osmium",
+    "url": "https://periodic-table.rsc.org/element/76/osmium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Ir": {
+  "atomicWeight": "192.22",
+  "configuration": "[Xe] 4f14 5d7 6s2",
+  "meltingC": 2445.8,
+  "boilingC": 4427.9,
+  "density": 22.56,
+  "electronegativity": 2.2,
+  "crustPpm": 0.001,
+  "stateAt20C": "solid",
+  "discovered": "1803",
+  "discoveredBy": "Smithson Tennant",
+  "uses": "Spark plug contacts; hard, corrosion-resistant alloys with platinum and osmium.",
+  "mainOre": "Native metal in river sediments; by-product of nickel refining",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Iridium",
+    "url": "https://periodic-table.rsc.org/element/77/iridium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Pt": {
+  "atomicWeight": "195.08",
+  "configuration": "[Xe] 4f14 5d9 6s1",
+  "meltingC": 1768.4,
+  "boilingC": 3824.8,
+  "density": 21.46,
+  "electronegativity": 2.28,
+  "crustPpm": 0.005,
+  "stateAt20C": "solid",
+  "discovered": "Before 1492 (South America)",
+  "discoveredBy": null,
+  "uses": "Catalytic converters, chemical catalysts, jewelry, electronics and cancer drugs.",
+  "mainOre": "Cooperite and native platinum; by-product of copper and nickel refining",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Platinum",
+    "url": "https://periodic-table.rsc.org/element/78/platinum"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
+   }
+  ]
+ },
+ "Au": {
+  "atomicWeight": "196.97",
+  "configuration": "[Xe] 4f14 5d10 6s1",
+  "meltingC": 1064.2,
+  "boilingC": 2855.8,
+  "density": 19.282,
+  "electronegativity": 2.54,
+  "crustPpm": 0.004,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Bullion, jewelry and coinage; corrosion-free electrical contacts; dental alloys.",
+  "mainOre": "Native gold in veins and placers; by-product of copper ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Gold",
+    "url": "https://periodic-table.rsc.org/element/79/gold"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf"
+   }
+  ]
+ },
+ "Hg": {
+  "atomicWeight": "200.59",
+  "configuration": "[Xe] 4f14 5d10 6s2",
+  "meltingC": -38.8,
+  "boilingC": 356.7,
+  "density": 13.5336,
+  "electronegativity": 2.0,
+  "crustPpm": 0.085,
+  "stateAt20C": "liquid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Chemical catalysts and some electrical switches; many older uses are being phased out.",
+  "mainOre": "Cinnabar",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Mercury",
+    "url": "https://periodic-table.rsc.org/element/80/mercury"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-mercury.pdf"
+   }
+  ]
+ },
+ "Tl": {
+  "atomicWeight": "204.38",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p1",
+  "meltingC": 303.9,
+  "boilingC": 1472.8,
+  "density": 11.8,
+  "electronegativity": 1.62,
+  "crustPpm": 0.85,
+  "stateAt20C": "solid",
+  "discovered": "1861",
+  "discoveredBy": "William Crookes",
+  "uses": "Photoelectric cells, radiation detectors, infrared optics and heart imaging with a radioactive isotope.",
+  "mainOre": "By-product of copper, lead and zinc sulfide ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Thallium",
+    "url": "https://periodic-table.rsc.org/element/81/thallium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thallium.pdf"
+   }
+  ]
+ },
+ "Pb": {
+  "atomicWeight": "207.2",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p2",
+  "meltingC": 327.5,
+  "boilingC": 1748.8,
+  "density": 11.342,
+  "electronegativity": 2.33,
+  "crustPpm": 14.0,
+  "stateAt20C": "solid",
+  "discovered": "Known since antiquity",
+  "discoveredBy": null,
+  "uses": "Lead-acid batteries; also ammunition, cable sheathing and radiation shielding.",
+  "mainOre": "Galena",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Lead",
+    "url": "https://periodic-table.rsc.org/element/82/lead"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lead.pdf"
+   }
+  ]
+ },
+ "Bi": {
+  "atomicWeight": "208.98",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p3",
+  "meltingC": 271.4,
+  "boilingC": 1563.8,
+  "density": 9.79,
+  "electronegativity": 2.02,
+  "crustPpm": 0.0085,
+  "stateAt20C": "solid",
+  "discovered": "About 1500",
+  "discoveredBy": null,
+  "uses": "Stomach medicines, pearly pigments, low-melting alloys and lead-free solders.",
+  "mainOre": "By-product of lead ores; minerals include bismuthinite and native bismuth",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Bismuth",
+    "url": "https://periodic-table.rsc.org/element/83/bismuth"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Po": {
+  "atomicWeight": "[209]",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p4",
+  "meltingC": 253.9,
+  "boilingC": 961.9,
+  "density": 9.2,
+  "electronegativity": 2.0,
+  "crustPpm": 2e-10,
+  "stateAt20C": "solid",
+  "discovered": "1898",
+  "discoveredBy": "Marie and Pierre Curie",
+  "uses": "Antistatic devices, alpha-particle and neutron sources, and heat for space equipment.",
+  "mainOre": "Made by neutron bombardment of bismuth; traces in uranium ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Polonium",
+    "url": "https://periodic-table.rsc.org/element/84/polonium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "At": {
+  "atomicWeight": "[210]",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p5",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": 2.2,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1940",
+  "discoveredBy": "Dale R. Corson, Kenneth Ross MacKenzie and Emilio Segrè",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding bismuth with alpha particles",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Astatine",
+    "url": "https://periodic-table.rsc.org/element/85/astatine"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Rn": {
+  "atomicWeight": "[222]",
+  "configuration": "[Xe] 4f14 5d10 6s2 6p6",
+  "meltingC": -71.1,
+  "boilingC": -61.7,
+  "density": 0.00973,
+  "electronegativity": null,
+  "crustPpm": 4e-13,
+  "stateAt20C": "gas",
+  "discovered": "1900",
+  "discoveredBy": "Friedrich Ernst Dorn",
+  "uses": "Once sealed in tubes to treat tumors; safer treatments are now more common.",
+  "mainOre": "Forms as radium decays in rocks",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Radon",
+    "url": "https://periodic-table.rsc.org/element/86/radon"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Fr": {
+  "atomicWeight": "[223]",
+  "configuration": "[Rn] 7s1",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": 0.7,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1939",
+  "discoveredBy": "Marguerite Perey",
+  "uses": "None; its longest-lived isotope has a half-life of about 22 minutes.",
+  "mainOre": "Made by bombarding radium with neutrons or thorium with protons",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Francium",
+    "url": "https://periodic-table.rsc.org/element/87/francium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Ra": {
+  "atomicWeight": "[226]",
+  "configuration": "[Rn] 7s2",
+  "meltingC": 699.9,
+  "boilingC": null,
+  "density": 5.0,
+  "electronegativity": 0.9,
+  "crustPpm": 9e-07,
+  "stateAt20C": "solid",
+  "discovered": "1898",
+  "discoveredBy": "Marie and Pierre Curie",
+  "uses": "Radium-223 treats prostate cancer in bone; once used in luminous paint.",
+  "mainOre": "Uranium ores; now extracted from spent nuclear fuel",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Radium",
+    "url": "https://periodic-table.rsc.org/element/88/radium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Ac": {
+  "atomicWeight": "[227]",
+  "configuration": "[Rn] 6d1 7s2",
+  "meltingC": 1050.8,
+  "boilingC": 3197.8,
+  "density": 10.07,
+  "electronegativity": 1.1,
+  "crustPpm": 5.5e-10,
+  "stateAt20C": "solid",
+  "discovered": "1899",
+  "discoveredBy": "André Debierne",
+  "uses": "Alpha-particle source, mostly for research.",
+  "mainOre": "Made by neutron bombardment of radium-226; traces in uranium ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Actinium",
+    "url": "https://periodic-table.rsc.org/element/89/actinium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "Th": {
+  "atomicWeight": "232.04",
+  "configuration": "[Rn] 6d2 7s2",
+  "meltingC": 1749.8,
+  "boilingC": 4787.9,
+  "density": 11.72,
+  "electronegativity": 1.3,
+  "crustPpm": 9.6,
+  "stateAt20C": "solid",
+  "discovered": "1829",
+  "discoveredBy": "Jöns Jacob Berzelius",
+  "uses": "Strengthens magnesium alloys; oxide catalyst; possible nuclear fuel.",
+  "mainOre": "Monazite; also thorite and thorianite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Thorium",
+    "url": "https://periodic-table.rsc.org/element/90/thorium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "USGS Mineral Commodity Summaries 2026",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-thorium.pdf"
+   }
+  ]
+ },
+ "Pa": {
+  "atomicWeight": "231.04",
+  "configuration": "[Rn] 5f2 6d1 7s2",
+  "meltingC": 1571.8,
+  "boilingC": null,
+  "density": 15.37,
+  "electronegativity": 1.5,
+  "crustPpm": 1.4e-06,
+  "stateAt20C": "solid",
+  "discovered": "1913",
+  "discoveredBy": "Kasimir Fajans and Otto Göhring",
+  "uses": "Little used outside research.",
+  "mainOre": "Spent nuclear fuel; traces in uranium ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Protactinium",
+    "url": "https://periodic-table.rsc.org/element/91/protactinium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   }
+  ]
+ },
+ "U": {
+  "atomicWeight": "238.03",
+  "configuration": "[Rn] 5f3 6d1 7s2",
+  "meltingC": 1134.8,
+  "boilingC": 4130.9,
+  "density": 19.1,
+  "electronegativity": 1.38,
+  "crustPpm": 2.7,
+  "stateAt20C": "solid",
+  "discovered": "1789",
+  "discoveredBy": "Martin Heinrich Klaproth",
+  "uses": "Nuclear power fuel and weapons; depleted uranium for counterweights, ammunition and armor.",
+  "mainOre": "Uraninite (pitchblende), brannerite and carnotite",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW abridged standard atomic weights",
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Uranium",
+    "url": "https://periodic-table.rsc.org/element/92/uranium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC Handbook 97th ed. crust table, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Np": {
+  "atomicWeight": "[237]",
+  "configuration": "[Rn] 5f4 6d1 7s2",
+  "meltingC": 643.9,
+  "boilingC": 3901.8,
+  "density": 20.25,
+  "electronegativity": 1.36,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1940",
+  "discoveredBy": "Edwin McMillan and Philip Abelson",
+  "uses": "Neutron detectors; otherwise mostly research.",
+  "mainOre": "Spent nuclear fuel; traces in uranium ores",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Neptunium",
+    "url": "https://periodic-table.rsc.org/element/93/neptunium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Pu": {
+  "atomicWeight": "[244]",
+  "configuration": "[Rn] 5f6 7s2",
+  "meltingC": 639.9,
+  "boilingC": 3227.8,
+  "density": 19.84,
+  "electronegativity": 1.28,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1940",
+  "discoveredBy": "Glenn Seaborg and colleagues",
+  "uses": "Nuclear weapons, reactor fuel and power sources for space missions.",
+  "mainOre": "Made by irradiating uranium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Plutonium",
+    "url": "https://periodic-table.rsc.org/element/94/plutonium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Am": {
+  "atomicWeight": "[243]",
+  "configuration": "[Rn] 5f7 7s2",
+  "meltingC": 1175.8,
+  "boilingC": 2010.8,
+  "density": 12.0,
+  "electronegativity": 1.3,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1944",
+  "discoveredBy": "Glenn Seaborg and colleagues",
+  "uses": "Household smoke alarms.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Americium",
+    "url": "https://periodic-table.rsc.org/element/95/americium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Cm": {
+  "atomicWeight": "[247]",
+  "configuration": "[Rn] 5f7 6d1 7s2",
+  "meltingC": 1344.8,
+  "boilingC": 3126.8,
+  "density": 13.51,
+  "electronegativity": 1.3,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1944",
+  "discoveredBy": "Glenn Seaborg and colleagues",
+  "uses": "Power for electrical equipment on space missions.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Curium",
+    "url": "https://periodic-table.rsc.org/element/96/curium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Bk": {
+  "atomicWeight": "[247]",
+  "configuration": "[Rn] 5f9 7s2",
+  "meltingC": 986.0,
+  "boilingC": null,
+  "density": 14.78,
+  "electronegativity": 1.3,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1949",
+  "discoveredBy": "Stanley Thompson, Albert Ghiorso and Glenn Seaborg",
+  "uses": "No commercial use; research only.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Berkelium",
+    "url": "https://periodic-table.rsc.org/element/97/berkelium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   },
+   {
+    "name": "CRC and Lange handbook melting points, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Melting_points_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Cf": {
+  "atomicWeight": "[251]",
+  "configuration": "[Rn] 5f10 7s2",
+  "meltingC": 899.9,
+  "boilingC": null,
+  "density": 15.1,
+  "electronegativity": 1.3,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1950",
+  "discoveredBy": "Stanley Thompson, Kenneth Street Jr., Albert Ghiorso and Glenn Seaborg",
+  "uses": "Neutron source for metal detectors, oil-well surveys and finding metal fatigue.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Californium",
+    "url": "https://periodic-table.rsc.org/element/98/californium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Es": {
+  "atomicWeight": "[252]",
+  "configuration": "[Rn] 5f11 7s2",
+  "meltingC": 859.9,
+  "boilingC": null,
+  "density": 8.84,
+  "electronegativity": 1.3,
+  "crustPpm": null,
+  "stateAt20C": "solid",
+  "discovered": "1952",
+  "discoveredBy": "Albert Ghiorso and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Einsteinium",
+    "url": "https://periodic-table.rsc.org/element/99/einsteinium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "CRC and Lange handbook densities, as tabulated by Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Densities_of_the_elements_(data_page)"
+   }
+  ]
+ },
+ "Fm": {
+  "atomicWeight": "[257]",
+  "configuration": "[Rn] 5f12 7s2",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1953",
+  "discoveredBy": "Albert Ghiorso and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by neutron bombardment of plutonium in reactors",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Fermium",
+    "url": "https://periodic-table.rsc.org/element/100/fermium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "Md": {
+  "atomicWeight": "[258]",
+  "configuration": "[Rn] 5f13 7s2",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1955",
+  "discoveredBy": "Albert Ghiorso and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding einsteinium with alpha particles",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Mendelevium",
+    "url": "https://periodic-table.rsc.org/element/101/mendelevium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   }
+  ]
+ },
+ "No": {
+  "atomicWeight": "[259]",
+  "configuration": "[Rn] 5f14 7s2",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1965",
+  "discoveredBy": "Teams at Dubna and Berkeley",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding curium with carbon",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Nobelium",
+    "url": "https://periodic-table.rsc.org/element/102/nobelium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Lr": {
+  "atomicWeight": "[266]",
+  "configuration": "[Rn] 5f14 7s2 7p1",
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1961",
+  "discoveredBy": "Teams at Berkeley and Dubna",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding californium with boron",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Lawrencium",
+    "url": "https://periodic-table.rsc.org/element/103/lawrencium"
+   },
+   {
+    "name": "NIST Atomic Spectra Database, ground states",
+    "url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Nd-Og+I&units=1&format=1&at_num_out=on&el_name_out=on&shells_out=on&conf_out=on&submit=Retrieve+Data"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Rf": {
+  "atomicWeight": "[267]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1964",
+  "discoveredBy": "Teams at Dubna and Berkeley",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding californium with carbon",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Rutherfordium",
+    "url": "https://periodic-table.rsc.org/element/104/rutherfordium"
+   }
+  ]
+ },
+ "Db": {
+  "atomicWeight": "[268]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1968 to 1970",
+  "discoveredBy": "Teams at Dubna and Berkeley",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding californium with nitrogen",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Dubnium",
+    "url": "https://periodic-table.rsc.org/element/105/dubnium"
+   }
+  ]
+ },
+ "Sg": {
+  "atomicWeight": "[269]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1974",
+  "discoveredBy": "Albert Ghiorso and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding californium with oxygen",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Seaborgium",
+    "url": "https://periodic-table.rsc.org/element/106/seaborgium"
+   }
+  ]
+ },
+ "Bh": {
+  "atomicWeight": "[270]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1981",
+  "discoveredBy": "Peter Armbruster, Gottfried Münzenberg and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding bismuth with chromium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Bohrium",
+    "url": "https://periodic-table.rsc.org/element/107/bohrium"
+   }
+  ]
+ },
+ "Hs": {
+  "atomicWeight": "[271]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1984",
+  "discoveredBy": "Peter Armbruster, Gottfried Münzenberg and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding lead with iron",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Hassium",
+    "url": "https://periodic-table.rsc.org/element/108/hassium"
+   }
+  ]
+ },
+ "Mt": {
+  "atomicWeight": "[276]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1982",
+  "discoveredBy": "Peter Armbruster, Gottfried Münzenberg and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding bismuth with iron",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Meitnerium",
+    "url": "https://periodic-table.rsc.org/element/109/meitnerium"
+   }
+  ]
+ },
+ "Ds": {
+  "atomicWeight": "[282]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1994",
+  "discoveredBy": "Sigurd Hofmann, Peter Armbruster and Gottfried Münzenberg",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by fusing nickel and lead",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Darmstadtium",
+    "url": "https://periodic-table.rsc.org/element/110/darmstadtium"
+   }
+  ]
+ },
+ "Rg": {
+  "atomicWeight": "[282]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1994",
+  "discoveredBy": "Sigurd Hofmann, Peter Armbruster, Gottfried Münzenberg and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by fusing nickel and bismuth",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Roentgenium",
+    "url": "https://periodic-table.rsc.org/element/111/roentgenium"
+   }
+  ]
+ },
+ "Cn": {
+  "atomicWeight": "[286]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1996",
+  "discoveredBy": "Sigurd Hofmann and colleagues",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by fusing zinc and lead",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Copernicium",
+    "url": "https://periodic-table.rsc.org/element/112/copernicium"
+   }
+  ]
+ },
+ "Nh": {
+  "atomicWeight": "[286]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "2004",
+  "discoveredBy": "Kosuke Morita's team at RIKEN, Japan",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by fusing zinc and bismuth",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Nihonium",
+    "url": "https://periodic-table.rsc.org/element/113/nihonium"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Fl": {
+  "atomicWeight": "[291]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "1999",
+  "discoveredBy": "Teams at Dubna and Lawrence Livermore",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding plutonium with calcium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Flerovium",
+    "url": "https://periodic-table.rsc.org/element/114/flerovium"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Mc": {
+  "atomicWeight": "[286]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "2003",
+  "discoveredBy": "Teams at Dubna, Lawrence Livermore and Oak Ridge",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding americium with calcium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Moscovium",
+    "url": "https://periodic-table.rsc.org/element/115/moscovium"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Lv": {
+  "atomicWeight": "[293]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "2000",
+  "discoveredBy": "Teams at Dubna and Lawrence Livermore",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding curium with calcium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Livermorium",
+    "url": "https://periodic-table.rsc.org/element/116/livermorium"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Ts": {
+  "atomicWeight": "[294]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "2010",
+  "discoveredBy": "Teams at Dubna, Lawrence Livermore and Oak Ridge",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding berkelium with calcium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Tennessine",
+    "url": "https://periodic-table.rsc.org/element/117/tennessine"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ },
+ "Og": {
+  "atomicWeight": "[295]",
+  "configuration": null,
+  "meltingC": null,
+  "boilingC": null,
+  "density": null,
+  "electronegativity": null,
+  "crustPpm": null,
+  "stateAt20C": null,
+  "discovered": "2006",
+  "discoveredBy": "Teams at Dubna and Lawrence Livermore",
+  "uses": "No uses outside research.",
+  "mainOre": "Made by bombarding californium with calcium",
+  "sources": [
+   {
+    "name": "PubChem periodic table data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON"
+   },
+   {
+    "name": "CIAAW radioactive elements",
+    "url": "https://ciaaw.org/radioactive-elements.htm"
+   },
+   {
+    "name": "Royal Society of Chemistry: Oganesson",
+    "url": "https://periodic-table.rsc.org/element/118/oganesson"
+   },
+   {
+    "name": "Wikipedia: Discovery of chemical elements",
+    "url": "https://en.wikipedia.org/wiki/Discovery_of_chemical_elements"
+   }
+  ]
+ }
+}

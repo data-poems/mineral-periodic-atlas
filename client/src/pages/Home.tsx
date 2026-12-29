@@ -12,7 +12,10 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
+import { ElementFactsPanel, PartnerList } from "@/components/ElementFactsPanel";
+import { FactList } from "@/components/FactList";
 import LocalityMap from "@/components/LocalityMap";
+import { loadAtlasData, type AtlasData, type MineralDetails } from "@/lib/atlasData";
 import { parseAtlasQuery, serializeAtlasQuery, type AtlasQuery } from "@/lib/atlasState";
 import {
   elements,
@@ -25,6 +28,8 @@ import {
   type MineralFamily,
 } from "@/lib/mineralData";
 import { absenceReason } from "@/lib/absence";
+import { formatRange } from "@/lib/format";
+import { partnersOf, tintFor } from "@/lib/network";
 import { matchesMineralFilters, mineralIsReachable } from "@/lib/mineralFilters";
 import { connectionSymbols, distinctiveElement, listsMineralForElement, mineralCountLabel } from "@/lib/occupancy";
 import { searchElements } from "@/lib/elementSearch";
@@ -130,12 +135,15 @@ export default function Home() {
   const [hardnessFilter, setHardnessFilter] = useState<"all" | HardnessBand>(() => initialChoice(initialQuery.hardness, hardnessOptions.map((option) => option.id), "all"));
   const [crystalFilter, setCrystalFilter] = useState<"all" | CrystalSystem>(() => initialChoice(initialQuery.crystal, crystalOptions, "all"));
   const [colorFilter, setColorFilter] = useState<"all" | ColorGroup>(() => initialChoice(initialQuery.color, colorOptions, "all"));
-  const [lineGeometry, setLineGeometry] = useState<Array<{ symbol: string; x1: number; y1: number; x2: number; y2: number; family: MineralFamily; weight: number }>>([]);
+  const [atlasData, setAtlasData] = useState<AtlasData | null>(null);
+  const [atlasDataFailed, setAtlasDataFailed] = useState(false);
+  const [lineGeometry, setLineGeometry] = useState<Array<{ symbol: string; x1: number; y1: number; x2: number; y2: number; color: string; width: number }>>([]);
 
   const appRef = useRef<HTMLElement | null>(null);
   const gridRef = useRef<HTMLDivElement | null>(null);
   const familyStripRef = useRef<HTMLDivElement | null>(null);
   const tableScrollRef = useRef<HTMLDivElement | null>(null);
+  const detailScrollRef = useRef<HTMLDivElement | null>(null);
   const elementRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const isInitialUrlSync = useRef(true);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
@@ -148,6 +156,17 @@ export default function Home() {
   useLayoutEffect(() => {
     return keepHorizontallyVisible(tableScrollRef.current, elementRefs.current[pinnedSymbol] ?? null);
   }, [pinnedSymbol]);
+
+  // A mineral chosen from the map or a link can sit below the fold of the panel.
+  // This moves the panel only, never the page.
+  useEffect(() => {
+    const panel = detailScrollRef.current;
+    const card = panel?.querySelector<HTMLElement>('.mineral-select[aria-pressed="true"]')?.closest<HTMLElement>(".mineral-card");
+    if (!panel || !card || panel.scrollHeight <= panel.clientHeight) return;
+    const outer = panel.getBoundingClientRect();
+    const inner = card.getBoundingClientRect();
+    if (inner.top < outer.top || inner.bottom > outer.bottom) panel.scrollTop += inner.top - outer.top;
+  }, [atlasData, pinnedMineral, pinnedSymbol]);
 
   const activeSymbol = hoveredSymbol ?? pinnedSymbol;
   const activeElement = elements.find((item) => item.symbol === activeSymbol) ?? null;
@@ -205,10 +224,42 @@ export default function Home() {
     return focused ? [focused] : elementMinerals;
   }, [activeMineralId, elementMinerals]);
 
-  const connections = useMemo(
-    () => connectionSymbols(visibleMinerals, activeSymbol, activeMineralId),
-    [activeMineralId, activeSymbol, visibleMinerals],
+  useEffect(() => {
+    let current = true;
+    loadAtlasData().then(
+      (data) => { if (current) setAtlasData(data); },
+      () => {
+        if (!current) return;
+        setAtlasDataFailed(true);
+        setUiError("Element and mineral details did not load. Reload the page to try again.");
+      },
+    );
+    return () => { current = false; };
+  }, []);
+
+  const partners = useMemo(
+    () => atlasData ? partnersOf(atlasData.network, activeSymbol) : [],
+    [activeSymbol, atlasData],
   );
+  // The full species list has no families or traits, so a filter or a chosen mineral
+  // falls back to the minerals in this atlas.
+  const wholeList = !activeMineralId && !compareMode && family === "all" && !activeAdvancedFilters && !atlasDataFailed;
+  const usesNetwork = wholeList && partners.length > 0;
+
+  const connections = useMemo(() => {
+    const links = new Map<string, { count: number; color: string; width: number; tint: number | null; line: boolean }>();
+    if (usesNetwork) {
+      // Up to 70 partners: shading reads better than a web of lines.
+      partners.forEach((partner) => links.set(partner.symbol, {
+        count: partner.count, color: "", width: 0, tint: tintFor(partner.share), line: false,
+      }));
+      return links;
+    }
+    connectionSymbols(visibleMinerals, activeSymbol, activeMineralId).forEach((link, symbol) => links.set(symbol, {
+      count: link.count, color: familyColor(link.family), width: 1.2 + Math.min(link.count, 4) * 0.45, tint: null, line: true,
+    }));
+    return links;
+  }, [activeMineralId, activeSymbol, partners, usesNetwork, visibleMinerals]);
 
   const dataIssues = useMemo(() => {
     const symbols = new Set(elements.map((item) => item.symbol));
@@ -301,7 +352,7 @@ export default function Home() {
       const y1 = sourceBox.top - gridBox.top + sourceBox.height / 2;
       const next = Array.from(connections.entries()).flatMap(([symbol, meta]) => {
         const target = elementRefs.current[symbol];
-        if (!target) return [];
+        if (!target || !meta.line) return [];
         const targetBox = target.getBoundingClientRect();
         return [{
           symbol,
@@ -309,8 +360,8 @@ export default function Home() {
           y1,
           x2: targetBox.left - gridBox.left + targetBox.width / 2,
           y2: targetBox.top - gridBox.top + targetBox.height / 2,
-          family: meta.family,
-          weight: meta.count,
+          color: meta.color,
+          width: meta.width,
         }];
       });
       setLineGeometry(next);
@@ -567,41 +618,46 @@ export default function Home() {
                     <g key={`${activeSymbol}-${line.symbol}`}>
                       <path
                         d={linePath(line, index)}
-                        stroke={familyColor(line.family)}
-                        strokeWidth={1.2 + Math.min(line.weight, 4) * 0.45}
+                        stroke={line.color}
+                        strokeWidth={line.width}
                         className="connection-path"
                         filter="url(#lineGlow)"
                       />
-                      <circle cx={line.x2} cy={line.y2} r="3" fill={familyColor(line.family)} className="endpoint" />
+                      <circle cx={line.x2} cy={line.y2} r="3" fill={line.color} className="endpoint" />
                     </g>
                   ))}
                 </svg>
 
                 {elements.map((item) => {
                   const isActive = item.symbol === activeSymbol;
-                  const isConnected = connections.has(item.symbol);
-                  const compareIndex = compareMode ? compareSymbols.indexOf(item.symbol) : -1;
                   const mineralCount = mineralCounts.get(item.symbol) ?? 0;
-                  const isListed = mineralCount > 0 || variableCounts.has(item.symbol);
+                  const link = connections.get(item.symbol);
+                  // Every number on the table counts the same thing: known species, or the
+                  // minerals in this atlas once a filter or a mineral is chosen.
+                  const speciesCount = atlasData?.network.elements[item.symbol] ?? 0;
+                  const cellCount = !wholeList ? mineralCount : usesNetwork && item.symbol !== activeSymbol ? 0 : speciesCount;
+                  const isConnected = link !== undefined;
+                  const compareIndex = compareMode ? compareSymbols.indexOf(item.symbol) : -1;
+                  const isListed = cellCount > 0 || mineralCount > 0 || variableCounts.has(item.symbol);
                   const isDimmed = !isActive && !isConnected && (hasRelationships || !isListed);
                   return (
                     <button
                       key={item.symbol}
                       ref={(node) => { elementRefs.current[item.symbol] = node; }}
-                      className={`element-cell kind-${item.kind}${isActive ? " is-active" : ""}${isConnected ? " is-connected" : ""}${isDimmed ? " is-dimmed" : ""}${compareIndex === 0 ? " compare-a" : ""}${compareIndex === 1 ? " compare-b" : ""}`}
-                      style={{ gridColumn: item.col, gridRow: item.row }}
+                      className={`element-cell kind-${item.kind}${isActive ? " is-active" : ""}${isConnected ? link.tint === null ? " is-connected" : " is-shaded" : ""}${isDimmed ? " is-dimmed" : ""}${compareIndex === 0 ? " compare-a" : ""}${compareIndex === 1 ? " compare-b" : ""}`}
+                      style={{ gridColumn: item.col, gridRow: item.row, ...(link?.tint != null ? { "--tint": `${link.tint}%` } : {}) } as React.CSSProperties}
                       onMouseEnter={() => setHoveredSymbol(item.symbol)}
                       onMouseLeave={() => setHoveredSymbol(null)}
                       onFocus={() => setHoveredSymbol(item.symbol)}
                       onBlur={() => setHoveredSymbol(null)}
                       onClick={() => chooseElement(item.symbol)}
-                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCountLabel(mineralCount, variableCounts.get(item.symbol) ?? 0)}`}
+                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCountLabel(mineralCount, variableCounts.get(item.symbol) ?? 0)}${speciesCount ? `, in ${speciesCount} known species` : ""}`}
                       aria-pressed={pinnedSymbol === item.symbol}
                     >
                       <span className="atomic-number">{item.number}</span>
                       {isConnected
-                        ? <span className="link-count" title={`${connections.get(item.symbol)?.count ?? 0} shared minerals`}>×{connections.get(item.symbol)?.count}</span>
-                        : mineralCount > 0 && <span className="mineral-count" title={`${mineralCount} matching minerals`}>{mineralCount}</span>}
+                        ? <span className="link-count" title={`${link.count} shared ${usesNetwork ? "species" : "minerals"}`}>{usesNetwork ? "" : "×"}{link.count}</span>
+                        : cellCount > 0 && <span className="mineral-count" title={`${cellCount} ${wholeList ? "species" : "matching minerals"}`}>{cellCount}</span>}
                       <strong>{item.symbol}</strong>
                     </button>
                   );
@@ -615,7 +671,7 @@ export default function Home() {
               {Object.entries(kindLabels).map(([kind, label]) => (
                 <span key={kind}><i className={`legend-swatch kind-${kind}`} />{label}</span>
               ))}
-              <span className="legend-note"><Info size={12} /> Formula elements · focus a mineral to see variable occupants</span>
+              <span className="legend-note">{usesNetwork ? `Numbers: species shared with ${activeElement?.name}` : wholeList ? "Numbers: known mineral species" : "Numbers: minerals in this atlas"}</span>
             </div>
           </section>
 
@@ -635,6 +691,10 @@ export default function Home() {
               </div>
             )}
 
+            <div className="detail-scroll" ref={detailScrollRef}>
+            {activeElement && atlasData?.facts[activeSymbol] && <ElementFactsPanel facts={atlasData.facts[activeSymbol]} />}
+            {atlasData && partners.length > 0 && <PartnerList partners={partners} network={atlasData.network} onChoose={chooseElement} />}
+
             {activeElement && (
               <div className="detail-heading">
                 <span>Minerals</span>
@@ -647,6 +707,7 @@ export default function Home() {
                 <MineralCard
                   key={mineral.id}
                   mineral={mineral}
+                  details={atlasData?.details[mineral.id] ?? null}
                   occupancy={listsMineralForElement(mineral, activeSymbol) ?? "required"}
                   active={activeMineralId === mineral.id}
                   pinned={pinnedMineral === mineral.id}
@@ -664,6 +725,7 @@ export default function Home() {
                   <button onClick={() => { setFamily("all"); clearAdvancedFilters(); }}>Clear all filters <ChevronRight size={14} /></button>
                 </div>
               ))}
+            </div>
             </div>
 
             <button className="reset-button" onClick={() => {
@@ -706,6 +768,7 @@ export default function Home() {
 
 function MineralCard({
   mineral,
+  details,
   occupancy,
   active,
   pinned,
@@ -714,6 +777,7 @@ function MineralCard({
   onClick,
 }: {
   mineral: MineralData;
+  details: MineralDetails | null;
   occupancy: "required" | "substitute";
   active: boolean;
   pinned: boolean;
@@ -746,7 +810,7 @@ function MineralCard({
           <img src={publicUrl(mineral.image)} alt={mineral.imageAlt ?? `${mineral.name} mineral specimen`} />
         </span>
       ) : <span className="mineral-gem" aria-hidden="true" />}
-      <span className="mineral-copy">
+      <div className="mineral-copy">
         <span className="mineral-topline"><strong>{mineral.name}</strong><em>{occupancy === "substitute" ? "Variable" : meta.label}</em></span>
         <span className="formula">{mineral.formula}</span>
         <small id={`mineral-summary-${mineral.id}`}>{mineral.note}</small>
@@ -757,6 +821,29 @@ function MineralCard({
         </span>
         {mineral.locality && (
           <span className="locality"><MapPin size={12} /> {mineral.locality}{mineral.country ? `, ${mineral.country}` : ""}</span>
+        )}
+        {pinned && details && (
+          <div className="mineral-details">
+            <FactList items={[
+              ["Density", formatRange(details.density, "g/cm³")],
+              ["Luster", details.luster],
+              ["Streak", details.streak],
+              ["Cleavage", details.cleavage],
+              ["Clarity", details.transparency],
+            ]} />
+            <FactList wide items={[
+              ["Forms", details.forms],
+              ["Used for", details.uses],
+              ["Found with", details.foundWith.join(", ")],
+              ["Name", details.nameOrigin],
+            ]} />
+            <span className="fact-sources">{[
+              ...details.sources,
+              ...(details.usesSource && !details.sources.some((source) => source.url === details.usesSource) ? [{ name: "Uses", url: details.usesSource }] : []),
+            ].filter((source) => source.url !== mineral.sourceUrl).map((source) => (
+              <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.name}</a>
+            ))}</span>
+          </div>
         )}
         {active && (mineral.localityContext || mineral.sourceUrl || mineral.imageSourceUrl || mineral.substitutes?.length) && (
           <span className="locality-detail">
@@ -771,7 +858,7 @@ function MineralCard({
             </span>}
           </span>
         )}
-      </span>
+      </div>
       <ChevronRight className="card-arrow" size={15} />
     </article>
   );
