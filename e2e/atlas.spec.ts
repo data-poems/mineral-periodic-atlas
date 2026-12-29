@@ -244,6 +244,10 @@ test("focusing a mineral card previews it without marking it selected or losing 
   await expect(source).toBeFocused();
   await expect(select).toHaveAttribute("aria-pressed", "false");
   expect(queryValue(page, "mineral")).toBeNull();
+  // The photo's license and original come next, then focus leaves the card.
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".mineral-card.active").getByRole("link", { name: "Original photo" })).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(source).toHaveCount(0);
 });
