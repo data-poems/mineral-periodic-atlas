@@ -654,7 +654,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 @media (min-width: 1181px) and (max-width: 1320px) { .periodic-grid { min-width: 0; grid-template-columns: repeat(18, minmax(38px, 1fr)); } .series-label { letter-spacing: 0; } }
 /* Lines cross the other cells and stop at the edge of the ones they join. */
 .element-cell.is-linked { z-index: 6; }
-.table-stage .filter-chip:not(.active, :hover) { background: #0d120f; }
+.table-stage .filter-chip { background: #0d120f; box-shadow: 0 0 0 6px #0d120f; }
+.table-stage .filter-chip.active, .table-stage .filter-chip:hover { position: relative; z-index: 1; background: #1b201c; }
 .partner-note { margin: 8px 0 0; color: #979d94; font-size: 12px; line-height: 1.4; }
 @media (max-width: 600px) { .projection-status { display: none; } }
 .mineral-photo-large { display: block; width: 100%; aspect-ratio: 4 / 3; margin-bottom: 10px; object-fit: cover; background: #0c0f0d; }
