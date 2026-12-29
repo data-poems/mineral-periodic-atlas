@@ -106,10 +106,10 @@ const LOOSE_CHARGES = /^[\s\d+\-–,]*$/;
 const NAME = /^\S+?(?:-\([A-Z][a-z]? +\)|-\d+N'? '?\d+S(?=\s)| II(?=\s)|(?=\s|$))/;
 
 /** Puts back a raised charge that left a gap in a name, as in "Pumpellyite-(Fe )". */
-function restoreCharge(name: string, neighbours: string[]): string {
+function restoreCharge(name: string, neighbors: string[]): string {
   const gap = / +\)$/.exec(name);
   if (!gap) return name;
-  for (const line of neighbours) {
+  for (const line of neighbors) {
     const charge = /^( +)(\d[+-])(?= |$)/.exec(line);
     if (charge && Math.abs(charge[1].length - gap.index) <= 3) return `${name.slice(0, gap.index)}${charge[2]})`;
   }
@@ -147,7 +147,7 @@ export function parseList(text: string): { entries: Entry[]; problems: Problem[]
     const line = lines[index];
     let end = column;
     if (/\S/.test(line[column - 1] ?? " ") && /\S/.test(line[column] ?? " ")) {
-      // A word crosses the column edge: a centred country name is left out, a long formula is kept whole.
+      // A word crosses the column edge: a centered country name is left out, a long formula is kept whole.
       const start = line.lastIndexOf(" ", column) + 1;
       const word = /^\S+/.exec(line.slice(start))?.[0] ?? "";
       end = /^\p{L}+$/u.test(word) ? start : start + word.length;

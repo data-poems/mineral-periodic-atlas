@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { NetworkData } from "./atlasData";
 import { configurationParts, formatAbundance, formatElementDensity, formatRange, formatTemperature } from "./format";
-import { pairKey, partnersOf, tintFor } from "./network";
+import { lineWidthFor, pairKey, partnersOf, tintFor } from "./network";
 
 const network: NetworkData = {
   list: "sample", url: "", species: 4,
@@ -14,6 +14,11 @@ describe("network partners", () => {
   it("keys a pair the same way in either order", () => {
     expect(pairKey("S", "Fe")).toBe("Fe-S");
     expect(pairKey("Fe", "S")).toBe("Fe-S");
+  });
+  it("draws thicker lines for larger shares, within bounds", () => {
+    expect(lineWidthFor(0)).toBe(1.25);
+    expect(lineWidthFor(0.8)).toBeGreaterThan(lineWidthFor(0.3));
+    expect(lineWidthFor(2)).toBe(5);
   });
   it("lists partners strongest first with their share", () => {
     expect(partnersOf(network, "Fe")).toEqual([

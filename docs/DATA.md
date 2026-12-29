@@ -27,7 +27,7 @@ marked "A?" in the list. The 96 entries marked questionable are left out. A pair
 means two elements share a formula, not that they are bonded to each other.
 "REE" in a formula names no single element, so it is not counted.
 
-The table and "Combines with" use these counts. Once a family or trait filter, a
+The table and "Found in the same minerals" use these counts. Once a family or trait filter, a
 comparison or a mineral is chosen, the table counts the minerals in this atlas
 instead, because the full list carries none of those traits.
 

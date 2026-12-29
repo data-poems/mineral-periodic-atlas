@@ -1,6 +1,6 @@
 import type { ElementFacts, NetworkData } from "@/lib/atlasData";
 import { configurationParts, formatAbundance, formatElementDensity, formatNumber, formatTemperature } from "@/lib/format";
-import type { Partner } from "@/lib/network";
+import { TOP_PARTNERS, type Partner } from "@/lib/network";
 import { FactList } from "./FactList";
 
 /** Full source names are kept as link titles; the panel shows a short form. */
@@ -35,21 +35,22 @@ export function ElementFactsPanel({ facts }: { facts: ElementFacts }) {
   );
 }
 
-export function PartnerList({ partners, network, onChoose }: { partners: Partner[]; network: NetworkData; onChoose: (symbol: string) => void }) {
+export function PartnerList({ element, total, partners, network, onChoose }: { element: string; total: number; partners: Partner[]; network: NetworkData; onChoose: (symbol: string) => void }) {
   return (
-    <section className="partner-list" aria-label="Elements it combines with">
-      <div className="detail-heading"><span>Combines with</span><b>{partners.length}</b></div>
+    <section className="partner-list" aria-label="Elements found in the same minerals">
+      <div className="detail-heading"><span>Found in the same minerals</span><b>{partners.length}</b></div>
+      <p className="partner-note">Of {formatNumber(total)} known {total === 1 ? "mineral" : "minerals"} containing {element}, how many also contain:</p>
       <ul>
-        {partners.slice(0, 6).map((partner) => (
+        {partners.slice(0, TOP_PARTNERS).map((partner) => (
           <li key={partner.symbol}>
-            <button onClick={() => onChoose(partner.symbol)} aria-label={`${partner.symbol}, ${partner.count} shared species. Choose ${partner.symbol}`}>{partner.symbol}</button>
+            <button onClick={() => onChoose(partner.symbol)} aria-label={`${partner.symbol}, in ${partner.count} of the same minerals. Choose ${partner.symbol}`}>{partner.symbol}</button>
             <span className="partner-bar" aria-hidden="true"><i style={{ width: `${Math.max(2, partner.share * 100)}%` }} /></span>
             <b>{formatNumber(partner.count)}</b>
             <small>{partner.examples.slice(0, 3).join(", ")}</small>
           </li>
         ))}
       </ul>
-      <p className="fact-sources">Shared species in the <a href={network.url} target="_blank" rel="noreferrer">{network.list}</a></p>
+      <p className="fact-sources">Counted from the <a href={network.url} target="_blank" rel="noreferrer">{network.list}</a></p>
     </section>
   );
 }

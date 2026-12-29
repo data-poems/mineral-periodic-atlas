@@ -13,6 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { ElementFactsPanel, PartnerList } from "@/components/ElementFactsPanel";
+import { Formula } from "@/components/Formula";
 import { FactList } from "@/components/FactList";
 import LocalityMap from "@/components/LocalityMap";
 import { loadAtlasData, type AtlasData, type MineralDetails } from "@/lib/atlasData";
@@ -29,7 +30,7 @@ import {
 } from "@/lib/mineralData";
 import { absenceReason } from "@/lib/absence";
 import { formatRange } from "@/lib/format";
-import { partnersOf, tintFor } from "@/lib/network";
+import { lineWidthFor, partnersOf, tintFor, TOP_PARTNERS } from "@/lib/network";
 import { matchesMineralFilters, mineralIsReachable } from "@/lib/mineralFilters";
 import { connectionSymbols, distinctiveElement, listsMineralForElement, mineralCountLabel } from "@/lib/occupancy";
 import { searchElements } from "@/lib/elementSearch";
@@ -249,9 +250,9 @@ export default function Home() {
   const connections = useMemo(() => {
     const links = new Map<string, { count: number; color: string; width: number; tint: number | null; line: boolean }>();
     if (usesNetwork) {
-      // Up to 70 partners: shading reads better than a web of lines.
-      partners.forEach((partner) => links.set(partner.symbol, {
-        count: partner.count, color: "", width: 0, tint: tintFor(partner.share), line: false,
+      // Up to 70 partners: every one is shaded, and only the strongest get a line.
+      partners.forEach((partner, index) => links.set(partner.symbol, {
+        count: partner.count, color: "#82dbc9", width: lineWidthFor(partner.share), tint: tintFor(partner.share), line: index < TOP_PARTNERS,
       }));
       return links;
     }
@@ -602,18 +603,12 @@ export default function Home() {
 
             <div className="table-scroll" ref={tableScrollRef}>
               <div className="periodic-grid" ref={gridRef}>
-                <div className="series-label lanthanide-label">LANTHANIDES</div>
-                <div className="series-label actinide-label">ACTINIDES</div>
+                <div className="series-label lanthanide-label">Lanthanides</div>
+                <div className="series-label actinide-label">Actinides</div>
                 <div className="series-placeholder lanthanide-placeholder"><span>57–71</span></div>
                 <div className="series-placeholder actinide-placeholder"><span>89–103</span></div>
 
                 <svg className="connections" aria-hidden="true">
-                  <defs>
-                    <filter id="lineGlow" x="-30%" y="-30%" width="160%" height="160%">
-                      <feGaussianBlur stdDeviation="2.4" result="blur" />
-                      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-                    </filter>
-                  </defs>
                   {lineGeometry.map((line, index) => (
                     <g key={`${activeSymbol}-${line.symbol}`}>
                       <path
@@ -621,9 +616,7 @@ export default function Home() {
                         stroke={line.color}
                         strokeWidth={line.width}
                         className="connection-path"
-                        filter="url(#lineGlow)"
                       />
-                      <circle cx={line.x2} cy={line.y2} r="3" fill={line.color} className="endpoint" />
                     </g>
                   ))}
                 </svg>
@@ -644,20 +637,20 @@ export default function Home() {
                     <button
                       key={item.symbol}
                       ref={(node) => { elementRefs.current[item.symbol] = node; }}
-                      className={`element-cell kind-${item.kind}${isActive ? " is-active" : ""}${isConnected ? link.tint === null ? " is-connected" : " is-shaded" : ""}${isDimmed ? " is-dimmed" : ""}${compareIndex === 0 ? " compare-a" : ""}${compareIndex === 1 ? " compare-b" : ""}`}
+                      className={`element-cell kind-${item.kind}${isActive ? " is-active" : ""}${isConnected ? link.tint === null ? " is-connected" : " is-shaded" : ""}${link?.line ? " is-linked" : ""}${isDimmed ? " is-dimmed" : ""}${compareIndex === 0 ? " compare-a" : ""}${compareIndex === 1 ? " compare-b" : ""}`}
                       style={{ gridColumn: item.col, gridRow: item.row, ...(link?.tint != null ? { "--tint": `${link.tint}%` } : {}) } as React.CSSProperties}
                       onMouseEnter={() => setHoveredSymbol(item.symbol)}
                       onMouseLeave={() => setHoveredSymbol(null)}
                       onFocus={() => setHoveredSymbol(item.symbol)}
                       onBlur={() => setHoveredSymbol(null)}
                       onClick={() => chooseElement(item.symbol)}
-                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCountLabel(mineralCount, variableCounts.get(item.symbol) ?? 0)}${speciesCount ? `, in ${speciesCount} known species` : ""}`}
+                      aria-label={`${item.name}, ${item.symbol}, atomic number ${item.number}, ${mineralCountLabel(mineralCount, variableCounts.get(item.symbol) ?? 0)}${speciesCount ? `, in ${speciesCount} known mineral${speciesCount === 1 ? "" : "s"}` : ""}`}
                       aria-pressed={pinnedSymbol === item.symbol}
                     >
                       <span className="atomic-number">{item.number}</span>
                       {isConnected
-                        ? <span className="link-count" title={`${link.count} shared ${usesNetwork ? "species" : "minerals"}`}>{usesNetwork ? "" : "×"}{link.count}</span>
-                        : cellCount > 0 && <span className="mineral-count" title={`${cellCount} ${wholeList ? "species" : "matching minerals"}`}>{cellCount}</span>}
+                        ? <span className="link-count" title={`${link.count} ${usesNetwork ? "known" : "listed"} minerals contain both`}>{usesNetwork ? "" : "×"}{link.count}</span>
+                        : cellCount > 0 && <span className="mineral-count" title={`${cellCount} ${wholeList ? "known minerals" : "matching minerals"}`}>{cellCount}</span>}
                       <strong>{item.symbol}</strong>
                     </button>
                   );
@@ -671,14 +664,14 @@ export default function Home() {
               {Object.entries(kindLabels).map(([kind, label]) => (
                 <span key={kind}><i className={`legend-swatch kind-${kind}`} />{label}</span>
               ))}
-              <span className="legend-note">{usesNetwork ? `Numbers: species shared with ${activeElement?.name}` : wholeList ? "Numbers: known mineral species" : "Numbers: minerals in this atlas"}</span>
+              <span className="legend-note">{usesNetwork ? `Numbers: known minerals that also contain ${activeElement?.name.toLowerCase()}` : wholeList ? "Numbers: known minerals containing each element" : "Numbers: minerals in this atlas"}</span>
             </div>
           </section>
 
           <aside className="detail-panel" aria-label={activeElement ? `Minerals containing ${activeElement.name}` : "Minerals"}>
             {activeElement ? (
               <div className={`element-portrait kind-${activeElement.kind}`}>
-                <span className="portrait-number">{activeElement.number.toString().padStart(3, "0")}</span>
+                <span className="portrait-number">{activeElement.number}</span>
                 <strong>{activeElement.symbol}</strong>
                 <div>
                   <h2>{activeElement.name}</h2>
@@ -693,7 +686,7 @@ export default function Home() {
 
             <div className="detail-scroll" ref={detailScrollRef}>
             {activeElement && atlasData?.facts[activeSymbol] && <ElementFactsPanel facts={atlasData.facts[activeSymbol]} />}
-            {atlasData && partners.length > 0 && <PartnerList partners={partners} network={atlasData.network} onChoose={chooseElement} />}
+            {atlasData && partners.length > 0 && <PartnerList element={activeElement?.name.toLowerCase() ?? ""} total={atlasData.network.elements[activeSymbol] ?? 0} partners={partners} network={atlasData.network} onChoose={chooseElement} />}
 
             {activeElement && (
               <div className="detail-heading">
@@ -807,12 +800,12 @@ function MineralCard({
       />
       {mineral.image ? (
         <span className="mineral-photo">
-          <img src={publicUrl(mineral.image)} alt={mineral.imageAlt ?? `${mineral.name} mineral specimen`} loading="lazy" />
+          <img src={publicUrl(mineral.image)} alt={pinned && details ? "" : mineral.imageAlt ?? `${mineral.name} mineral specimen`} loading="lazy" />
         </span>
       ) : <span className="mineral-gem" aria-hidden="true" />}
       <div className="mineral-copy">
         <span className="mineral-topline"><strong>{mineral.name}</strong><em>{occupancy === "substitute" ? "Variable" : meta.label}</em></span>
-        <span className="formula">{mineral.formula}</span>
+        <Formula>{mineral.formula}</Formula>
         <small id={`mineral-summary-${mineral.id}`}>{mineral.note}</small>
         <span className="mineral-traits">
           <i>H {hardnessLabel(mineral.hardness)}</i>
@@ -824,6 +817,7 @@ function MineralCard({
         )}
         {pinned && details && (
           <div className="mineral-details">
+            {mineral.image && <img className="mineral-photo-large" src={publicUrl(mineral.image)} alt={mineral.imageAlt ?? `${mineral.name} mineral specimen`} />}
             <FactList items={[
               ["Density", formatRange(details.density, "g/cm³")],
               ["Luster", details.luster],
@@ -854,7 +848,7 @@ function MineralCard({
             {mineral.imageSourceUrl && <span className="photo-credit">
               Photo: {mineral.imageCredit} · <a href={mineral.imageLicenseUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>{mineral.imageLicense}</a>
               <a href={mineral.imageSourceUrl} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>Original photo <ArrowUpRight size={12} /></a>
-              <span>Specimen origin: {mineral.imageOrigin}. This illustration may differ from the mapped locality. Thumbnail resized and cropped for display.</span>
+              <span>Specimen origin: {mineral.imageOrigin}. This illustration may differ from the mapped locality. Resized and cropped for display.</span>
             </span>}
           </span>
         )}

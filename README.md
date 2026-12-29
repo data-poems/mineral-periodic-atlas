@@ -10,7 +10,7 @@ in the IMA list contain each one.
 ## Explore
 
 - Search by name, symbol, or atomic number. Press Enter to select the first result.
-- Select an element for its basic facts and uses, the elements it shares species with, and its minerals. The table shades every partner by how often the two occur together.
+- Select an element for its basic facts and uses, the elements found in the same minerals, and its own minerals. The table shades every such element by how many minerals the two share, and draws lines to the six that share the most.
 - Select a mineral for its density, luster, streak, cleavage, how it forms, what it is used for and where its name comes from, with sources.
 - Use Compare to find shared formula elements. Filter by mineral family, hardness, crystal system, or typical color.
 - Select a map marker to open a mineral at an example locality. The map does not show occurrence ranges or the origins of every pictured specimen.

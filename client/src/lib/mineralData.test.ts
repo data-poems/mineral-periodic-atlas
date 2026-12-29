@@ -100,7 +100,7 @@ describe("hardness bands", () => {
     }
   });
 
-  it("returns the range-spanning records under both neighbouring bands", () => {
+  it("returns the range-spanning records under both neighboring bands", () => {
     expect(matching("soft")).toEqual(expect.arrayContaining(["galena", "gold", "copper", "silver", "chrysotile", "cryolite", "anglesite", "lepidolite", "clausthalite", "calaverite"]));
     expect(matching("moderate")).toEqual(expect.arrayContaining(["gold", "ilmenite", "turquoise", "uraninite", "monazite"]));
     expect(matching("moderate")).not.toContain("galena");
