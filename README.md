@@ -106,7 +106,7 @@ Bare `pnpm audit` is the package manager's dependency-security check.
 ## Code and image licenses
 
 Code and original documentation are released under the
-[MIT License](LICENSE). The six specimen photographs retain their own licenses
+[MIT License](LICENSE). The 107 specimen photographs retain their own licenses
 or public-domain status. Their creators, sources, terms, and display changes
 are listed in [Third-party notices](THIRD_PARTY_NOTICES.md) and in the atlas's
 expanded mineral details. The MIT license does not relicense those photographs.

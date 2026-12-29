@@ -807,7 +807,7 @@ function MineralCard({
       />
       {mineral.image ? (
         <span className="mineral-photo">
-          <img src={publicUrl(mineral.image)} alt={mineral.imageAlt ?? `${mineral.name} mineral specimen`} />
+          <img src={publicUrl(mineral.image)} alt={mineral.imageAlt ?? `${mineral.name} mineral specimen`} loading="lazy" />
         </span>
       ) : <span className="mineral-gem" aria-hidden="true" />}
       <div className="mineral-copy">
